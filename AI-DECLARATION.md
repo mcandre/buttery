@@ -7,4 +7,4 @@ This format is based on [AI-DECLARATION.md](https://ai-declaration.md/en/0.1.1).
 
 ## Notes
 
-- [Google Gemini](https://share.gemini.google/A6LA6Lt2xm6r), Quantization Wheel Reinventor
+- Google Gemini, Quantization Wheel Reinventor
