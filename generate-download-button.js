@@ -1,6 +1,6 @@
-const app_name = 'buttery';
-const app_version = '0.0.34';
-const u = 'https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.34';
+const appName = 'buttery';
+const appVersion = '0.0.35';
+const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
     ['FreeBSD', 'arm64'],
     ['FreeBSD', 'x86_64'],
@@ -82,7 +82,7 @@ new UAParser().getResult().withClientHints().then(result => {
     if (isSupported) {
         const a = document.createElement('a');
         a.id = 'download-button';
-        a.href = download_link(u, app_name, app_version, os, chipset);
+        a.href = download_link(u, appName, appVersion, os, chipset);
         a.classList.add(
             'btn',
             'btn-lg',
