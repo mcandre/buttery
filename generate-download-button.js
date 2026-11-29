@@ -1,5 +1,5 @@
 const appName = 'buttery';
-const appVersion = '0.0.35';
+const appVersion = '0.0.36';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
     ['FreeBSD', 'arm64'],
