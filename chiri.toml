@@ -33,6 +33,26 @@ petal.icon = "buttery.png"
 dest."usr/bin" = "bin/buttery/linux/amd64"
 
 [[pkg]]
+kind = "deb"
+petal.chipset = "amd64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "deb"
+petal.chipset = "arm64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "deb"
+petal.chipset = "loong64"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "deb"
+petal.chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
 kind = "freebsd"
 petal.origin = "local/buttery"
 petal.chipset = "freebsd:*:amd64"
@@ -63,3 +83,23 @@ dest."usr/bin" = "bin/buttery/windows/amd64"
 kind = "msi"
 petal.chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "aarch64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "loongarch64"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
