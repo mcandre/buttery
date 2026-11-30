@@ -30,7 +30,7 @@ petal.terminal = "true"
 petal.chipset = "aarch64"
 petal.executable = "usr/bin/buttery"
 petal.icon = "buttery.png"
-dest."usr/bin" = "bin/buttery/linux/arm64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
 
 [[pkg]]
 kind = "freebsd"
