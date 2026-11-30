@@ -91,7 +91,7 @@
             <h4>Postinstall</h4>
             <p>Register output of <tt>go env GOBIN</tt> to <tt>PATH</tt> environment variable.</p>
             <h4>Uninstall</h4>
-            <pre>artifact="$(go env GOBIN)" && rm -rf -- "${artifact:?}/buttery"</pre>
+            <pre>artifact="$(go env GOBIN)" && rm -f -- "${artifact:?}/buttery"</pre>
             <p>For more detail, see <a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT.md</a>.</p>
         </div>
     </div>
