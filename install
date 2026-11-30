@@ -2,9 +2,10 @@
 unset IFS
 set -eu
 
+UNAME_M="$(uname -m)"
 ISA_APPIMAGE=''
 
-case "$(uname -m)" in
+case "$UNAME_M" in
     'aarch64' | 'arm64')
         ISA_APPIMAGE='aarch64'
         ;;
@@ -12,7 +13,7 @@ case "$(uname -m)" in
         ISA_APPIMAGE='x86_64'
         ;;
     *)
-        echo 'unknown isa'
+        echo "unknown isa: $UNAME_M. install methods: https://mcandre.github.io/buttery/install.html"
         exit 1
         ;;
 esac
