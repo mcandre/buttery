@@ -22,14 +22,17 @@
         <div class="mt-4 mx-auto w-75">
             <h2>Install</h2>
             <p>We support a variety of installation methods.</p>
-            <h3>Binary</h3>
+            <h2>Binary</h2>
+            <h3>OS Packages</h3>
+            <p>Conventional installers.</p>
             <table class="table table-borderless" style="width: 20em;">
-                <tbody>
+                <thead>
                     <tr>
-                        <td>AppImage</td>
-                        <td><a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a></td>
-                        <td><a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a></td>
+                        <th>OS Family</th>
+                        <th colspan="4" class="text-center">Architecture</th>
                     </tr>
+                </thead>
+                <tbody>
                     <tr>
                         <td>Debian</td>
                         <td><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.38/deb/buttery_0.0.38_arm64.deb">ARM</a></td>
@@ -61,7 +64,37 @@
                     </tr>
                 </tbody>
             </table>
-            <h3>Source</h3>
+            <h3>AppImage</h3>
+            <p>Sandboxed environments.</p>
+            <h4>Install/Update</h4>
+            <ul class="nav nav-tabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="appimage-arm64-tab" data-bs-toggle="tab" data-bs-target="#appimage-arm64" type="button" role="tab" aria-controls="appimage-arm64" aria-selected="true">ARM</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="appimage-x86_64-tab" data-bs-toggle="tab" data-bs-target="#appimage-x86_64" type="button" role="tab" aria-controls="appimage-x86_64" aria-selected="false">Intel</button>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="appimage-arm64" role="tabpanel" aria-labelledby="appimage-arm64-tab">
+                    <pre>mkdir -p ~/.local/bin
+curl -o ~/.local/bin/buttery https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage
+chmod +x ~/.local/bin/buttery</pre>
+                </div>
+                <div class="tab-pane fade" id="appimage-x86_64" role="tabpanel" aria-labelledby="appimage-x86_64-tab">
+                    <pre>mkdir -p ~/.local/bin
+curl -o ~/.local/bin/buttery https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage
+chmod +x ~/.local/bin/buttery</pre>
+                </div>
+            </div>
+            <h4>Prerequisites</h4>
+            <ul>
+                <li><a href="https://docs.appimage.org/user-guide/troubleshooting/fuse.html">FUSE</a></li>
+            </ul>
+            <h4>Postinstall</h4>
+            <p>Register <tt>~/.local/bin</tt> to <tt>PATH</tt> environment variable.</p>
+            <h2>Source</h2>
+            <p>Build from source code.</p>
             <div>
                 <pre>go install github.com/mcandre/buttery/cmd/buttery</pre>
             </div>
