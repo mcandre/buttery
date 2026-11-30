@@ -39,7 +39,7 @@ function download_link(base_url, name, version, os, chipset) {
             break;
         }
 
-        return `${base_url}/appimage/${name}-${version}-${chipsetAppImage}.AppImage`;
+        return `${base_url}/appimage/${name}-${chipsetAppImage}.AppImage`;
     case 'macOS':
         let chipsetMacOS = '';
 
