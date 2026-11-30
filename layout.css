@@ -19,7 +19,7 @@ h1 a {
     --bs-btn-active-color: var(--bs-btn-border-color) !important;
 }
 
-h2 {
+h2, h3, h4 {
     border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
     padding-bottom: 0.5rem;
     margin-bottom: 1rem;

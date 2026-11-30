@@ -22,21 +22,21 @@
         <div class="mt-4 mx-auto w-75">
             <h2>Install</h2>
             <p>We support a variety of installation methods.</p>
-            <h2>AppImage</h2>
+            <h3>AppImage</h3>
             <p>Sandboxed environments.</p>
-            <h3>Install/Update</h3>
+            <h4>Install/Update</h4>
             <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/install | sh</pre>
-            <h3>Prerequisites</h3>
+            <h4>Prerequisites</h4>
             <ul>
                 <li><a href="https://www.linuxfoundation.org/">Linux</a></li>
                 <li><a href="https://curl.se/">curl</a></li>
                 <li><a href="https://docs.appimage.org/user-guide/troubleshooting/fuse.html">FUSE</a></li>
             </ul>
-            <h3>Postinstall</h3>
+            <h4>Postinstall</h4>
             <p>Register <tt>~/.local/bin</tt> to <tt>PATH</tt> environment variable.</p>
-            <h3>Uninstall</h3>
+            <h4>Uninstall</h4>
             <pre>rm ~/.local/bin/buttery</pre>
-            <h2>OS Packages</h2>
+            <h3>OS Packages</h3>
             <p>Conventional installers.</p>
             <table class="table table-borderless" style="width: 20em;">
                 <thead>
@@ -77,19 +77,19 @@
                     </tr>
                 </tbody>
             </table>
-            <h2>Source</h2>
+            <h3>Source</h3>
             <p>Build from source code.</p>
-            <h3>Install/Update</h3>
+            <h4>Install/Update</h4>
             <div>
                 <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
             </div>
-            <h3>Prerequisites</h3>
+            <h4>Prerequisites</h4>
             <ul>
                 <li><a href="https://go.dev/">Go</a></li>
             </ul>
-            <h3>Postinstall</h3>
+            <h4>Postinstall</h4>
             <p>Register output of <tt>go env GOBIN</tt> to <tt>PATH</tt> environment variable.</p>
-            <h3>Uninstall</h3>
+            <h4>Uninstall</h4>
             <pre>artifact="$(go env GOBIN)" && rm -f -- "${artifact:?}/buttery"</pre>
             <p>For more detail, see <a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT.md</a>.</p>
         </div>
