@@ -4,7 +4,9 @@ package main
 
 import (
 	"fmt"
+	"io/fs"
 	"path"
+	"path/filepath"
 
 	"github.com/mcandre/buttery"
 	"github.com/magefile/mage/mg"
@@ -98,12 +100,41 @@ var Dest = fmt.Sprintf("%s/%s/", Bucket, Banner)
 
 // Upload sends packages to CloudFlare R2.
 func Upload() error {
-	return mx.RunVSilent("aws",
+	if err := mx.RunVSilent("aws",
 		"--cli-connect-timeout", "1",
 		"s3",
 		"cp",
 		"--recursive",
 		Artifacts,
 		Dest,
-	)
+	); err != nil {
+		return err
+	}
+
+	appimage := filepath.Join(".chiri", "artifacts", "appimage")
+
+	return filepath.WalkDir(appimage, func(pth string, d fs.DirEntry, err error) error {
+		if err != nil {
+			return err
+		}
+
+		if d.IsDir() {
+			return nil
+		}
+
+		if filepath.Ext(pth) == ".AppImage" {
+			if err2 := mx.RunVSilent(
+				"gh",
+				"release",
+				"upload",
+				"--clobber",
+				fmt.Sprintf("v%s", buttery.Version),
+				pth,
+			); err2 != nil {
+				return err2
+			}
+		}
+
+		return nil
+	})
 }
