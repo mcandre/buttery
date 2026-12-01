@@ -5,6 +5,10 @@ html, body {
     overscroll-behavior: none; /* Prevents iOS rubber-band bounce scrolling */
 }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 body::before {
     content: "";
     position: fixed;

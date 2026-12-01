@@ -1,3 +1,26 @@
+@media (max-width: 575.98px) {
+    body > div.p-2 {
+        padding-left: 0.25rem !important;
+        padding-right: 0.25rem !important;
+    }
+
+    body > div > div.w-75 {
+        width: 100% !important;
+    }
+
+    body,
+    .col-form-label
+    .form-control,
+    .form-check-label {
+        font-size: 1.0625rem;
+    }
+
+    pre {
+        font-size: 1rem;
+        padding: 0.75rem;
+    }
+}
+
 body > div > div > h1:first-child {
     margin-top: 0;
 }
