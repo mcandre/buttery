@@ -108,8 +108,3 @@ h4 tt:has(+ tt) {
 .copy-btn:hover {
     opacity: 1;
 }
-
-.anime {
-    max-height: 200px;
-    max-width: 200px;
-}

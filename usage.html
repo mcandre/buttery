@@ -24,20 +24,18 @@
             <h2>Usage</h2>
             <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
             <h3>Example</h3>
-            <table class="table table-borderless" style="width: 20em;">
-                <thead>
-                    <tr>
-                    <th>Before</th>
-                    <th>After</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><img class="anime" alt="homer simpson smash cut entering bush" src="examples/homer.gif" /></td>
-                        <td><img class="anime" alt="homer simpson repeatedly entering and leaving bush" src="examples/homer.buttery.gif" /></td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="mb-3">
+                <div class="row g-3">
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">Before</div>
+                        <img src="examples/homer.gif" class="img-fluid rounded" alt="homer simpson smash cut entering bush" width="480" height="354">
+                    </div>
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">After</div>
+                        <img src="examples/homer.buttery.gif" class="img-fluid rounded" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
+                    </div>
+                </div>
+            </div>
             <pre>buttery homer.gif</pre>
             <h2>Flags</h2>
             <p>buttery provides command line flags to manipulate GIFs.</p>
@@ -50,37 +48,33 @@
             <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
             <p><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
             <p><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
-            <table class="table table-borderless" style="width: 20em;">
-                <thead>
-                    <tr>
-                    <th>Before</th>
-                    <th>After</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><img class="anime" alt="red panda raising up in fright" src="examples/red-panda.gif" /></td>
-                        <td><img class="anime" alt="red panda fading to orange" src="examples/red-panda.buttery.gif" /></td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="mb-3">
+                <div class="row g-3">
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">Before</div>
+                        <img src="examples/red-panda.gif" class="img-fluid rounded" alt="red panda raising up in fright" width="220" height="220">
+                    </div>
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">After</div>
+                        <img src="examples/red-panda.buttery.gif" class="img-fluid rounded" alt="red panda fading to orange" width="220" height="220">
+                    </div>
+                </div>
+            </div>
             <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
             <h4><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></h4>
             <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
-            <table class="table table-borderless" style="width: 20em;">
-                <thead>
-                    <tr>
-                    <th>Before</th>
-                    <th>After</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><img class="anime" alt="pestering cinnamoroll in a teacup" src="examples/cinnamoroll.gif" /></td>
-                        <td><img class="anime" alt="cinnamoroll spinning back and forth" src="examples/cinnamoroll.buttery.gif" /></td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="mb-3">
+                <div class="row g-3">
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">Before</div>
+                        <img src="examples/cinnamoroll.gif" class="img-fluid rounded" alt="pestering cinnamoroll in a teacup" width="100" height="120">
+                    </div>
+                    <div class="col-3">
+                        <div class="fw-bold mb-1">After</div>
+                        <img src="examples/cinnamoroll.buttery.gif" class="img-fluid rounded" alt="cinnamoroll spinning back and forth" width="100" height="120">
+                    </div>
+                </div>
+            </div>
             <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
             <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>
             <h4><tt>-stitch PanH</tt> / <tt>-stitch PanV</tt></h4>
