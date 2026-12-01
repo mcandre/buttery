@@ -1,7 +1,7 @@
 @media (max-width: 575.98px) {
     body > div.p-2 {
-        padding-left: 0.25rem !important;
-        padding-right: 0.25rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
     }
 
     body > div > div.w-75 {
