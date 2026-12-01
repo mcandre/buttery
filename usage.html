@@ -10,17 +10,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Play:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="pastel.css">
     <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="pastel.css">
 </head>
 <body>
     <div class="p-2 pt-4">
         <div class="text-center">
-            <h1><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./" id="logo">Buttery</a></h1>
+            <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
             <p><a href="install.html" class="me-2"><i class="bi bi-cassette-fill me-2"></i>Install</a><a href="usage.html" class="me-2"><i class="bi bi-terminal me-2"></i>Usage</a><a href="https://github.com/mcandre/buttery" class="me-3"><i class="bi bi-github me-2"></i>GitHub</a></p>
             <p><em>a video editor with manual motion smoothing</em></p>
         </div>
         <div class="mt-4 mx-auto w-75">
+            <div class="accordion" id="toc-accordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header mb-0 pb-0" id="toc-heading">
+                        <button class="accordion-button justify-content-center collapsed"type="button"data-bs-toggle="collapse"data-bs-target="#toc-collapse"aria-expanded="false"aria-controls="toc-collapse">TOC</button>
+                    </h2>
+                    <div id="toc-collapse" class="accordion-collapse collapse" aria-labelledby="toc-heading" data-bs-parent="#toc-accordion">
+                        <div class="accordion-body"><ul class="m-0" data-toc></ul></div>
+                    </div>
+                </div>
+            </div>
             <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
             <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
             <h2 id="example"><a class="header-anchor" href="#example">Example</a></h2>
@@ -88,7 +98,7 @@
             <h3 id="flag-stitch-none"><a class="header-anchor" href="#flag-stitch-none"><tt>-stitch None</tt></a></h3>
             <p>Disable transition stitches.</p>
             <pre>buttery -stitch None homer.gif</pre>
-            <h2 id="main-sequence-edits"><a class="header-anchor" href="#main-sequence-edits">Main sequence Edits</a></h2>
+            <h2 id="main-sequence-edits"><a class="header-anchor" href="#main-sequence-edits">Main Sequence Edits</a></h2>
             <p>Manipulate frame order.</p>
             <h3 id="flag-loopcount"><a class="header-anchor" href="#flag-loopcount"><tt>-loopCount &lt;int&gt;</tt></a></h3>
             <p>Set how many times to play the animation.</p>
@@ -156,7 +166,9 @@
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/ua-parser-js/dist/ua-parser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery.toc@0.4.0/jquery.toc.min.js"></script>
+    <script src="toc.js"></script>
     <script src="clipboard.js"></script>
 </body>
 </html>

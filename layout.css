@@ -43,6 +43,7 @@ h1, h2, h3, h4, h5, h6 {
     font-family: Play, monospace;
     margin-top: 1.5rem;
     margin-bottom: 1.125rem;
+    text-decoration: none;
 }
 
 h1:first-child, h2:first-child, h3:first-child {
@@ -51,7 +52,7 @@ h1:first-child, h2:first-child, h3:first-child {
 
 h1 a {
     font-size: 100% !important;
-    text-decoration: underline !important;
+    text-decoration: none;
     --bs-btn-active-bg: transparent !important;
     --bs-btn-active-color: var(--bs-btn-border-color) !important;
 }
@@ -113,9 +114,17 @@ h4 tt:has(+ tt) {
     text-decoration: none;
 }
 
+:is(h1, h2, h3, h4, h5, h6)[id] .header-anchor,
+:is(h1, h2, h3, h4, h5, h6)[id] .header-anchor:hover {
+    text-decoration: none;
+}
+
 .header-anchor:hover::after {
-    content: " #";
+    content: "#";
+    display: inline-block;
+    margin-left: 0.35em;
     opacity: 0.6;
+    text-decoration: none;
 }
 
 .copy-btn {
@@ -131,4 +140,65 @@ h4 tt:has(+ tt) {
 
 .copy-btn:hover {
     opacity: 1;
+}
+
+.accordion {
+    width: fit-content;
+    max-width: 100%;
+}
+
+.accordion-button {
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.accordion {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-active-color: inherit;
+    --bs-accordion-btn-bg: transparent;
+    --bs-accordion-btn-color: inherit;
+    --bs-accordion-btn-focus-border-color: transparent;
+    --bs-accordion-btn-focus-box-shadow: none;
+    width: fit-content;
+    max-width: 100%;
+}
+
+.accordion-button,
+.accordion-button:not(.collapsed),
+.accordion-button:hover,
+.accordion-button:focus,
+.accordion-button:focus-visible,
+.accordion-button:active {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+    color: inherit !important;
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.accordion-button::after {
+    content: none;
+}
+
+.accordion-collapse,
+.collapsing {
+    transition: none !important;
+}
+
+ul[data-toc],
+ul[data-toc] ul {
+    list-style: none;
+    padding-left: 1.25rem;
+}
+
+ul[data-toc] li {
+    position: relative;
+}
+
+ul[data-toc] li::before {
+    content: "-";
+    position: absolute;
+    left: -1.1rem;
 }
