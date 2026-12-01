@@ -21,23 +21,23 @@
             <p><em>a video editor with manual motion smoothing</em></p>
         </div>
         <div class="mt-4 mx-auto w-75">
-            <h2>Install</h2>
+            <h1 id="install"><a class="header-anchor" href="#install">Install</a></h1>
             <p>We support a variety of installation methods.</p>
-            <h3>AppImage</h3>
+            <h2 id="appimage"><a class="header-anchor" href="#appimage">AppImage</a></h2>
             <p>Sandboxed environments.</p>
-            <h4>Install/Update</h4>
+            <h3 id="appimage-install-update"><a class="header-anchor" href="#appimage-install-update">Install/Update</a></h3>
             <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/install | sh</pre>
-            <h4>Prerequisites</h4>
+            <h3 id="appimage-prerequisites"><a class="header-anchor" href="#appimage-prerequisites">Prerequisites</a></h3>
             <ul>
                 <li><a href="https://www.linuxfoundation.org/">Linux</a></li>
                 <li><a href="https://curl.se/">curl</a></li>
                 <li><a href="https://docs.appimage.org/user-guide/troubleshooting/fuse.html">FUSE</a></li>
             </ul>
-            <h4>Postinstall</h4>
+            <h3 id="appimage-postinstall"><a class="header-anchor" href="#appimage-postinstall">Postinstall</a></h3>
             <p>Register <tt>~/.local/bin</tt> to <tt>PATH</tt> environment variable.</p>
-            <h4>Uninstall</h4>
+            <h3 id="appimage-uninstall"><a class="header-anchor" href="#appimage-uninstall">Uninstall</a></h3>
             <pre>rm ~/.local/bin/buttery</pre>
-            <h3>OS Packages</h3>
+            <h2 id="os-packages"><a class="header-anchor" href="#os-packages">OS Packages</a></h2>
             <p>Conventional installers.</p>
             <table class="table table-borderless" style="width: 20em;">
                 <thead>
@@ -78,19 +78,19 @@
                     </tr>
                 </tbody>
             </table>
-            <h3>Source</h3>
+            <h2 id="source"><a class="header-anchor" href="#source">Source</a></h2>
             <p>Build from source code.</p>
-            <h4>Install/Update</h4>
+            <h3 id="source-install-update"><a class="header-anchor" href="#source-install-update">Install/Update</a></h3>
             <div>
                 <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
             </div>
-            <h4>Prerequisites</h4>
+            <h3 id="source-prerequisites"><a class="header-anchor" href="#source-prerequisites">Prerequisites</a></h3>
             <ul>
                 <li><a href="https://go.dev/">Go</a></li>
             </ul>
-            <h4>Postinstall</h4>
+            <h3 id="source-postinstall"><a class="header-anchor" href="#source-postinstall">Postinstall</a></h3>
             <p>Register output of <tt>go env GOBIN</tt> to <tt>PATH</tt> environment variable.</p>
-            <h4>Uninstall</h4>
+            <h3 id="source-uninstall"><a class="header-anchor" href="#source-uninstall">Uninstall</a></h3>
             <pre>artifact="$(go env GOBIN)" && rm -f -- "${artifact:?}/buttery"</pre>
             <p>For more detail, see <a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT.md</a>.</p>
         </div>

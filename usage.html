@@ -21,9 +21,9 @@
             <p><em>a video editor with manual motion smoothing</em></p>
         </div>
         <div class="mt-4 mx-auto w-75">
-            <h2>Usage</h2>
+            <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
             <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
-            <h3>Example</h3>
+            <h2 id="example"><a class="header-anchor" href="#example">Example</a></h2>
             <div class="mb-3">
                 <div class="row g-3">
                     <div class="col-auto">
@@ -37,17 +37,17 @@
                 </div>
             </div>
             <pre>buttery homer.gif</pre>
-            <h2>Flags</h2>
+            <h1 id="flags"><a class="header-anchor" href="#flags">Flags</a></h1>
             <p>buttery provides command line flags to manipulate GIFs.</p>
-            <h3>Stitches</h3>
-            <h4><tt>-stitch Mirror</tt></h4>
+            <h2 id="flag-stitches"><a class="header-anchor" href="#flag-stitches">Stitches</a></h2>
+            <h3 id="flag-stitch-mirror"><a class="header-anchor" href="#flag-stitch-mirror"><tt>-stitch Mirror</tt></a></h3>
             <p>The Mirror stitch smoothes out animations by copying frames in reverse. This is the default mode.</p>
             <p>As well, the GIF loop count flag is set to infinite.</p>
             <pre>buttery -stitch Mirror homer.gif</pre>
-            <h4><tt>-stitch Fade</tt></h4>
+            <h3 id="flag-stitch-fade"><a class="header-anchor" href="#flag-stitch-fade"><tt>-stitch Fade</tt></a></h3>
             <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
-            <p><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
-            <p><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
+            <p id="flag-fade-color"><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
+            <p id="flag-fade-rate"><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
             <div class="mb-3">
                 <div class="row g-3">
                     <div class="col-auto">
@@ -61,7 +61,7 @@
                 </div>
             </div>
             <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
-            <h4><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></h4>
+            <h3 id="flag-stitch-fliph-flipv"><a class="header-anchor" href="#flag-stitch-fliph-flipv"><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></a></h3>
             <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
             <div class="mb-3">
                 <div class="row g-3">
@@ -77,20 +77,20 @@
             </div>
             <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
             <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>
-            <h4><tt>-stitch PanH</tt> / <tt>-stitch PanV</tt></h4>
+            <h3 id="flag-stitch-panh-panv"><a class="header-anchor" href="#flag-stitch-panh-panv"><tt>-stitch PanH</tt> / <tt>-stitch PanV</tt></a></h3>
             <p>Move the camera sideways, wrapping around.</p>
-            <p><tt>-panVelocity &lt;float&gt;</tt> customizes the pixel pan rate.</p>
+            <p id="flag-panvelocity"><tt>-panVelocity &lt;float&gt;</tt> customizes the pixel pan rate.</p>
             <pre>buttery -stitch PanH red-panda.gif</pre>
             <pre>buttery -stitch PanV red-panda.gif</pre>
-            <h4><tt>-stitch Shuffle</tt></h4>
+            <h3 id="flag-stitch-shuffle"><a class="header-anchor" href="#flag-stitch-shuffle"><tt>-stitch Shuffle</tt></a></h3>
             <p>Rearrange frames at random, for a chaotic visual flow.</p>
             <pre>buttery -stitch Shuffle homer.gif</pre>
-            <h4><tt>-stitch None</tt></h4>
+            <h3 id="flag-stitch-none"><a class="header-anchor" href="#flag-stitch-none"><tt>-stitch None</tt></a></h3>
             <p>Disable transition stitches.</p>
             <pre>buttery -stitch None homer.gif</pre>
-            <h3>Main sequence Edits</h3>
+            <h2 id="main-sequence-edits"><a class="header-anchor" href="#main-sequence-edits">Main sequence Edits</a></h2>
             <p>Manipulate frame order.</p>
-            <h4><tt>-loopCount &lt;int&gt;</tt></h4>
+            <h3 id="flag-loopcount"><a class="header-anchor" href="#flag-loopcount"><tt>-loopCount &lt;int&gt;</tt></a></h3>
             <p>Set how many times to play the animation.</p>
             <table class="table table-borderless" style="width: 20em;">
                 <thead>
@@ -115,47 +115,48 @@
                 </tbody>
             </table>
             <pre>buttery -stitch None -loopCount 0 homer.gif</pre>
-            <h4><tt>-trimStart &lt;n&gt;</tt> / <tt>-trimEnd &lt;m&gt;</tt></h4>
+            <h3 id="flag-trimstart-trimend"><a class="header-anchor" href="#flag-trimstart-trimend"><tt>-trimStart &lt;n&gt;</tt> / <tt>-trimEnd &lt;m&gt;</tt></a></h3>
             <p>Drop <em>n</em> frames from the start of the animation.</p>
             <p>Drop <em>m</em> frames from the end of the animation.</p>
             <pre>buttery -trimStart 3 -trimEnd 3 red-panda.gif</pre>
-            <h4><tt>-trimEdges &lt;n&gt;</tt></h4>
+            <h3 id="flag-trimedges"><a class="header-anchor" href="#flag-trimedges"><tt>-trimEdges &lt;n&gt;</tt></a></h3>
             <p>Drop <em>n</em> frames from both the start and the end of the animation.</p>
             <pre>buttery -trimEdges 3 red-panda.gif</pre>
-            <h4><tt>-window &lt;n&gt;</tt></h4>
+            <h3 id="flag-window"><a class="header-anchor" href="#flag-window"><tt>-window &lt;n&gt;</tt></a></h3>
             <p>Truncate frames beyond the <em>n</em>th.</p>
             <pre>buttery -window 16 red-panda.gif</pre>
-            <h4><tt>-shift &lt;n&gt;</tt></h4>
+            <h3 id="flag-shift"><a class="header-anchor" href="#flag-shift"><tt>-shift &lt;n&gt;</tt></a></h3>
             <p>Rotate sequence <em>n</em> frames left.</p>
             <p>Negative values shift <em>n</em> frames right.</p>
             <pre>buttery -stitch None -shift 10 homer.gif</pre>
             <pre>buttery -stitch None -shift -10 homer.gif</pre>
-            <h4><tt>-cutInterval &lt;n&gt;</tt></h4>
+            <h3 id="flag-cutinterval"><a class="header-anchor" href="#flag-cutinterval"><tt>-cutInterval &lt;n&gt;</tt></a></h3>
             <p>Drop every <em>n</em>th frame of a GIF.</p>
             <pre>buttery -cutInterval 2 homer.gif</pre>
-            <h4><tt>-scaleDelay &lt;float&gt;</tt></h4>
+            <h3 id="flag-scaledelay"><a class="header-anchor" href="#flag-scaledelay"><tt>-scaleDelay &lt;float&gt;</tt></a></h3>
             <p>Multiply each frame delay by a factor (default 1).</p>
             <pre>buttery -scaleDelay 2.0 homer.gif</pre>
-            <h4><tt>-transparent</tt></h4>
+            <h3 id="flag-transparent"><a class="header-anchor" href="#flag-transparent"><tt>-transparent</tt></a></h3>
             <p>Preserve alpha channel.</p>
             <pre>buttery -transparent cinnamoroll.gif</pre>
-            <h3>Metadata</h3>
+            <h2 id="metadata"><a class="header-anchor" href="#metadata">Metadata</a></h2>
             <p>buttery includes metadata query operations.</p>
-            <h4><tt>-check</tt></h4>
+            <h3 id="flag-check"><a class="header-anchor" href="#flag-check"><tt>-check</tt></a></h3>
             <p>Validate a GIF for basic file integrity.</p>
             <pre>buttery -check homer.gif</pre>
-            <h4><tt>-getFrames</tt></h4>
+            <h3 id="flag-getframes"><a class="header-anchor" href="#flag-getframes"><tt>-getFrames</tt></a></h3>
             <p>Get the number of frames in a GIF.</p>
             <pre>buttery -getFrames homer.gif</pre>
-            <h4><tt>-version</tt></h4>
+            <h3 id="flag-version"><a class="header-anchor" href="#flag-version"><tt>-version</tt></a></h3>
             <p>Print version identifier.</p>
             <pre>buttery -version</pre>
-            <h4><tt>-help</tt></h4>
+            <h3 id="flag-help"><a class="header-anchor" href="#flag-help"><tt>-help</tt></a></h3>
             <p>Print usage menu.</p>
             <pre>buttery -help</pre>
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ua-parser-js/dist/ua-parser.min.js"></script>
     <script src="clipboard.js"></script>
 </body>
 </html>

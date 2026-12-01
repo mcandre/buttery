@@ -108,6 +108,16 @@ h4 tt:has(+ tt) {
     padding-top: 1rem;
 }
 
+.header-anchor {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header-anchor:hover::after {
+    content: " #";
+    opacity: 0.6;
+}
+
 .copy-btn {
     cursor: pointer;
     font-size: 0.75rem;
