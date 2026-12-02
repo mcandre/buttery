@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2023 Andrew Pennebaker <n4jm4@pm.me> -->
+<component type="console-application">
+    <id>com.github.mcandre.buttery</id>
+    <metadata_license>0BSD</metadata_license>
+    <project_license>0BSD</project_license>
+    <name>buttery</name>
+    <summary>GIF editor</summary>
+    <description>
+        <p>a video editor with manual motion smoothing</p>
+    </description>
+    <screenshots>
+        <screenshot type="default">
+            <caption>fade to orange</caption>
+            <image>https://mcandre.github.io/buttery/examples/red-panda.buttery.gif</image>
+        </screenshot>
+    </screenshots>
+    <url type="homepage">https://mcandre.github.io/buttery/</url>
+    <provides>
+        <binary>buttery</binary>
+    </provides>
+</component>
