@@ -35,6 +35,15 @@ func CleanPackages() error { return sh.RunV("chiri", "-c") }
 // Deadcode runs deadcode.
 func Deadcode() error { return sh.RunV("deadcode", "./...") }
 
+// DockerBuild builds images.
+func DockerBuild() error { return sh.RunV("docker", "buildx", "bake", "all", "--var", fmt.Sprintf("VERSION=%s", buttery.Version)) }
+
+// DockerPush publishes test Docker images.
+func DockerPush() error { return sh.RunV("docker", "buildx", "bake", "test", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
+
+// DockerPushProd publishes production Docker images.
+func DockerPushProd() error { return sh.RunV("docker", "buildx", "bake", "production", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
+
 // Errcheck runs errcheck.
 func Errcheck() error { return sh.RunV("errcheck", "-blank") }
 
@@ -69,7 +78,17 @@ func Lint() error {
 func Nakedret() error { return mx.Nakedret("-l", "0") }
 
 // Package generates OS packages.
-func Package() error { return sh.RunV("chiri") }
+func Package() error {
+	mg.Deps(Port)
+	mg.Deps(DockerBuild)
+	mg.Deps(DockerPush)
+	return sh.RunV("chiri")
+}
+
+// Port builds crossplatform binaries and tarballs.
+func Port() error {
+	return sh.RunV("tuco")
+}
 
 // Shadow runs go vet with shadow checks enabled.
 func Shadow() error { return mx.GoVetShadow() }
@@ -79,9 +98,6 @@ func Staticcheck() error { return sh.RunV("staticcheck", "./...") }
 
 // Test executes a test suite.
 func Test() error { return mx.UnitTest() }
-
-// Tuco builds crossplatform binaries and tarballs.
-func Tuco() error { return sh.RunV("tuco") }
 
 // Uninstall deletes installed Go applications.
 func Uninstall() error { return mx.Uninstall("buttery") }
@@ -100,17 +116,25 @@ var Dest = fmt.Sprintf("%s/%s/", Bucket, Banner)
 
 // Upload sends packages to CloudFlare R2.
 func Upload() error {
-	if err := mx.RunVSilent("aws",
+	mg.Deps(DockerPushProd)
+	mg.Deps(UploadS3)
+	return UploadGitHubReleaseArtifacts()
+}
+
+// UploadS3 publishes OS packages to an S3 compatible bucket.
+func UploadS3() error {
+	return mx.RunVSilent("aws",
 		"--cli-connect-timeout", "1",
 		"s3",
 		"cp",
 		"--recursive",
 		Artifacts,
 		Dest,
-	); err != nil {
-		return err
-	}
+	)
+}
 
+// UploadGitHubReleaseArtifacts publishes AppImages.
+func UploadGitHubReleaseArtifacts() error {
 	appimage := filepath.Join(".chiri", "artifacts", "appimage")
 
 	return filepath.WalkDir(appimage, func(pth string, d fs.DirEntry, err error) error {
