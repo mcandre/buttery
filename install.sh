@@ -13,7 +13,7 @@ case "$UNAME_M" in
         ISA_APPIMAGE='x86_64'
         ;;
     *)
-        echo "unknown isa: $UNAME_M. install methods: https://mcandre.github.io/buttery/install.html"
+        echo "unknown isa: ${UNAME_M}. install methods: https://mcandre.github.io/buttery/install.html"
         exit 1
         ;;
 esac
