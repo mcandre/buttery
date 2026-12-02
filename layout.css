@@ -21,6 +21,7 @@ body > div.p-2 {
 
 .row > [class*="col"] {
     max-width: 100%;
+    min-width: 0;
     transition: width 0.2s ease-out, flex-basis 0.2s ease-out;
 }
 
