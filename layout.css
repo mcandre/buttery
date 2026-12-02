@@ -3,6 +3,17 @@
     body > div > div.w-75 {
         width: 100% !important;
     }
+
+    .container,
+    .container-fluid,
+    .container-sm,
+    .container-md,
+    .container-lg,
+    .container-xl,
+    .container-xxl {
+        padding-left: 0;
+        padding-right: 0;
+    }
 }
 
 /* Tablet, Workstation */
