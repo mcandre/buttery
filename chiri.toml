@@ -3,7 +3,7 @@
 [petal]
 name = "buttery"
 identifier = "com.github.mcandre.buttery"
-version = "0.0.39"
+version = "0.0.40"
 maintainer = "Andrew Pennebaker <n4jm4@pm.me>"
 manufacturer = "YelloSoft"
 summary = "GIF editor"
