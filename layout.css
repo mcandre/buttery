@@ -1,18 +1,15 @@
+/* Smartphone */
 @media (max-width: 575.98px) {
     body > div > div.w-75 {
         width: 100% !important;
     }
+}
 
-    body,
-    .col-form-label,
-    .form-control,
-    .form-check-label {
-        font-size: 1.0625rem;
-    }
-
-    pre {
-        font-size: 1rem;
-        padding: 0.75rem;
+/* Tablet, Workstation */
+@media (min-width: 768px) {
+    .label-col {
+        flex: 0 0 13.5rem !important;
+        width: 13.5rem !important;
     }
 }
 
@@ -201,4 +198,11 @@ ul[data-toc] li::before {
     content: "-";
     position: absolute;
     left: -1.1rem;
+}
+
+.anime {
+    max-height: 220px;
+    max-width: 220px;
+    height: auto;
+    width: auto;
 }
