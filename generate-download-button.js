@@ -93,5 +93,9 @@ new UAParser().getResult().withClientHints().then(result => {
         a.innerHTML = 'Download<i class="bi bi-download ms-2"></i>';
         supportedDownloadP.appendChild(a);
         document.getElementById('platform').textContent = `For ${chipset} ${os}`;
+
+        if (os == 'macOS') {
+            document.getElementById('install-tip').classList.remove('d-none');
+        }
     }
 });
