@@ -71,12 +71,12 @@ dest."usr/bin" = "bin/buttery/freebsd/arm64"
 [[pkg]]
 kind = "macos"
 petal.chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/darwin/amd64"
+dest."usr/local/bin" = "bin/buttery/darwin/amd64"
 
 [[pkg]]
 kind = "macos"
 petal.chipset = "arm64"
-dest."usr/bin" = "bin/buttery/darwin/arm64"
+dest."usr/local/bin" = "bin/buttery/darwin/arm64"
 
 [[pkg]]
 kind = "msi"
