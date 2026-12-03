@@ -67,6 +67,16 @@ img {
     vertical-align: middle;
 }
 
+table,
+thead,
+tbody,
+th,
+tr,
+td,
+.table {
+    background: transparent !important;
+}
+
 pre {
     background-color: #101010;
     color: #dcdcdc;
@@ -221,8 +231,8 @@ ul[data-toc] li::before {
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2345475a' d='m12 1.635l-9 5.18V17.18l9 5.18l9-5.18V6.815zm6.735 5.61l-2.615 1.51l-6.745-3.88l2.62-1.51l6.735 3.88zM12 11.135l-6.735-3.89l2.61-1.505l6.745 3.88zm-7.5-2.6l6.75 3.895v7.77L4.5 16.315zM12.75 20.2v-7.77l2.75-1.59v2.655H17v-3.52l2.5-1.445v7.78l-6.75 3.885z'/%3E%3C/svg%3E") center / contain no-repeat;
     height: 400px;
     width: 400px;
-    top: 5%;
-    left: 85%;
+    top: 15%;
+    left: 75%;
 }
 
 .cib--git::before {
