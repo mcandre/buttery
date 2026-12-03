@@ -44,17 +44,25 @@
                     <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
                     <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
                     <h2 id="example"><a class="header-anchor" href="#example">Example</a></h2>
-                    <div class="mb-3">
-                        <div class="row g-3">
-                            <div class="col-6">
-                                <div class="fw-bold mb-1">Before</div>
-                                <img src="examples/homer.gif" class="img-fluid anime rounded" alt="homer simpson smash cut entering bush" width="480" height="354">
-                            </div>
-                            <div class="col-6">
-                                <div class="fw-bold mb-1">After</div>
-                                <img src="examples/homer.buttery.gif" class="img-fluid anime rounded" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
-                            </div>
-                        </div>
+                    <div class="px-2 table-responsive mb-4">
+                        <table class="table table-borderless align-middle w-auto mb-0">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <div>
+                                                <div class="fw-bold mb-2">Before</div>
+                                                <img src="examples/homer.gif" class="img-fluid anime rounded me-0" alt="homer simpson smash cut entering bush" width="480" height="354">
+                                            </div>
+                                            <div>
+                                                <div class="fw-bold mb-2">After</div>
+                                                <img src="examples/homer.buttery.gif" class="img-fluid anime rounded me-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                     <pre>buttery homer.gif</pre>
                     <h1 id="flags"><a class="header-anchor" href="#flags">Flags</a></h1>
@@ -68,32 +76,48 @@
                     <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
                     <p id="flag-fade-color"><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
                     <p id="flag-fade-rate"><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
-                    <div class="mb-3">
-                        <div class="row g-3">
-                            <div class="col-4">
-                                <div class="fw-bold mb-1">Before</div>
-                                <img src="examples/red-panda.gif" class="img-fluid anime rounded" alt="red panda raising up in fright" width="220" height="220">
-                            </div>
-                            <div class="col-4">
-                                <div class="fw-bold mb-1">After</div>
-                                <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded" alt="red panda fading to orange" width="220" height="220">
-                            </div>
-                        </div>
+                    <div class="px-2 table-responsive mb-4">
+                        <table class="table table-borderless align-middle w-auto mb-0">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <div>
+                                                <div class="fw-bold mb-2">Before</div>
+                                                <img src="examples/red-panda.gif" class="img-fluid anime rounded me-0" alt="red panda raising up in fright" width="220" height="220">
+                                            </div>
+                                            <div>
+                                                <div class="fw-bold mb-2">After</div>
+                                                <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded me-0" alt="red panda fading to orange" width="220" height="220">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                     <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
                     <h3 id="flag-stitch-fliph-flipv"><a class="header-anchor" href="#flag-stitch-fliph-flipv"><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></a></h3>
                     <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
-                    <div class="mb-3">
-                        <div class="row g-3">
-                            <div class="col-2">
-                                <div class="fw-bold mb-1">Before</div>
-                                <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded" alt="pestering cinnamoroll in a teacup" width="100" height="120">
-                            </div>
-                            <div class="col-2">
-                                <div class="fw-bold mb-1">After</div>
-                                <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded" alt="cinnamoroll spinning back and forth" width="100" height="120">
-                            </div>
-                        </div>
+                    <div class="px-2 table-responsive mb-4">
+                        <table class="table table-borderless align-middle w-auto mb-0">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <div>
+                                                <div class="fw-bold mb-2">Before</div>
+                                                <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded me-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
+                                            </div>
+                                            <div>
+                                                <div class="fw-bold mb-2">After</div>
+                                                <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded me-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                     <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
                     <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>
@@ -112,28 +136,30 @@
                     <p>Manipulate frame order.</p>
                     <h3 id="flag-loopcount"><a class="header-anchor" href="#flag-loopcount"><tt>-loopCount &lt;int&gt;</tt></a></h3>
                     <p>Set how many times to play the animation.</p>
-                    <table class="table table-borderless" style="width: 20em;">
-                        <thead>
-                            <tr>
-                            <th>Loop Count</th>
-                            <th>Animation Plays</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0</td>
-                                <td>∞</td>
-                            </tr>
-                            <tr>
-                                <td><tt>N</tt></td>
-                                <td><tt>N + 1</tt></td>
-                            </tr>
-                            <tr>
-                                <td>-1</td>
-                                <td>1</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    <div class="px-2 table-responsive mb-4">
+                        <table class="table table-borderless align-middle w-auto mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col" class="pe-4">Loop Count</th>
+                                    <th scope="col">Animation Plays</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="pe-4">0</td>
+                                    <td>∞</td>
+                                </tr>
+                                <tr>
+                                    <td class="pe-4"><tt>N</tt></td>
+                                    <td><tt>N + 1</tt></td>
+                                </tr>
+                                <tr>
+                                    <td class="pe-4">-1</td>
+                                    <td>1</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                     <pre>buttery -stitch None -loopCount 0 homer.gif</pre>
                     <h3 id="flag-trimstart-trimend"><a class="header-anchor" href="#flag-trimstart-trimend"><tt>-trimStart &lt;n&gt;</tt> / <tt>-trimEnd &lt;m&gt;</tt></a></h3>
                     <p>Drop <em>n</em> frames from the start of the animation.</p>
