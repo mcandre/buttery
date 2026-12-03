@@ -12,25 +12,42 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="layout.css">
     <link rel="stylesheet" href="pastel.css">
+    <link rel="stylesheet" href="disable-scroll-physics.css">
 </head>
 <body>
-    <div class="p-2 pt-4">
-        <div class="text-center">
-            <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
-            <p><a href="install.html" class="me-2"><i class="bi bi-cassette-fill me-2"></i>Install</a><a href="usage.html" class="me-2"><i class="bi bi-terminal me-2"></i>Usage</a><a href="https://github.com/mcandre/buttery" class="me-3"><i class="bi bi-github me-2"></i>GitHub</a></p>
-            <p><em>a video editor with manual motion smoothing</em></p>
-        </div>
-        <div class="mt-4 mx-auto w-75">
-            <div class="accordion" id="toc-accordion">
-                <div class="accordion-item">
-                    <h2 class="accordion-header mb-0 pb-0" id="toc-heading">
-                        <button class="accordion-button justify-content-center collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#toc-collapse" aria-expanded="false" aria-controls="toc-collapse">TOC</button>
-                    </h2>
-                    <div id="toc-collapse" class="accordion-collapse collapse" aria-labelledby="toc-heading" data-bs-parent="#toc-accordion">
-                        <div class="accordion-body"><ul class="m-0" data-toc></ul></div>
+    <div>
+        <div>
+            <div class="px-4 pt-4 pb-2 mb-2">
+                <div class="text-center">
+                    <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
+                    <p>
+                        <a href="install.html" class="me-3"><i class="bi bi-cassette-fill me-2"></i>Install</a>
+                        <a href="usage.html" class="me-3"><i class="bi bi-terminal me-2"></i>Usage</a>
+                        <a href="https://github.com/mcandre/buttery" class="me-3"><i class="bi bi-github me-2"></i>GitHub</a>
+                        <a href="https://github.com/sponsors/mcandre" class="me-3"><i class="bi bi-balloon-heart me-2"></i>Sponsor</a>
+                    </p>
+                    <p><em>a video editor with manual motion smoothing</em></p>
+                </div>
+                <div class="mx-auto w-75">
+                    <div class="mt-2 mx-auto mb-2">
+                        <div class="accordion" id="toc-accordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header mb-0 pb-0" id="toc-heading">
+                                    <button class="accordion-button justify-content-center collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#toc-collapse" aria-expanded="false" aria-controls="toc-collapse">TOC</button>
+                                </h2>
+                                <div id="toc-collapse" class="accordion-collapse collapse" aria-labelledby="toc-heading" data-bs-parent="#toc-accordion">
+                                    <div class="accordion-body"><ul class="m-0" data-toc></ul></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+    <div>
+        <div>
+            <div class="px-4 mx-auto w-75 mb-2">
             <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
             <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
             <h2 id="example"><a class="header-anchor" href="#example">Example</a></h2>
@@ -165,6 +182,9 @@
             <pre>buttery -help</pre>
         </div>
     </div>
+    <footer class="p-2 text-center border-top" style="background-color: var(--bs-tertiary-bg);">
+        <span><em>Copyright (c) 2023, Andrew Pennebaker. All rights reserved. 🍑 End transmission.</em></span>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/jquery.toc@0.4.0/jquery.toc.min.js"></script>
