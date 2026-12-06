@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="layout.css">
     <link rel="stylesheet" href="pastel.css">
     <link rel="stylesheet" href="disable-scroll-physics.css">
+    <link rel="stylesheet" href="icons.css">
 </head>
 <body>
     <div class="bg-fade-box position-relative overflow-hidden cib cib--curl">
@@ -71,119 +72,100 @@
                         <thead>
                             <tr>
                                 <th scope="col" class="pe-4">System</th>
-                                <th scope="col">Architecture</th>
+                                <th scope="col" colspan="4">ISA</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <!-- https://icon-sets.iconify.design/ -->
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M1.64 0C.735 0 0 .736 0 1.64v20.72C0 23.265.736 24 1.64 24h20.72c.904 0 1.64-.736 1.64-1.64V1.64C24 .735 23.264 0 22.36 0Zm8.56 2.42h3.6v3.6h1.912L12 10.22l-3.713-4.2H10.2Zm1.331 8.4h1.313c.103 0 .169.177.169.394v1.368c.417.096.81.266 1.162.488l.975-.975c.153-.153.32-.223.394-.15l.918.919c.074.073.004.24-.15.393l-.975.975c.223.352.393.745.488 1.163h1.369c.217 0 .394.065.394.169v1.312c0 .104-.177.169-.394.169h-1.369a3.7 3.7 0 0 1-.487 1.162l.974.975c.154.154.224.32.15.394l-.918.919c-.074.073-.24.003-.394-.15l-.975-.975a3.7 3.7 0 0 1-1.163.487v1.37c0 .216-.065.393-.168.393H11.53c-.103 0-.169-.177-.169-.394v-1.369a3.7 3.7 0 0 1-1.162-.487l-.975.975c-.153.153-.32.223-.394.15l-.918-.919c-.074-.073-.004-.24.15-.394l.974-.975a3.7 3.7 0 0 1-.487-1.162H7.181c-.217 0-.393-.065-.393-.169v-1.312c0-.104.176-.17.393-.17H8.55a3.7 3.7 0 0 1 .487-1.162l-.974-.975c-.154-.153-.224-.32-.15-.393l.918-.92c.074-.072.24-.002.394.15l.975.976a3.7 3.7 0 0 1 1.163-.488v-1.368c0-.217.065-.394.168-.394m.656 3.731c-.917 0-1.668.752-1.668 1.669s.751 1.669 1.669 1.669c.917 0 1.668-.752 1.668-1.67c0-.916-.751-1.668-1.669-1.668" /></svg>
+                                        <span class="flex-shrink-0 ni-appimage"></span>
                                         <span>Linux (AppImage)</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage" class="text-nowrap">ARM</a>
-                                        <a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage" class="text-nowrap">Intel</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a></td>
+                                <td class="pe-3"></td>
+                                <td></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32"><path fill="currentColor" d="M18.505 16.907c-.532 0 .109.265.801.375c.188-.136.36-.297.521-.443c-.432.099-.88.12-1.323.068zm2.855-.71c.307-.437.536-.916.624-1.411c-.077.359-.265.667-.437.973c-1 .625-.093-.359 0-.744c-1.068 1.344-.145.796-.187 1.181zm1.041-2.728c.068-.964-.188-.667-.265-.297c.093.057.171.667.265.297M16.505.412c.265.057.599.093.563.161c.307-.068.369-.136-.573-.161zm.563.161l-.204.041l.188-.016V.573zm8.828 13.255c.025.855-.271 1.265-.511 2l-.464.24c-.375.719.037.463-.228 1.036c-.589.521-1.787 1.631-2.163 1.735c-.265 0 .188-.333.256-.453c-.787.536-.641.803-1.828 1.136l-.037-.084c-2.963 1.391-7.067-1.359-7-5.12c-.041.229-.093.177-.161.271a4.73 4.73 0 0 1 2.667-4.667a4.48 4.48 0 0 1 4.975.641a4.46 4.46 0 0 0-3.631-1.735c-1.573.011-3.036 1.011-3.531 2.093c-.803.505-.891 1.959-1.24 2.215c-.479 3.463.88 4.957 3.172 6.719c.359.249.109.281.161.463a6.25 6.25 0 0 1-2.041-1.547c.307.443.629.88 1.068 1.213c-.735-.239-1.693-1.729-1.975-1.796c1.24 2.213 5.041 3.891 7.016 3.067a8.3 8.3 0 0 1-3.109-.375c-.437-.213-1.027-.683-.932-.76A7.74 7.74 0 0 0 24.229 19c.583-.469 1.24-1.255 1.421-1.265c-.265.427.057.213-.156.583c.584-.957-.265-.396.609-1.651l.323.437c-.12-.797.985-1.755.88-3.011c.256-.4.267.401 0 1.292c.387-.984.105-1.131.199-1.948c.109.271.24.563.307.844c-.239-.932.267-1.599.376-2.136c-.12-.067-.376.401-.428-.708c0-.489.136-.265.188-.369c-.109-.068-.349-.428-.511-1.147c.109-.176.297.439.459.453c-.109-.563-.271-1-.271-1.443c-.453-.905-.156.136-.532-.401c-.453-1.452.401-.333.453-.984c.719 1.027 1.12 2.615 1.308 3.281a13 13 0 0 0-.657-2.349c.215.095-.343-1.651.281-.495a10.4 10.4 0 0 0-4.88-5.848c.24.224.563.515.443.557c-1-.6-.828-.641-.973-.891c-.813-.333-.871.025-1.417 0c-1.547-.829-1.839-.735-3.249-1.272l.068.308c-1.032-.333-1.204.135-2.308 0c-.068-.052.36-.188.703-.24c-.984.136-.932-.187-1.905.041c.229-.171.479-.28.735-.427c-.797.052-1.923.469-1.573.093c-1.317.6-3.651 1.428-4.959 2.652l-.041-.292c-.599.719-2.615 2.145-2.771 3.079l-.177.041c-.308.531-.505 1.135-.76 1.683c-.396.692-.6.265-.532.369c-.801 1.631-1.197 3-1.547 4.135c.24.36 0 2.199.093 3.677c-.4 7.281 5.12 14.365 11.147 16c.896.308 2.197.308 3.323.333c-1.323-.369-1.495-.197-2.776-.651c-.932-.427-1.136-.932-1.787-1.505l.265.464c-1.292-.453-.76-.557-1.812-.891l.281-.36c-.417-.041-1.109-.708-1.297-1.083l-.453.015c-.547-.667-.839-1.161-.812-1.547l-.145.267c-.172-.281-2.027-2.532-1.068-2.011c-.172-.161-.412-.271-.667-.735l.187-.229c-.463-.583-.853-1.359-.828-1.599c.271.317.428.401.604.443c-1.176-2.896-1.239-.161-2.135-2.937l.197-.027c-.129-.213-.239-.453-.344-.677l.079-.801c-.839-.984-.24-4.136-.12-5.865c.095-.724.708-1.468 1.172-2.64l-.276-.052c.532-.948 3.12-3.828 4.317-3.683c.573-.735-.119 0-.239-.187c1.281-1.319 1.681-.933 2.531-1.172c.937-.537-.797.213-.359-.204c1.604-.396 1.135-.932 3.228-1.129c.215.129-.52.187-.692.343c1.333-.651 4.197-.489 6.079.365c2.171 1.025 4.613 4.011 4.708 6.839l.104.025c-.052 1.136.177 2.428-.224 3.615l.265-.563zM12.719 17.64l-.068.376c.349.463.631.968 1.068 1.344c-.317-.625-.557-.881-1-1.735zm.828-.041c-.187-.197-.292-.453-.411-.692c.104.427.343.801.572 1.172zm14.589-3.172l-.095.199a9.4 9.4 0 0 1-.921 2.948a8.9 8.9 0 0 0 1-3.147zM16.599.161c.36-.135.88-.068 1.265-.161c-.489.041-.984.068-1.463.136l.197.025zM4.016 6.855c.088.76-.579 1.067.145.557c.401-.881-.145-.24-.135-.557zm-.844 3.546c.161-.521.203-.828.265-1.12c-.464.583-.224.703-.265 1.104z" /></svg>
+                                        <span class="flex-shrink-0 ni-debian"></span>
                                         <span>Debian</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_arm64.deb" class="text-nowrap">ARM</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_amd64.deb" class="text-nowrap">Intel</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_loong64.deb" class="text-nowrap">Loong</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_riscv64.deb" class="text-nowrap">RISC-V</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_arm64.deb">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_amd64.deb">Intel</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_loong64.deb">Loong</a></td>
+                                <td class="text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/deb/buttery_0.0.41_riscv64.deb">RISC-V</a></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32"><path fill="currentColor" d="M6.427 23.031c-.911 0-1.739-.744-1.739-1.651s.744-1.656 1.739-1.656c1 0 1.751.745 1.751 1.656c0 .907-.833 1.651-1.745 1.651zm21.349-9.015c-.183-1.323-1-2.401-2.079-3.224l-.421-.333l-.339.411c-.656.745-.921 2.068-.839 3.057c.079.751.317 1.495.74 2.073c-.344.177-.76.333-1.084.505c-.76.249-1.5.333-2.239.333H.13l-.084.489a9.4 9.4 0 0 0 .751 4.724l.328.579v.077c2 3.313 5.557 4.803 9.437 4.803c7.459 0 13.573-3.224 16.473-10.177c1.901.083 3.819-.412 4.719-2.235l.24-.411l-.396-.251c-1.083-.661-2.563-.749-3.801-.416l-.027.005zm-10.677-1.323H13.86v3.228h3.239zm0-4.057H13.86v3.228h3.239zm0-4.141H13.86v3.229h3.239zm3.958 8.198h-3.219v3.228h3.229v-3.228zm-11.994 0H5.844v3.228h3.229v-3.228zm4.036 0H9.902v3.228h3.219v-3.228zm-8.036 0H1.864v3.228h3.24v-3.228zm8.036-4.057H9.902v3.228h3.219V8.64zm-4.058 0H5.849v3.228h3.219V8.64l-.021-.004z" /></svg>
+                                        <span class="flex-shrink-0 ni-docker"></span>
                                         <span>Docker</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://hub.docker.com/r/n4jm4/buttery" class="text-nowrap">ARM</a>
-                                        <a href="https://hub.docker.com/r/n4jm4/buttery" class="text-nowrap">Intel</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://hub.docker.com/r/n4jm4/buttery">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://hub.docker.com/r/n4jm4/buttery">Intel</a></td>
+                                <td class="pe-3"></td>
+                                <td class="text-nowrap"><a href="https://hub.docker.com/r/n4jm4/buttery">RISC-V</a></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32"><path fill="currentColor" d="M31.636.787c1.692 1.692-3.005 9.145-3.803 9.943c-.797.792-2.812.063-4.511-1.636c-1.697-1.692-2.427-3.713-1.629-4.509c.791-.792 8.244-5.496 9.943-3.797zM7.849 2.579C5.254 1.11 1.573-.526.401.646C-.787 1.834.906 5.605 2.39 8.198a15.94 15.94 0 0 1 5.459-5.619m21.198 7.566c.24.808.199 1.475-.192 1.86c-.901.907-3.344-.057-5.543-2.151a8 8 0 0 1-.452-.433c-.797-.791-1.417-1.64-1.813-2.421c-.771-1.38-.964-2.599-.38-3.183c.317-.317.823-.405 1.443-.291c.407-.256.88-.543 1.407-.833A15.4 15.4 0 0 0 16.408.958C7.903.958 1.012 7.854 1.012 16.354c0 8.505 6.891 15.4 15.396 15.4s15.4-6.895 15.4-15.4c0-2.745-.724-5.319-1.984-7.552q-.368.678-.776 1.343z" /></svg>
+                                        <span class="flex-shrink-0 ni-freebsd"></span>
                                         <span>FreeBSD</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/freebsd-aarch64/buttery-0.0.41.pkg" class="text-nowrap">ARM</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/freebsd-amd64/buttery-0.0.41.pkg" class="text-nowrap">Intel</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/freebsd-aarch64/buttery-0.0.41.pkg">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/freebsd-amd64/buttery-0.0.41.pkg">Intel</a></td>
+                                <td class="pe-3"></td>
+                                <td></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 26 26"><path fill="currentColor" d="M23.934 18.947c-.598 1.324-.884 1.916-1.652 3.086c-1.073 1.634-2.588 3.673-4.461 3.687c-1.666.014-2.096-1.087-4.357-1.069c-2.261.011-2.732 1.089-4.4 1.072c-1.873-.017-3.307-1.854-4.381-3.485c-3.003-4.575-3.32-9.937-1.464-12.79C4.532 7.425 6.61 6.237 8.561 6.237c1.987 0 3.236 1.092 4.879 1.092c1.594 0 2.565-1.095 4.863-1.095c1.738 0 3.576.947 4.889 2.581c-4.296 2.354-3.598 8.49.742 10.132M16.559 4.408c.836-1.073 1.47-2.587 1.24-4.131c-1.364.093-2.959.964-3.891 2.092c-.844 1.027-1.544 2.553-1.271 4.029c1.488.048 3.028-.839 3.922-1.99" /></svg>
+                                        <span class="flex-shrink-0 ni-apple"></span>
                                         <span>macOS</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/macos/buttery-arm64-0.0.41.pkg" class="text-nowrap">ARM</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/macos/buttery-x86_64-0.0.41.pkg" class="text-nowrap">Intel</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/macos/buttery-arm64-0.0.41.pkg">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/macos/buttery-x86_64-0.0.41.pkg">Intel</a></td>
+                                <td class="pe-3"></td>
+                                <td></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32"><path fill="currentColor" d="M21.344 17.849c2.104 0 5.145-.437 5.145-2.937a2.1 2.1 0 0 0-.052-.573l-1.249-5.443c-.292-1.199-.543-1.74-2.647-2.792c-1.629-.833-5.181-2.208-6.235-2.208c-.979 0-1.26 1.26-2.427 1.26c-1.125 0-1.959-.943-3.011-.943c-1.005 0-1.667.688-2.172 2.104c0 0-1.411 3.985-1.593 4.563a1 1 0 0 0-.036.328c0 1.552 6.099 6.636 14.276 6.636zm5.468-1.922c.292 1.376.292 1.521.292 1.704c0 2.353-2.645 3.661-6.125 3.661c-7.859.005-14.744-4.604-14.744-7.647c0-.427.083-.843.249-1.233c-2.823.14-6.484.645-6.484 3.88c0 5.292 12.541 11.812 22.469 11.812c7.613 0 9.531-3.443 9.531-6.161c0-2.14-1.849-4.568-5.183-6.016z" /></svg>
+                                        <span class="flex-shrink-0 ni-redhat"></span>
                                         <span>RHEL</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.aarch64.rpm" class="text-nowrap">ARM</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.x86_64.rpm" class="text-nowrap">Intel</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.loongarch64.rpm" class="text-nowrap">Loong</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.riscv64.rpm" class="text-nowrap">RISC-V</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.aarch64.rpm">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.x86_64.rpm">Intel</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.loongarch64.rpm">Loong</a></td>
+                                <td class="text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/rpm/buttery-0.0.41.riscv64.rpm">RISC-V</a></td>
                             </tr>
                             <tr>
                                 <td class="pe-4 text-nowrap">
                                     <div class="d-inline-flex align-items-center gap-2">
-                                        <svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32"><path fill="currentColor" d="m0 4.599l13-1.796v12.599H0zm14.599-2L32 0v15.197H14.599zM0 16.803h13v12.599L0 27.599zm14.599 0H32V32l-17.197-2.401z" /></svg>
+                                        <span class="flex-shrink-0 ni-windows"></span>
                                         <span>Windows</span>
                                     </div>
                                 </td>
-                                <td>
-                                    <div class="d-flex flex-wrap gap-2">
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/windows/buttery-0.0.41-Arm64.msi" class="text-nowrap">ARM</a>
-                                        <a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/windows/buttery-0.0.41-x64.msi" class="text-nowrap">Intel</a>
-                                    </div>
-                                </td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/windows/buttery-0.0.41-Arm64.msi">ARM</a></td>
+                                <td class="pe-3 text-nowrap"><a href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.41/windows/buttery-0.0.41-x64.msi">Intel</a></td>
+                                <td class="pe-3"></td>
+                                <td></td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <h3 id="package-faq"><a class="header-anchor" href="#package-faq">FAQ</a></h3>
                 <h4 id="package-error-not-opened"><a class="header-anchor" href="#package-error-not-opened">Error: Not Opened / Apple could not verify</a></h4>
-                <h4 id="package-resolutino-error-not-opened"><a class="header-anchor" href="#package-resolution-not-opened">Resolution</a></h5>
+                <h4 id="package-resolutino-error-not-opened"><a class="header-anchor" href="#package-resolution-not-opened">Resolution</a></h4>
                 <ol>
                     <li>Navigate to <tt>System Settings -&gt; Privacy &amp; Security -&gt; Security</tt>.</li>
                     <li>Select <tt>Open Anyway</tt>.</li>
