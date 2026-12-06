@@ -38,11 +38,11 @@ func Deadcode() error { return sh.RunV("deadcode", "./...") }
 // DockerBuild builds images.
 func DockerBuild() error { return sh.RunV("docker", "buildx", "bake", "all", "--var", fmt.Sprintf("VERSION=%s", buttery.Version)) }
 
-// DockerPush publishes test Docker images.
-func DockerPush() error { return sh.RunV("docker", "buildx", "bake", "test", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
+// DockerTest publishes test Docker images.
+func DockerTest() error { return sh.RunV("docker", "buildx", "bake", "test", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
 
-// DockerPushProd publishes production Docker images.
-func DockerPushProd() error { return sh.RunV("docker", "buildx", "bake", "production", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
+// DockerPush publishes production Docker images.
+func DockerPush() error { return sh.RunV("docker", "buildx", "bake", "production", "--var", fmt.Sprintf("VERSION=%s", buttery.Version), "--push") }
 
 // Errcheck runs errcheck.
 func Errcheck() error { return sh.RunV("errcheck", "-blank") }
@@ -81,7 +81,7 @@ func Nakedret() error { return mx.Nakedret("-l", "0") }
 func Package() error {
 	mg.Deps(Port)
 	mg.Deps(DockerBuild)
-	mg.Deps(DockerPush)
+	mg.Deps(DockerTest)
 	return sh.RunV("chiri")
 }
 
@@ -116,7 +116,7 @@ var Dest = fmt.Sprintf("%s/%s/", Bucket, Banner)
 
 // Upload sends packages to CloudFlare R2.
 func Upload() error {
-	mg.Deps(DockerPushProd)
+	mg.Deps(DockerPush)
 	mg.Deps(UploadS3)
 	return UploadGitHubReleaseArtifacts()
 }
