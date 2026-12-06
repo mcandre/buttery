@@ -112,9 +112,9 @@ h4 tt:has(+ tt) {
 } */
 
 .btn-no-hover {
-    --bs-btn-hover-bg: var(--bs-btn-bg);
-    --bs-btn-hover-border-color: var(--bs-btn-border-color);
-    --bs-btn-hover-color: var(--bs-btn-color);
+    --bs-btn-hover-bg: transparent !important;
+    --bs-btn-hover-border-color: var(--bs-btn-border-color) !important;
+    --bs-btn-hover-color: var(--bs-btn-color) !important;
 }
 
 .pre-wrapper {
