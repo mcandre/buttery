@@ -15,8 +15,6 @@ For advanced operations, such as linting, we further supplement with some softwa
 * [Rust](https://rust-lang.org/)
 * Provision additional dev tools with `make -f install.mk`
 
-For details on provisioning C/C++ components, see [NATIVE](NATIVE.md).
-
 ## Recommended
 
 * [asdf](https://asdf-vm.com/)
