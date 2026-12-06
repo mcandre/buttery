@@ -3,7 +3,7 @@
 .PHONY: all
 
 all:
-	cargo install --force chiri@0.0.18
+	cargo install --force chiri@0.0.19
 	go install golang.org/x/tools/cmd/deadcode@latest
 	go install golang.org/x/tools/cmd/goimports@latest
 	go install golang.org/x/tools/cmd/stringer@latest
