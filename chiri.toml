@@ -22,8 +22,9 @@ petal.terminal = "true"
 petal.chipset = "x86_64"
 petal.executable = "usr/bin/buttery"
 petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/amd64"
-dest."usr/share/metainfo" = "metainfo"
 
 [[pkg]]
 kind = "appimage"
@@ -33,8 +34,9 @@ petal.terminal = "true"
 petal.chipset = "aarch64"
 petal.executable = "usr/bin/buttery"
 petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/arm64"
-dest."usr/share/metainfo" = "metainfo"
 
 [[pkg]]
 kind = "deb"

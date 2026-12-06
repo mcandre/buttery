@@ -1,0 +1,23 @@
+#!/bin/sh
+unset IFS
+set -eu
+
+EXECUTABLE='usr/bin/buttery'
+
+if [ -n "$APPIMAGE" ]; then
+    appimage_path="$(dirname "$APPIMAGE")"
+
+    if [ -d "${appimage_path}/squashfs-root" ]; then
+        export APPDIR="$appimage_path/squashfs-root"
+    fi
+fi
+
+if [ -z "$APPDIR" ]; then
+    export APPDIR="$(dirname "$(readlink -f "$0")")"
+fi
+
+cd "$APPDIR"
+
+export LD_LIBRARY_PATH="${APPDIR}/lib:${APPDIR}/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+
+exec "$EXECUTABLE" "$@"
