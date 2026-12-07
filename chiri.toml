@@ -4,6 +4,7 @@
 name = "buttery"
 identifier = "com.github.mcandre.buttery"
 version = "0.0.42"
+rev = "1"
 maintainer = "Andrew Pennebaker <n4jm4@pm.me>"
 manufacturer = "YelloSoft"
 summary = "GIF editor"
@@ -37,6 +38,26 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "arch"
+petal.chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "arch"
+petal.chipset = "aarch64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "arch"
+petal.chipset = "loong64"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "arch"
+petal.chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
 
 [[pkg]]
 kind = "deb"
