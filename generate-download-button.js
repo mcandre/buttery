@@ -1,5 +1,6 @@
 const appName = 'buttery';
-const appVersion = '0.0.41';
+const appVersion = '0.0.43';
+const appRev = '1';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
     ['FreeBSD', 'arm64'],
@@ -12,7 +13,7 @@ const supportedPlatforms = [
     ['Windows', 'x86_64'],
 ];
 
-function download_link(base_url, name, version, os, chipset) {
+function download_link(base_url, name, version, rev, os, chipset) {
     switch (os) {
     case 'FreeBSD':
         let chipsetFreeBSD = '';
@@ -26,7 +27,7 @@ function download_link(base_url, name, version, os, chipset) {
             break;
         }
 
-        return `${base_url}/freebsd-${chipsetFreeBSD}/${name}-${version}.pkg`;
+        return `${base_url}/freebsd-${chipsetFreeBSD}/${name}-${version}_${rev}.pkg`;
     case 'Linux':
         let chipsetAppImage = '';
 
@@ -52,7 +53,7 @@ function download_link(base_url, name, version, os, chipset) {
             break;
         }
 
-        return `${base_url}/macos/${name}-${chipsetMacOS}-${version}.pkg`;
+        return `${base_url}/macos/${name}-${chipsetMacOS}-${version}-${rev}.pkg`;
     case 'Windows':
         let chipsetWindows = '';
 
@@ -65,7 +66,7 @@ function download_link(base_url, name, version, os, chipset) {
             break;
         }
 
-        return `${base_url}/windows/${name}-${version}-${chipsetWindows}.msi`;
+        return `${base_url}/windows/${name}-${version}.${rev}-${chipsetWindows}.msi`;
     }
 }
 
@@ -82,12 +83,11 @@ new UAParser().getResult().withClientHints().then(result => {
     if (isSupported) {
         const a = document.createElement('a');
         a.id = 'download-button';
-        a.href = download_link(u, appName, appVersion, os, chipset);
+        a.href = download_link(u, appName, appVersion, appRev, os, chipset);
         a.classList.add(
             'btn',
             'btn-lg',
             'btn-warning',
-            // 'btn-no-hover',
         );
         a.role = 'button';
         a.innerHTML = 'Download<i class="bi bi-download ms-2"></i>';
