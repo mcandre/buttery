@@ -1,4 +1,5 @@
 .chiri/
+.runtimes/
 bin/
 cover.html
 # Created by https://www.toptal.com/developers/gitignore/api/go

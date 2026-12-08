@@ -3,8 +3,10 @@
 package main
 
 import (
+	"errors"
 	"fmt"
 	"io/fs"
+	"os"
 	"path"
 	"path/filepath"
 
@@ -23,14 +25,38 @@ func Audit() error { return Govulncheck() }
 // Build compiles Go projects.
 func Build() error { return sh.RunV("go", "build", "./...") }
 
+// CacheRuntimes runs cache-runtimes.
+func CacheRuntimes() error {
+	const AppImageRuntimeCacheBaseDir = ".runtimes"
+
+	_, err := os.Stat(AppImageRuntimeCacheBaseDir)
+
+	if err == nil {
+		return nil
+	}
+
+	if !errors.Is(err, os.ErrNotExist) {
+		return err
+	}
+
+	return sh.RunV("./cache-runtimes")
+}
+
 // Clean removes artifacts.
-func Clean() error { mg.Deps(CleanPackages); return CleanArtifacts() }
+func Clean() error {
+	mg.Deps(CleanPackages)
+	mg.Deps(CleanRuntimes)
+	return CleanArtifacts()
+}
 
 // CleanArtifacts removes artifacts.
 func CleanArtifacts() error { return sh.RunV("tuco", "-clean") }
 
 // CleanPackages removes OS package artifacts.
 func CleanPackages() error { return sh.RunV("chiri", "-c") }
+
+// CleanRuntimes removes AppImage runtime cache.
+func CleanRuntimes() error { return sh.RunV("./cache-runtimes", "-c") }
 
 // Deadcode runs deadcode.
 func Deadcode() error { return sh.RunV("deadcode", "./...") }
@@ -82,6 +108,7 @@ func Package() error {
 	mg.Deps(Port)
 	mg.Deps(DockerBuild)
 	mg.Deps(DockerTest)
+	mg.Deps(CacheRuntimes)
 	return sh.RunV("chiri")
 }
 

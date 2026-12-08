@@ -10,9 +10,10 @@
 .github/
 .gitignore
 .rubberstamp
+.runtimes/
 .tool-versions
 AppDir/
-bin/
+cache-runtimes
 examples/
 magefile.go
 # Created by https://www.toptal.com/developers/gitignore/api/go

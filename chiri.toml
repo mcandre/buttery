@@ -17,6 +17,7 @@ url = "https://github.com/mcandre/buttery"
 
 [[pkg]]
 kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-x86_64"
 petal.filename = "buttery-x86_64.AppImage"
 petal.categories = "Graphics"
 petal.terminal = "true"
@@ -29,6 +30,7 @@ dest."usr/bin" = "bin/buttery/linux/amd64"
 
 [[pkg]]
 kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-aarch64"
 petal.filename = "buttery-aarch64.AppImage"
 petal.categories = "Graphics"
 petal.terminal = "true"
@@ -38,6 +40,32 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-loongarch64"
+petal.filename = "buttery-loongarch64.AppImage"
+petal.categories = "Graphics"
+petal.terminal = "true"
+petal.chipset = "loongarch64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-riscv64"
+petal.filename = "buttery-riscv64.AppImage"
+petal.categories = "Graphics"
+petal.terminal = "true"
+petal.chipset = "riscv64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
 
 [[pkg]]
 kind = "arch"

@@ -1,0 +1,73 @@
+#!/bin/bash
+unset IFS
+set -eu
+
+# https://github.com/VHSgunzo/uruntime
+
+APPIMAGE_ISAS=(
+    'aarch64'
+    'loongarch64'
+    # 'ppc64'
+    # 'ppc64le'
+    'riscv64'
+    'x86_64'
+)
+
+VARIANTS=(
+    # 'runimage'
+    # 'runimage-squashfs'
+    # 'runimage-dwarfs'
+    # 'appimage'
+    # 'appimage-lite'
+    'appimage-squashfs'
+    # 'appimage-squashfs-lite'
+    # 'appimage-dwarfs'
+    # 'appimage-dwarfs-lite'
+)
+
+usage() {
+    printf "Usage: %s [OPTIONS]\n" "$0"
+    printf "\n"
+    printf -- "-c\tClear cache\n"
+    printf -- "-h\tShow usage menu\n"
+}
+
+RUNTIME_VERSION='0.8.5'
+RUNTIME_CACHE_BASE_DIR='.runtimes'
+CLEAR_CACHE='0'
+
+while [ "$#" -ge 1 ]; do
+    case "$1" in
+    '-c')
+        shift
+        CLEAR_CACHE='1'
+        break
+        ;;
+    '-h')
+        shift
+        usage
+        exit
+        ;;
+    *)
+        usage
+        exit 1
+        ;;
+    esac
+done
+
+if [ "$CLEAR_CACHE" -eq '1' ]; then
+    rm -rf "$RUNTIME_CACHE_BASE_DIR"
+    exit
+fi
+
+mkdir -p "$RUNTIME_CACHE_BASE_DIR"
+
+for APPIMAGE_ISA in "${APPIMAGE_ISAS[@]}"; do
+    for VARIANT in "${VARIANTS[@]}"; do
+        BASENAME="uruntime-${VARIANT}-${APPIMAGE_ISA}"
+        URL="https://github.com/VHSgunzo/uruntime/releases/download/v${RUNTIME_VERSION}/${BASENAME}"
+        FILENAME="${RUNTIME_CACHE_BASE_DIR}/${BASENAME}"
+
+        curl --proto '=https' --tlsv1.2 -sSLfo "$FILENAME" "$URL"
+    done
+done
