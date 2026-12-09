@@ -3,7 +3,7 @@
 [petal]
 name = "buttery"
 identifier = "com.github.mcandre.buttery"
-version = "0.0.44"
+version = "0.0.45"
 rev = "1"
 maintainer = "Andrew Pennebaker <n4jm4@pm.me>"
 manufacturer = "YelloSoft"
