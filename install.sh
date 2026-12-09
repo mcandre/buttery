@@ -9,6 +9,12 @@ case "$UNAME_M" in
     'aarch64' | 'arm64')
         ISA_APPIMAGE='aarch64'
         ;;
+    'loong64' | 'loongarch64')
+        ISA_APPIMAGE='loongarch64'
+        ;;
+    'riscv64')
+        ISA_APPIMAGE='riscv64'
+        ;;
     'x86_64' | 'amd64')
         ISA_APPIMAGE='x86_64'
         ;;

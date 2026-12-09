@@ -1,11 +1,13 @@
 const appName = 'buttery';
-const appVersion = '0.0.43';
+const appVersion = '0.0.44';
 const appRev = '1';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
     ['FreeBSD', 'arm64'],
     ['FreeBSD', 'x86_64'],
     ['Linux', 'arm64'],
+    ['Linux', 'loong64'],
+    ['Linux', 'riscv64'],
     ['Linux', 'x86_64'],
     ['macOS', 'arm64'],
     ['macOS', 'x86_64'],
@@ -34,6 +36,12 @@ function download_link(base_url, name, version, rev, os, chipset) {
         switch (chipset) {
         case 'arm64':
             chipsetAppImage = 'aarch64';
+            break;
+        case 'loong64':
+            chipsetAppImage = 'loongarch64';
+            break;
+        case 'riscv64':
+            chipsetAppImage = 'riscv64';
             break;
         case 'x86_64':
             chipsetAppImage = 'x86_64';
