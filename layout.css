@@ -11,6 +11,46 @@
     }
 }
 
+.pkg-grid {
+    display: grid;
+    grid-template-columns: max-content repeat(4, max-content);
+    column-gap: 1rem;
+    row-gap: 0.75rem;
+    align-items: center;
+}
+
+.pkg-row {
+    display: contents;
+}
+
+.pkg-sys {
+    padding-right: 0.5rem;
+}
+
+@media (max-width: 575.98px) {
+    .pkg-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .pkg-header {
+        display: none;
+    }
+
+    .pkg-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.25rem 1rem;
+    }
+
+    .pkg-sys {
+        flex: 0 0 100%;
+        padding-right: 0;
+    }
+}
+
 h1, h2, h3, h4, h5, h6 {
     font-family: Play, monospace;
     font-weight: 400;
