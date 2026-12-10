@@ -20,67 +20,6 @@ body > div:last-of-type > div > .px-4 {
     justify-content: space-between;
 }
 
-/* Mobile */
-@media (max-width: 767.98px) {
-    .w-25,
-    .w-50,
-    .w-75 {
-        width: 100% !important;
-    }
-
-    form {
-        max-width: 100%;
-    }
-}
-
-/* Wide / 4K viewports: keep top spacing identical across index.html, install.html, and usage.html */
-@media (min-width: 768px) {
-    body > div:first-of-type .px-4.pt-4 {
-        padding-top: clamp(0.75rem, 2dvh, 1.5rem) !important;
-    }
-
-    h1, h2, h3, h4, h5, h6 {
-        margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
-    }
-
-    p,
-    ul,
-    pre {
-        margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
-    }
-
-    footer {
-        padding-top: clamp(0.5rem, 1.2dvh, 1rem) !important;
-        padding-bottom: clamp(0.5rem, 1.2dvh, 1rem) !important;
-    }
-}
-
-@media (max-width: 575.98px) {
-    .pkg-grid {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 1rem;
-    }
-
-    .pkg-header {
-        display: none;
-    }
-
-    .pkg-row {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 0.25rem 1rem;
-    }
-
-    .pkg-sys {
-        flex: 0 0 100%;
-        padding-right: 0;
-    }
-}
-
 .pkg-grid {
     display: grid;
     grid-template-columns: max-content repeat(4, max-content);
@@ -101,7 +40,7 @@ body > div:last-of-type > div > .px-4 {
 h1, h2, h3, h4, h5, h6 {
     font-family: Play, monospace;
     font-weight: 400;
-    margin-bottom: 1.125rem;
+    margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
     text-decoration: none;
 }
 
@@ -147,6 +86,16 @@ h1 a {
     text-decoration: none;
     --bs-btn-active-bg: transparent !important;
     --bs-btn-active-color: var(--bs-btn-border-color) !important;
+}
+
+p,
+ul,
+pre {
+    margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
+}
+
+body > div:first-of-type .px-4.pt-4 {
+    padding-top: clamp(0.75rem, 2dvh, 1.5rem) !important;
 }
 
 .accordion-header {
@@ -323,4 +272,59 @@ footer p:first-child {
 
 footer p:last-child {
     margin-bottom: 0;
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    .w-25,
+    .w-50,
+    .w-75 {
+        width: 100% !important;
+    }
+
+    form {
+        max-width: 100%;
+    }
+
+    .pkg-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .pkg-header {
+        display: none;
+    }
+
+    .pkg-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0.25rem 0.75rem;
+    }
+
+    .pkg-row > span:empty {
+        display: none;
+    }
+
+    .pkg-sys {
+        flex: 0 0 100%;
+        padding-right: 0;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        margin-bottom: 1.125rem;
+    }
+
+    p,
+    ul,
+    pre {
+        margin-bottom: 1rem;
+    }
+
+    body > div:first-of-type .px-4.pt-4 {
+        padding-top: 1.5rem !important;
+    }
 }
