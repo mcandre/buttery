@@ -26,6 +26,13 @@ $(function () {
     }
 
     const isMobile = () => window.matchMedia('(max-width: 767.98px)').matches;
+
+    const hideSidebar = () => {
+        if (sidebarEl.classList.contains('show')) {
+            bootstrap.Collapse.getOrCreateInstance(sidebarEl).hide();
+        }
+    };
+
     const hideMobileSidebar = () => {
         if (isMobile() && sidebarEl.classList.contains('show')) {
             bootstrap.Collapse.getOrCreateInstance(sidebarEl).hide();
@@ -35,20 +42,21 @@ $(function () {
     // Close when tapping a TOC link on mobile
     $toc.on('click', 'a', hideMobileSidebar);
 
-    // Close when tapping outside the sidebar or toggle button on mobile
+    // Close when tapping outside the sidebar or toggle button.
     document.addEventListener('click', (event) => {
-        if (!isMobile() || !sidebarEl.classList.contains('show')) {
+        if (!sidebarEl.classList.contains('show')) {
             return;
         }
+
         if (!sidebarEl.contains(event.target) && !event.target.closest('.sidebar-toggle')) {
-            hideMobileSidebar();
+            hideSidebar();
         }
     });
 
     // Close on Escape
-    document.addEventListener('keydown', (event) => {
+    document.addEventListener('keyup', (event) => {
         if (event.key === 'Escape') {
-            hideMobileSidebar();
+            hideSidebar();
         }
     });
 });
