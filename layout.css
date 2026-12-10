@@ -18,6 +18,7 @@ body {
     align-items: center;
     background: transparent;
     border: 0;
+    box-shadow: none;
     color: var(--bs-secondary-color);
     cursor: pointer;
     display: inline-flex;
@@ -25,15 +26,23 @@ body {
     height: 3.125rem;
     justify-content: center;
     left: 0.75rem;
+    outline: none;
     padding: 0;
     position: absolute;
+    -webkit-tap-highlight-color: transparent;
     top: 0.25rem;
+    user-select: none;
     width: 2.5rem;
     z-index: 1030;
 }
 
 .sidebar-toggle:hover,
-.sidebar-toggle:focus-visible {
+.sidebar-toggle:focus,
+.sidebar-toggle:focus-visible,
+.sidebar-toggle:active {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
     color: var(--bs-body-color);
     outline: none;
 }
@@ -331,8 +340,6 @@ footer p:last-child {
     }
 
     body:has(#toc-sidebar.show) .sidebar-toggle {
-        background-color: rgba(255, 255, 255, 0.08);
-        border-radius: 4px;
         color: var(--bs-body-color);
         left: 0.75rem;
     }
