@@ -98,12 +98,6 @@ body > div:first-of-type .px-4.pt-4 {
     padding-top: clamp(0.75rem, 2dvh, 1.5rem) !important;
 }
 
-.accordion-header {
-    color: var(--bs-body-bg) !important;
-    background-color: var(--bs-primary) !important;
-    border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
-}
-
 img {
     margin-right: 0.5em;
     vertical-align: middle;
@@ -212,6 +206,16 @@ h4 tt:has(+ tt) {
     --bs-accordion-btn-focus-box-shadow: none;
     max-width: 100%;
     width: fit-content;
+}
+
+.accordion-header {
+    color: var(--bs-body-bg) !important;
+    background-color: var(--bs-primary) !important;
+    border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
+}
+
+.accordion-item {
+    overflow: hidden;
 }
 
 .accordion-button,
