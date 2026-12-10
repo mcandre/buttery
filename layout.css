@@ -200,10 +200,12 @@ h4 tt:has(+ tt) {
     --bs-accordion-active-bg: transparent;
     --bs-accordion-active-color: inherit;
     --bs-accordion-bg: transparent;
+    --bs-accordion-border-radius: 3px;
     --bs-accordion-btn-bg: transparent;
     --bs-accordion-btn-color: inherit;
     --bs-accordion-btn-focus-border-color: transparent;
     --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-inner-border-radius: 2px;
     max-width: 100%;
     width: fit-content;
 }
@@ -214,7 +216,12 @@ h4 tt:has(+ tt) {
     border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
 }
 
+.accordion-header:has(.accordion-button.collapsed) {
+    border-bottom: 0;
+}
+
 .accordion-item {
+    border-radius: 3px;
     overflow: hidden;
 }
 
@@ -225,6 +232,7 @@ h4 tt:has(+ tt) {
 .accordion-button:focus-visible,
 .accordion-button:active {
     background-color: transparent !important;
+    border-radius: 2px !important;
     box-shadow: none !important;
     outline: none !important;
     color: inherit !important;
