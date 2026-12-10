@@ -14,200 +14,200 @@
     <link rel="stylesheet" href="pastel.css">
 </head>
 <body>
-    <div>
-        <div>
-            <div class="px-4 pt-4">
-                <div class="text-center">
-                    <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
-                    <p>
-                        <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-cassette-fill me-1"></i>Install</a>
-                        <a href="usage.html" class="me-2 text-nowrap"><i class="bi bi-terminal me-1"></i>Usage</a>
-                        <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
-                        <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
-                    </p>
-                    <p><em>a video editor with manual motion smoothing</em></p>
-                </div>
-                <div class="mx-auto w-75">
-                    <div class="mt-2 mx-auto mb-2">
-                        <div class="accordion" id="toc-accordion">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header mb-0 pb-0" id="toc-heading">
-                                    <button class="accordion-button justify-content-center collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#toc-collapse" aria-expanded="false" aria-controls="toc-collapse">TOC</button>
-                                </h2>
-                                <div id="toc-collapse" class="accordion-collapse collapse" aria-labelledby="toc-heading" data-bs-parent="#toc-accordion">
-                                    <div class="accordion-body"><ul class="m-0" data-toc></ul></div>
-                                </div>
-                            </div>
+    <div class="page-shell">
+        <aside id="toc-sidebar" class="toc-sidebar collapse">
+            <div class="toc-sidebar-scrollbox">
+                <ul class="m-0" data-toc></ul>
+            </div>
+        </aside>
+        <div class="page-main">
+            <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
+                <i class="bi bi-list"></i>
+            </button>
+            <div>
+                <div>
+                    <div class="px-4 pt-4">
+                        <div class="text-center">
+                            <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
+                            <p>
+                                <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-cassette-fill me-1"></i>Install</a>
+                                <a href="usage.html" class="me-2 text-nowrap"><i class="bi bi-terminal me-1"></i>Usage</a>
+                                <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
+                                <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
+                            </p>
+                            <p><em>a video editor with manual motion smoothing</em></p>
                         </div>
+                        <div class="mx-auto w-75">
+                            <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
+                            <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
+                            <h1 id="example"><a class="header-anchor" href="#example">Example</a></h1>
+                            <div class="px-2 table-responsive mb-4">
+                                <table class="table table-borderless align-middle w-auto mb-0">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <div class="d-flex flex-wrap gap-3">
+                                                    <div>
+                                                        <div class="fw-bold mb-2">Before</div>
+                                                        <img src="examples/homer.gif" class="img-fluid anime rounded me-0" alt="homer simpson smash cut entering bush" width="480" height="354">
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-bold mb-2">After</div>
+                                                        <img src="examples/homer.buttery.gif" class="img-fluid anime rounded me-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <pre>buttery homer.gif</pre>
+                            <h1 id="flags"><a class="header-anchor" href="#flags">Flags</a></h1>
+                            <p>buttery provides command line flags to manipulate GIFs.</p>
+                            <h2 id="flag-stitches"><a class="header-anchor" href="#flag-stitches">Stitches</a></h2>
+                            <h3 id="flag-stitch-mirror"><a class="header-anchor" href="#flag-stitch-mirror"><tt>-stitch Mirror</tt></a></h3>
+                            <p>The Mirror stitch smoothes out animations by copying frames in reverse. This is the default mode.</p>
+                            <p>As well, the GIF loop count flag is set to infinite.</p>
+                            <pre>buttery -stitch Mirror homer.gif</pre>
+                            <h3 id="flag-stitch-fade"><a class="header-anchor" href="#flag-stitch-fade"><tt>-stitch Fade</tt></a></h3>
+                            <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
+                            <p id="flag-fade-color"><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
+                            <p id="flag-fade-rate"><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
+                            <div class="px-2 table-responsive mb-4">
+                                <table class="table table-borderless align-middle w-auto mb-0">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <div class="d-flex flex-wrap gap-3">
+                                                    <div>
+                                                        <div class="fw-bold mb-2">Before</div>
+                                                        <img src="examples/red-panda.gif" class="img-fluid anime rounded me-0" alt="red panda raising up in fright" width="220" height="220">
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-bold mb-2">After</div>
+                                                        <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded me-0" alt="red panda fading to orange" width="220" height="220">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
+                            <h3 id="flag-stitch-fliph-flipv"><a class="header-anchor" href="#flag-stitch-fliph-flipv"><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></a></h3>
+                            <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
+                            <div class="px-2 table-responsive mb-4">
+                                <table class="table table-borderless align-middle w-auto mb-0">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <div class="d-flex flex-wrap gap-3">
+                                                    <div>
+                                                        <div class="fw-bold mb-2">Before</div>
+                                                        <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded me-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
+                                                    </div>
+                                                    <div>
+                                                        <div class="fw-bold mb-2">After</div>
+                                                        <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded me-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
+                            <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>
+                            <h3 id="flag-stitch-panh-panv"><a class="header-anchor" href="#flag-stitch-panh-panv"><tt>-stitch PanH</tt> / <tt>-stitch PanV</tt></a></h3>
+                            <p>Move the camera sideways, wrapping around.</p>
+                            <p id="flag-panvelocity"><tt>-panVelocity &lt;float&gt;</tt> customizes the pixel pan rate.</p>
+                            <pre>buttery -stitch PanH red-panda.gif</pre>
+                            <pre>buttery -stitch PanV red-panda.gif</pre>
+                            <h3 id="flag-stitch-shuffle"><a class="header-anchor" href="#flag-stitch-shuffle"><tt>-stitch Shuffle</tt></a></h3>
+                            <p>Rearrange frames at random, for a chaotic visual flow.</p>
+                            <pre>buttery -stitch Shuffle homer.gif</pre>
+                            <h3 id="flag-stitch-none"><a class="header-anchor" href="#flag-stitch-none"><tt>-stitch None</tt></a></h3>
+                            <p>Disable transition stitches.</p>
+                            <pre>buttery -stitch None homer.gif</pre>
+                            <h2 id="main-sequence-edits"><a class="header-anchor" href="#main-sequence-edits">Main Sequence Edits</a></h2>
+                            <p>Manipulate frame order.</p>
+                            <h3 id="flag-loopcount"><a class="header-anchor" href="#flag-loopcount"><tt>-loopCount &lt;int&gt;</tt></a></h3>
+                            <p>Set how many times to play the animation.</p>
+                            <div class="px-2 table-responsive mb-4">
+                                <table class="table table-borderless align-middle w-auto mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col" class="pe-4">Loop Count</th>
+                                            <th scope="col">Animation Plays</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="pe-4">0</td>
+                                            <td>∞</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="pe-4"><tt>N</tt></td>
+                                            <td><tt>N + 1</tt></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="pe-4">-1</td>
+                                            <td>1</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <pre>buttery -stitch None -loopCount 0 homer.gif</pre>
+                            <h3 id="flag-trimstart-trimend"><a class="header-anchor" href="#flag-trimstart-trimend"><tt>-trimStart &lt;n&gt;</tt> / <tt>-trimEnd &lt;m&gt;</tt></a></h3>
+                            <p>Drop <em>n</em> frames from the start of the animation.</p>
+                            <p>Drop <em>m</em> frames from the end of the animation.</p>
+                            <pre>buttery -trimStart 3 -trimEnd 3 red-panda.gif</pre>
+                            <h3 id="flag-trimedges"><a class="header-anchor" href="#flag-trimedges"><tt>-trimEdges &lt;n&gt;</tt></a></h3>
+                            <p>Drop <em>n</em> frames from both the start and the end of the animation.</p>
+                            <pre>buttery -trimEdges 3 red-panda.gif</pre>
+                            <h3 id="flag-window"><a class="header-anchor" href="#flag-window"><tt>-window &lt;n&gt;</tt></a></h3>
+                            <p>Truncate frames beyond the <em>n</em>th.</p>
+                            <pre>buttery -window 16 red-panda.gif</pre>
+                            <h3 id="flag-shift"><a class="header-anchor" href="#flag-shift"><tt>-shift &lt;n&gt;</tt></a></h3>
+                            <p>Rotate sequence <em>n</em> frames left.</p>
+                            <p>Negative values shift <em>n</em> frames right.</p>
+                            <pre>buttery -stitch None -shift 10 homer.gif</pre>
+                            <pre>buttery -stitch None -shift -10 homer.gif</pre>
+                            <h3 id="flag-cutinterval"><a class="header-anchor" href="#flag-cutinterval"><tt>-cutInterval &lt;n&gt;</tt></a></h3>
+                            <p>Drop every <em>n</em>th frame of a GIF.</p>
+                            <pre>buttery -cutInterval 2 homer.gif</pre>
+                            <h3 id="flag-scaledelay"><a class="header-anchor" href="#flag-scaledelay"><tt>-scaleDelay &lt;float&gt;</tt></a></h3>
+                            <p>Multiply each frame delay by a factor (default 1).</p>
+                            <pre>buttery -scaleDelay 2.0 homer.gif</pre>
+                            <h3 id="flag-transparent"><a class="header-anchor" href="#flag-transparent"><tt>-transparent</tt></a></h3>
+                            <p>Preserve alpha channel.</p>
+                            <pre>buttery -transparent cinnamoroll.gif</pre>
+                            <h2 id="metadata"><a class="header-anchor" href="#metadata">Metadata</a></h2>
+                            <p>buttery includes metadata query operations.</p>
+                            <h3 id="flag-check"><a class="header-anchor" href="#flag-check"><tt>-check</tt></a></h3>
+                            <p>Validate a GIF for basic file integrity.</p>
+                            <pre>buttery -check homer.gif</pre>
+                            <h3 id="flag-getframes"><a class="header-anchor" href="#flag-getframes"><tt>-getFrames</tt></a></h3>
+                            <p>Get the number of frames in a GIF.</p>
+                            <pre>buttery -getFrames homer.gif</pre>
+                            <h3 id="flag-version"><a class="header-anchor" href="#flag-version"><tt>-version</tt></a></h3>
+                            <p>Print version identifier.</p>
+                            <pre>buttery -version</pre>
+                            <h3 id="flag-help"><a class="header-anchor" href="#flag-help"><tt>-help</tt></a></h3>
+                            <p>Print usage menu.</p>
+                            <pre>buttery -help</pre>
+                        </div>
+                        <footer id="footer" class="p-4 text-center">
+                            <p>
+                                <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
+                                <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
+                            </p>
+                            <p class="fst-italic">
+                                Copyright (c) Andrew Pennebaker. All rights reserved.
+                            </p>
+                        </footer>
                     </div>
-                    <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
-                    <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
-                    <h1 id="example"><a class="header-anchor" href="#example">Example</a></h1>
-                    <div class="px-2 table-responsive mb-4">
-                        <table class="table table-borderless align-middle w-auto mb-0">
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex flex-wrap gap-3">
-                                            <div>
-                                                <div class="fw-bold mb-2">Before</div>
-                                                <img src="examples/homer.gif" class="img-fluid anime rounded me-0" alt="homer simpson smash cut entering bush" width="480" height="354">
-                                            </div>
-                                            <div>
-                                                <div class="fw-bold mb-2">After</div>
-                                                <img src="examples/homer.buttery.gif" class="img-fluid anime rounded me-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
-                                            </div>
-                                        </div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <pre>buttery homer.gif</pre>
-                    <h1 id="flags"><a class="header-anchor" href="#flags">Flags</a></h1>
-                    <p>buttery provides command line flags to manipulate GIFs.</p>
-                    <h2 id="flag-stitches"><a class="header-anchor" href="#flag-stitches">Stitches</a></h2>
-                    <h3 id="flag-stitch-mirror"><a class="header-anchor" href="#flag-stitch-mirror"><tt>-stitch Mirror</tt></a></h3>
-                    <p>The Mirror stitch smoothes out animations by copying frames in reverse. This is the default mode.</p>
-                    <p>As well, the GIF loop count flag is set to infinite.</p>
-                    <pre>buttery -stitch Mirror homer.gif</pre>
-                    <h3 id="flag-stitch-fade"><a class="header-anchor" href="#flag-stitch-fade"><tt>-stitch Fade</tt></a></h3>
-                    <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
-                    <p id="flag-fade-color"><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
-                    <p id="flag-fade-rate"><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
-                    <div class="px-2 table-responsive mb-4">
-                        <table class="table table-borderless align-middle w-auto mb-0">
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex flex-wrap gap-3">
-                                            <div>
-                                                <div class="fw-bold mb-2">Before</div>
-                                                <img src="examples/red-panda.gif" class="img-fluid anime rounded me-0" alt="red panda raising up in fright" width="220" height="220">
-                                            </div>
-                                            <div>
-                                                <div class="fw-bold mb-2">After</div>
-                                                <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded me-0" alt="red panda fading to orange" width="220" height="220">
-                                            </div>
-                                        </div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
-                    <h3 id="flag-stitch-fliph-flipv"><a class="header-anchor" href="#flag-stitch-fliph-flipv"><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></a></h3>
-                    <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
-                    <div class="px-2 table-responsive mb-4">
-                        <table class="table table-borderless align-middle w-auto mb-0">
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <div class="d-flex flex-wrap gap-3">
-                                            <div>
-                                                <div class="fw-bold mb-2">Before</div>
-                                                <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded me-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
-                                            </div>
-                                            <div>
-                                                <div class="fw-bold mb-2">After</div>
-                                                <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded me-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
-                                            </div>
-                                        </div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
-                    <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>
-                    <h3 id="flag-stitch-panh-panv"><a class="header-anchor" href="#flag-stitch-panh-panv"><tt>-stitch PanH</tt> / <tt>-stitch PanV</tt></a></h3>
-                    <p>Move the camera sideways, wrapping around.</p>
-                    <p id="flag-panvelocity"><tt>-panVelocity &lt;float&gt;</tt> customizes the pixel pan rate.</p>
-                    <pre>buttery -stitch PanH red-panda.gif</pre>
-                    <pre>buttery -stitch PanV red-panda.gif</pre>
-                    <h3 id="flag-stitch-shuffle"><a class="header-anchor" href="#flag-stitch-shuffle"><tt>-stitch Shuffle</tt></a></h3>
-                    <p>Rearrange frames at random, for a chaotic visual flow.</p>
-                    <pre>buttery -stitch Shuffle homer.gif</pre>
-                    <h3 id="flag-stitch-none"><a class="header-anchor" href="#flag-stitch-none"><tt>-stitch None</tt></a></h3>
-                    <p>Disable transition stitches.</p>
-                    <pre>buttery -stitch None homer.gif</pre>
-                    <h2 id="main-sequence-edits"><a class="header-anchor" href="#main-sequence-edits">Main Sequence Edits</a></h2>
-                    <p>Manipulate frame order.</p>
-                    <h3 id="flag-loopcount"><a class="header-anchor" href="#flag-loopcount"><tt>-loopCount &lt;int&gt;</tt></a></h3>
-                    <p>Set how many times to play the animation.</p>
-                    <div class="px-2 table-responsive mb-4">
-                        <table class="table table-borderless align-middle w-auto mb-0">
-                            <thead>
-                                <tr>
-                                    <th scope="col" class="pe-4">Loop Count</th>
-                                    <th scope="col">Animation Plays</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="pe-4">0</td>
-                                    <td>∞</td>
-                                </tr>
-                                <tr>
-                                    <td class="pe-4"><tt>N</tt></td>
-                                    <td><tt>N + 1</tt></td>
-                                </tr>
-                                <tr>
-                                    <td class="pe-4">-1</td>
-                                    <td>1</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <pre>buttery -stitch None -loopCount 0 homer.gif</pre>
-                    <h3 id="flag-trimstart-trimend"><a class="header-anchor" href="#flag-trimstart-trimend"><tt>-trimStart &lt;n&gt;</tt> / <tt>-trimEnd &lt;m&gt;</tt></a></h3>
-                    <p>Drop <em>n</em> frames from the start of the animation.</p>
-                    <p>Drop <em>m</em> frames from the end of the animation.</p>
-                    <pre>buttery -trimStart 3 -trimEnd 3 red-panda.gif</pre>
-                    <h3 id="flag-trimedges"><a class="header-anchor" href="#flag-trimedges"><tt>-trimEdges &lt;n&gt;</tt></a></h3>
-                    <p>Drop <em>n</em> frames from both the start and the end of the animation.</p>
-                    <pre>buttery -trimEdges 3 red-panda.gif</pre>
-                    <h3 id="flag-window"><a class="header-anchor" href="#flag-window"><tt>-window &lt;n&gt;</tt></a></h3>
-                    <p>Truncate frames beyond the <em>n</em>th.</p>
-                    <pre>buttery -window 16 red-panda.gif</pre>
-                    <h3 id="flag-shift"><a class="header-anchor" href="#flag-shift"><tt>-shift &lt;n&gt;</tt></a></h3>
-                    <p>Rotate sequence <em>n</em> frames left.</p>
-                    <p>Negative values shift <em>n</em> frames right.</p>
-                    <pre>buttery -stitch None -shift 10 homer.gif</pre>
-                    <pre>buttery -stitch None -shift -10 homer.gif</pre>
-                    <h3 id="flag-cutinterval"><a class="header-anchor" href="#flag-cutinterval"><tt>-cutInterval &lt;n&gt;</tt></a></h3>
-                    <p>Drop every <em>n</em>th frame of a GIF.</p>
-                    <pre>buttery -cutInterval 2 homer.gif</pre>
-                    <h3 id="flag-scaledelay"><a class="header-anchor" href="#flag-scaledelay"><tt>-scaleDelay &lt;float&gt;</tt></a></h3>
-                    <p>Multiply each frame delay by a factor (default 1).</p>
-                    <pre>buttery -scaleDelay 2.0 homer.gif</pre>
-                    <h3 id="flag-transparent"><a class="header-anchor" href="#flag-transparent"><tt>-transparent</tt></a></h3>
-                    <p>Preserve alpha channel.</p>
-                    <pre>buttery -transparent cinnamoroll.gif</pre>
-                    <h2 id="metadata"><a class="header-anchor" href="#metadata">Metadata</a></h2>
-                    <p>buttery includes metadata query operations.</p>
-                    <h3 id="flag-check"><a class="header-anchor" href="#flag-check"><tt>-check</tt></a></h3>
-                    <p>Validate a GIF for basic file integrity.</p>
-                    <pre>buttery -check homer.gif</pre>
-                    <h3 id="flag-getframes"><a class="header-anchor" href="#flag-getframes"><tt>-getFrames</tt></a></h3>
-                    <p>Get the number of frames in a GIF.</p>
-                    <pre>buttery -getFrames homer.gif</pre>
-                    <h3 id="flag-version"><a class="header-anchor" href="#flag-version"><tt>-version</tt></a></h3>
-                    <p>Print version identifier.</p>
-                    <pre>buttery -version</pre>
-                    <h3 id="flag-help"><a class="header-anchor" href="#flag-help"><tt>-help</tt></a></h3>
-                    <p>Print usage menu.</p>
-                    <pre>buttery -help</pre>
                 </div>
-                <footer class="p-4 text-center">
-                    <p>
-                        <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
-                        <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
-                    </p>
-                    <p class="fst-italic">
-                        Copyright (c) Andrew Pennebaker. All rights reserved.
-                    </p>
-                </footer>
             </div>
         </div>
     </div>

@@ -8,15 +8,105 @@ body {
     flex-direction: column;
 }
 
-body > div:last-of-type,
-body > div:last-of-type > div,
-body > div:last-of-type > div > .px-4 {
+.page-shell {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: stretch;
+}
+
+.sidebar-toggle {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: var(--bs-secondary-color);
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 1.35rem;
+    height: 3.125rem;
+    justify-content: center;
+    left: 0.75rem;
+    padding: 0;
+    position: absolute;
+    top: 0.25rem;
+    width: 2.5rem;
+    z-index: 1030;
+}
+
+.sidebar-toggle:hover,
+.sidebar-toggle:focus-visible {
+    color: var(--bs-body-color);
+    outline: none;
+}
+
+.toc-sidebar {
+    background-color: #202020;
+    border-right: var(--bs-border-width) solid #313244;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 20em;
+    z-index: 1020;
+}
+
+.toc-sidebar.collapsing {
+    transition: none !important;
+}
+
+.toc-sidebar-scrollbox {
+    height: 100%;
+    overscroll-behavior: contain;
+    overflow-y: auto;
+    padding: 1.25rem;
+}
+
+ul[data-toc],
+ul[data-toc] ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul[data-toc] ul {
+    padding-left: 1.15rem;
+}
+
+ul[data-toc] li {
+    line-height: 1.45;
+    margin: 0.25rem 0;
+}
+
+ul[data-toc] a {
+    color: var(--bs-body-color);
+    display: block;
+    font-size: 0.9rem;
+    padding: 0.2rem 0.4rem;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+ul[data-toc] a:hover,
+ul[data-toc] a:focus-visible {
+    color: #b4befe;
+}
+
+.page-main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    position: relative;
+}
+
+.page-main > div:last-of-type:not(:first-of-type),
+.page-main > div:last-of-type:not(:first-of-type) > div,
+.page-main > div:last-of-type:not(:first-of-type) > div > .px-4 {
     display: flex;
     flex: 1 0 auto;
     flex-direction: column;
 }
 
-body > div:last-of-type > div > .px-4 {
+.page-main > div:last-of-type:not(:first-of-type) > div > .px-4 {
     justify-content: space-between;
 }
 
@@ -94,7 +184,7 @@ pre {
     margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
 }
 
-body > div:first-of-type .px-4.pt-4 {
+.page-main > div:first-of-type .px-4.pt-4 {
     padding-top: clamp(0.75rem, 2dvh, 1.5rem) !important;
 }
 
@@ -196,79 +286,6 @@ h4 tt:has(+ tt) {
     opacity: 1;
 }
 
-.accordion {
-    --bs-accordion-active-bg: transparent;
-    --bs-accordion-active-color: inherit;
-    --bs-accordion-bg: transparent;
-    --bs-accordion-border-radius: 3px;
-    --bs-accordion-btn-bg: transparent;
-    --bs-accordion-btn-color: inherit;
-    --bs-accordion-btn-focus-border-color: transparent;
-    --bs-accordion-btn-focus-box-shadow: none;
-    --bs-accordion-inner-border-radius: 2px;
-    max-width: 100%;
-    width: fit-content;
-}
-
-.accordion-header {
-    color: var(--bs-body-bg) !important;
-    background-color: var(--bs-primary) !important;
-    border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
-}
-
-.accordion-header:has(.accordion-button.collapsed) {
-    border-bottom: 0;
-}
-
-.accordion-item {
-    border-radius: 3px;
-    overflow: hidden;
-}
-
-.accordion-button,
-.accordion-button:not(.collapsed),
-.accordion-button:hover,
-.accordion-button:focus,
-.accordion-button:focus-visible,
-.accordion-button:active {
-    background-color: transparent !important;
-    border-radius: 2px !important;
-    box-shadow: none !important;
-    outline: none !important;
-    color: inherit !important;
-    width: 100%;
-    gap: 0.5rem;
-}
-
-.accordion-button::after {
-    content: none;
-}
-
-.accordion-collapse,
-.collapsing {
-    transition: none !important;
-}
-
-.accordion-body {
-    background: #181818;
-}
-
-ul[data-toc],
-ul[data-toc] ul {
-    list-style: none;
-    padding-left: 1.25rem;
-}
-
-ul[data-toc] li {
-    position: relative;
-}
-
-ul[data-toc] li::before {
-    content: "-";
-    position: absolute;
-    left: -1.1rem;
-}
-
 .anime {
     max-height: 220px;
     max-width: 220px;
@@ -292,6 +309,34 @@ footer p:last-child {
 
 /* Mobile */
 @media (max-width: 767.98px) {
+    .toc-sidebar {
+        box-shadow: 0.5rem 0 1.5rem rgba(0, 0, 0, 0.6);
+        flex: none;
+        left: 0;
+        position: fixed;
+        top: 0;
+        width: 75%;
+    }
+
+    .toc-sidebar-scrollbox {
+        padding-top: 3.75rem;
+    }
+
+    body:has(#toc-sidebar.show)::after {
+        background: rgba(0, 0, 0, 0.45);
+        content: "";
+        inset: 0;
+        position: fixed;
+        z-index: 1015;
+    }
+
+    body:has(#toc-sidebar.show) .sidebar-toggle {
+        background-color: rgba(255, 255, 255, 0.08);
+        border-radius: 4px;
+        color: var(--bs-body-color);
+        left: 0.75rem;
+    }
+
     .w-25,
     .w-50,
     .w-75 {
@@ -340,7 +385,13 @@ footer p:last-child {
         margin-bottom: 1rem;
     }
 
-    body > div:first-of-type .px-4.pt-4 {
+    .page-main > div:first-of-type .px-4.pt-4 {
         padding-top: 1.5rem !important;
+    }
+}
+
+@media (min-width: 768px) {
+    body:has(#toc-sidebar.show) .page-main {
+        margin-left: 20em;
     }
 }
