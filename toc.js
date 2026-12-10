@@ -1,4 +1,4 @@
-const tocHeadings = 'h1,h2';
+const tocHeadings = 'h1,h2,h3';
 
 $(function () {
     let $toc = $('[data-toc]');
