@@ -12,6 +12,8 @@ body {
     display: flex;
     flex: 1 0 auto;
     align-items: stretch;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 .sidebar-toggle {
@@ -105,6 +107,7 @@ ul[data-toc] a:focus-visible {
     flex-direction: column;
     min-width: 0;
     position: relative;
+    width: 100%;
 }
 
 .page-main > div:last-of-type:not(:first-of-type),
