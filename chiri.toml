@@ -160,6 +160,26 @@ petal.chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
 
 [[pkg]]
+kind = "netbsd"
+petal.pkgpath = "graphics/buttery"
+petal.categories = "graphics"
+petal.opsys = "NetBSD"
+petal.os_version = "11.0"
+petal.chipset = "x86_64"
+petal.license="0bsd"
+dest."bin" = "bin/buttery/netbsd/amd64"
+
+[[pkg]]
+kind = "netbsd"
+petal.pkgpath = "graphics/buttery"
+petal.categories = "graphics"
+petal.opsys = "NetBSD"
+petal.os_version = "11.0"
+petal.chipset = "aarch64"
+petal.license="0bsd"
+dest."bin" = "bin/buttery/netbsd/arm64"
+
+[[pkg]]
 kind = "rpm"
 petal.chipset = "x86_64"
 dest."usr/bin" = "bin/buttery/linux/amd64"

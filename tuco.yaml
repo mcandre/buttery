@@ -20,7 +20,7 @@ os:
 # - "ios"
 # - "js"
 - "linux"
-# - "netbsd"
+- "netbsd"
 # - "openbsd"
 # - "plan9"
 # - "solaris"
