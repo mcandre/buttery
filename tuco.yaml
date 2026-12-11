@@ -21,7 +21,7 @@ os:
 # - "js"
 - "linux"
 - "netbsd"
-# - "openbsd"
+- "openbsd"
 # - "plan9"
 # - "solaris"
 # - "wasip1"

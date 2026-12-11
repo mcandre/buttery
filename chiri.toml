@@ -180,6 +180,33 @@ petal.license="0bsd"
 dest."bin" = "bin/buttery/netbsd/arm64"
 
 [[pkg]]
+kind = "openbsd"
+petal.pkgpath = "graphics/buttery"
+petal.opsys = "OpenBSD"
+petal.os_version = "8.0"
+petal.permit_package = "yes"
+petal.chipset = "amd64"
+dest."bin" = "bin/buttery/openbsd/amd64"
+
+[[pkg]]
+kind = "openbsd"
+petal.pkgpath = "graphics/buttery"
+petal.opsys = "OpenBSD"
+petal.os_version = "8.0"
+petal.permit_package = "yes"
+petal.chipset = "aarch64"
+dest."bin" = "bin/buttery/openbsd/arm64"
+
+[[pkg]]
+kind = "openbsd"
+petal.pkgpath = "graphics/buttery"
+petal.opsys = "OpenBSD"
+petal.os_version = "8.0"
+petal.permit_package = "yes"
+petal.chipset = "riscv64"
+dest."bin" = "bin/buttery/openbsd/riscv64"
+
+[[pkg]]
 kind = "rpm"
 petal.chipset = "x86_64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
