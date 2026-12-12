@@ -1,5 +1,5 @@
 const appName = 'buttery';
-const appVersion = '0.0.46';
+const appVersion = '0.0.47';
 const appRev = '1';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
@@ -101,9 +101,5 @@ new UAParser().getResult().withClientHints().then(result => {
         a.innerHTML = 'Download<i class="bi bi-download ms-2"></i>';
         supportedDownloadP.appendChild(a);
         document.getElementById('platform').textContent = `For ${chipset} ${os}`;
-
-        if (os == 'macOS') {
-            document.getElementById('install-tip').classList.remove('d-none');
-        }
     }
 });

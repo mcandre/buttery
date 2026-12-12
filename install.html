@@ -13,7 +13,6 @@
     <link rel="stylesheet" href="layout.css">
     <link rel="stylesheet" href="pastel.css">
     <link rel="stylesheet" href="icons.css">
-    <!-- <link rel="stylesheet" href="disable-scroll-physics.css"> -->
 </head>
 <body>
     <div class="page-shell">
@@ -26,7 +25,7 @@
             <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
                 <i class="bi bi-list"></i>
             </button>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib--curl">
+            <div class="bg-fade-box position-relative overflow-hidden cib cib-curl">
                 <div class="position-relative z-1">
                     <div class="px-4 pt-4">
                         <div class="text-center">
@@ -60,159 +59,101 @@
                     </div>
                 </div>
             </div>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib--docker">
+            <div class="bg-fade-box position-relative overflow-hidden cib cib-docker">
                 <div class="position-relative z-1">
                     <div class="px-4 pt-4">
                         <div class="mx-auto w-75">
                             <h1 id="docker"><a class="header-anchor" href="#docker">Docker</a></h1>
-                            <p>Portable images.</p>
+                            <p>Baked from scratch.</p>
                             <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
                             <pre>docker pull n4jm4/buttery</pre>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib--package">
+            <div class="bg-fade-box position-relative overflow-hidden cib cib-package">
                 <div class="position-relative z-1">
                     <div class="px-4 mb-2">
                         <div class="mx-auto w-75">
-                            <h1 id="downloads"><a class="header-anchor" href="#downloads">Downloads</a></h1>
-                            <p>Conventional install media.</p>
-                            <div class="pkg-grid mb-4">
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-alpine-linux"></span>
-                                            <span>Alpine Linux</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/alpine/aarch64/buttery-0.0.46-r1.apk">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/alpine/x86_64/buttery-0.0.46-r1.apk">Intel</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/alpine/loongarch64/buttery-0.0.46-r1.apk">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/alpine/riscv64/buttery-0.0.46-r1.apk">RISC-V</a>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-appimage"></span>
-                                            <span>AppImage</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
-                                    <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
-                                    <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
+                            <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
+                            <p>Prebuilt packages for your convenience.</p>
+                            <!-- <div class="p-2"> -->
+                                <h2 id="download-alpine-linux" class="d-inline-flex align-items-center gap-2"><i class="ni-alpine-linux"></i>Alpine Linux</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/aarch64/buttery-0.0.47-r1.apk">ARM</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/x86_64/buttery-0.0.47-r1.apk">Intel</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/loongarch64/buttery-0.0.47-r1.apk">Loong</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/riscv64/buttery-0.0.47-r1.apk">RISC-V</a>
+                                </p>
+                                <h2 id="download-appimage" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-appimage"></i>AppImage</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
+                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
+                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
                                     <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-arch-linux"></span>
-                                            <span>Arch Linux</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/arch/buttery-0.0.46-1-aarch64.pkg.tar.zst">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/arch/buttery-0.0.46-1-x86_64.pkg.tar.zst">Intel</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/arch/buttery-0.0.46-1-loong64.pkg.tar.zst">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/arch/buttery-0.0.46-1-riscv64.pkg.tar.zst">RISC-V</a>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-debian"></span>
-                                            <span>Debian</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/deb/buttery_0.0.46_arm64.deb">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/deb/buttery_0.0.46_amd64.deb">Intel</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/deb/buttery_0.0.46_loong64.deb">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/deb/buttery_0.0.46_riscv64.deb">RISC-V</a>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-freebsd"></span>
-                                            <span>FreeBSD</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/freebsd-aarch64/buttery-0.0.46.pkg">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/freebsd-amd64/buttery-0.0.46.pkg">Intel</a>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-apple"></span>
-                                            <span>macOS</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/macos/buttery-arm64-0.0.46.pkg">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/macos/buttery-x86_64-0.0.46.pkg">Intel</a>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-netbsd"></span>
-                                            <span>NetBSD</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/netbsd/aarch64/11.0/buttery-0.0.46nb1.tgz">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/netbsd/x86_64/11.0/buttery-0.0.46nb1.tgz">Intel</a>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-redhat"></span>
-                                            <span>RHEL</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/rpm/buttery-0.0.46.aarch64.rpm">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/rpm/buttery-0.0.46.x86_64.rpm">Intel</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/rpm/buttery-0.0.46.loongarch64.rpm">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/rpm/buttery-0.0.46.riscv64.rpm">RISC-V</a>
-                                </div>
-                                <div class="pkg-row">
-                                    <div class="pkg-sys text-nowrap">
-                                        <div class="d-inline-flex align-items-center gap-2">
-                                            <span class="flex-shrink-0 ni-windows"></span>
-                                            <span>Windows</span>
-                                        </div>
-                                    </div>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/windows/buttery-0.0.46-Arm64.msi">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.46/windows/buttery-0.0.46-x64.msi">Intel</a>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-                            </div>
-                            <h2 id="package-faq"><a class="header-anchor" href="#package-faq">FAQ</a></h2>
-                            <h3 id="package-error-not-opened"><a class="header-anchor" href="#package-error-not-opened">Error: Not Opened</a></h3>
-                            <blockquote class="px-2 fst-italic">
-                                <p>Not Opened</p>
-                                <p>Apple could not verify</p>
-                            </blockquote>
-                            <h4 id="package-resolution-error-not-opened"><a class="header-anchor" href="#package-resolution-error-not-opened">Resolution</a></h4>
-                            <ol>
-                                <li>Navigate to <tt>System Settings -&gt; Privacy &amp; Security -&gt; Security</tt>.</li>
-                                <li>Select <tt>Open Anyway</tt>.</li>
-                            </ol>
-                            <h3 id="how-to-uninstall-on-macos"><a class="header-anchor" href="#how-to-uninstall-on-macos">How to Uninstall on macOS?</a></h3>
-                            <p>We publish an automated removal script for macOS users.</p>
-                            <h4 id="package-uninstall-macos"><a class="header-anchor" href="#package-uninstall-macos">Resolution</a></h4>
-                            <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
+                                </p>
+                                <h2 id="download-arch-linux" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-arch-linux"></i>Arch Linux</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-aarch64.pkg.tar.zst">ARM</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-x86_64.pkg.tar.zst">Intel</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-loong64.pkg.tar.zst">Loong</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-riscv64.pkg.tar.zst">RISC-V</a>
+                                </p>
+                                <h2 id="download-debian" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-debian"></i>Debian</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_arm64.deb">ARM</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_amd64.deb">Intel</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_loong64.deb">Loong</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_riscv64.deb">RISC-V</a>
+                                </p>
+                                <h2 id="download-freebsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-freebsd"></i>FreeBSD</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/freebsd-aarch64/buttery-0.0.47.pkg">ARM</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/freebsd-amd64/buttery-0.0.47.pkg">Intel</a>
+                                </p>
+                                <h2 id="download-macos" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/macos/buttery-arm64-0.0.47.pkg">ARM</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/macos/buttery-x86_64-0.0.47.pkg">Intel</a>
+                                </p>
+                                <h3 id="uninstall-macos">Uninstall</h3>
+                                <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
+                                <h2 id="download-netbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-netbsd"></i>NetBSD</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/netbsd/aarch64/11.0/buttery-0.0.47nb1.tgz">ARM</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/netbsd/x86_64/11.0/buttery-0.0.47nb1.tgz">Intel</a>
+                                </p>
+                                <h2 id="download-openbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-openbsd"></i>OpenBSD</h2>
+                                <p>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/aarch64/buttery-0.0.47p1.tgz">ARM</a>
+                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/amd64/buttery-0.0.47p1.tgz">Intel</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/riscv64/buttery-0.0.47p1.tgz">RISC-V</a>
+                                </p>
+                                <h2 id="download-rhel" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-rhel"></i>RHEL</h2>
+                                <p>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.aarch64.rpm">ARM</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.x86_64.rpm">Intel</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.loongarch64.rpm">Loong</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.riscv64.rpm">RISC-V</a>
+                                </p>
+                                <h2 id="download-windows" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows</h2>
+                                <p>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/windows/buttery-0.0.47-Arm64.msi">ARM</a>
+                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/windows/buttery-0.0.47-x64.msi">Intel</a>
+                                </p>
+                                <h3 id="postinstall-windows">Postinstall</h3>
+                                <p>Register <tt>C:\Program Files\buttery\bin</tt> to <tt>PATH</tt> environment variable.</p>
+                            <!-- </div> -->
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib--git">
+            <div class="bg-fade-box position-relative overflow-hidden cib cib-git">
                 <div class="position-relative z-1">
                     <div class="px-4">
                         <div class="mx-auto w-75">
                             <h1 id="source"><a class="header-anchor" href="#source">Source</a></h1>
-                            <p>Build from source code.</p>
+                            <p>Build it up.</p>
                             <h2 id="source-install-update"><a class="header-anchor" href="#source-install-update">Install/Update</a></h2>
                             <div>
                                 <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
@@ -224,6 +165,7 @@
                             <h2 id="source-postinstall"><a class="header-anchor" href="#source-postinstall">Postinstall</a></h2>
                             <p>Register output of <tt>go env GOBIN</tt> to <tt>PATH</tt> environment variable.</p>
                             <h2 id="source-uninstall"><a class="header-anchor" href="#source-uninstall">Uninstall</a></h2>
+                            <p>Tear it down.</p>
                             <pre>artifact="$(go env GOBIN)" && rm -f -- "${artifact:?}/buttery"</pre>
                             <p>For more detail, see <a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT.md</a>.</p>
                         </div>
