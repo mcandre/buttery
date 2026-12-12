@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="layout.css">
     <link rel="stylesheet" href="pastel.css">
+    <link rel="stylesheet" href="icons.css">
 </head>
 <body>
     <div class="page-shell">
@@ -27,8 +28,8 @@
             <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
                 <i class="bi bi-list"></i>
             </button>
-            <div>
-                <div>
+            <div class="bg-fade-box position-relative overflow-hidden cib">
+                <div class="position-relative z-1">
                     <div class="px-4 pt-4">
                         <div class="text-center">
                             <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
@@ -44,25 +45,15 @@
                             <h1 id="usage"><a class="header-anchor" href="#usage">Usage</a></h1>
                             <p>Many GIFs suddenly come to a jarring halt at the end of the animation. buttery provides tools for smoothing out transitions, creating infinite animation reels.</p>
                             <h1 id="example"><a class="header-anchor" href="#example">Example</a></h1>
-                            <div class="px-2 table-responsive mb-4">
-                                <table class="table table-borderless align-middle w-auto mb-0">
-                                    <tbody>
-                                        <tr>
-                                            <td>
-                                                <div class="d-flex flex-wrap gap-3">
-                                                    <div>
-                                                        <div class="fw-bold mb-2">Before</div>
-                                                        <img src="examples/homer.gif" class="img-fluid anime rounded me-0" alt="homer simpson smash cut entering bush" width="480" height="354">
-                                                    </div>
-                                                    <div>
-                                                        <div class="fw-bold mb-2">After</div>
-                                                        <img src="examples/homer.buttery.gif" class="img-fluid anime rounded me-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
-                                                    </div>
-                                                </div>
-                                            </td>
-                                        </tr>
-                                    </tbody>
-                                </table>
+                            <div class="row g-2 flex-nowrap mb-4">
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">Before</div>
+                                    <img src="examples/homer.gif" class="img-fluid anime rounded m-0" alt="homer simpson smash cut entering bush" width="480" height="354">
+                                </div>
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">After</div>
+                                    <img src="examples/homer.buttery.gif" class="img-fluid anime rounded m-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
+                                </div>
                             </div>
                             <pre>buttery homer.gif</pre>
                             <h1 id="flags"><a class="header-anchor" href="#flags">Flags</a></h1>
@@ -76,48 +67,28 @@
                             <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
                             <p id="flag-fade-color"><tt>-fadeColor &lt;#RRGGBB&gt;</tt> customizes the transition color.</p>
                             <p id="flag-fade-rate"><tt>-fadeRate &lt;float&gt;</tt> customizes the transition rate.</p>
-                            <div class="px-2 table-responsive mb-4">
-                                <table class="table table-borderless align-middle w-auto mb-0">
-                                    <tbody>
-                                        <tr>
-                                            <td>
-                                                <div class="d-flex flex-wrap gap-3">
-                                                    <div>
-                                                        <div class="fw-bold mb-2">Before</div>
-                                                        <img src="examples/red-panda.gif" class="img-fluid anime rounded me-0" alt="red panda raising up in fright" width="220" height="220">
-                                                    </div>
-                                                    <div>
-                                                        <div class="fw-bold mb-2">After</div>
-                                                        <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded me-0" alt="red panda fading to orange" width="220" height="220">
-                                                    </div>
-                                                </div>
-                                            </td>
-                                        </tr>
-                                    </tbody>
-                                </table>
+                            <div class="row g-2 flex-nowrap mb-4">
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">Before</div>
+                                    <img src="examples/red-panda.gif" class="img-fluid anime rounded m-0" alt="red panda raising up in fright" width="220" height="220">
+                                </div>
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">After</div>
+                                    <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded m-0" alt="red panda fading to orange" width="220" height="220">
+                                </div>
                             </div>
                             <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
                             <h3 id="flag-stitch-fliph-flipv"><a class="header-anchor" href="#flag-stitch-fliph-flipv"><tt>-stitch FlipH</tt> / <tt>-stitch FlipV</tt></a></h3>
                             <p>Reflecting frames around a horizontal or vertical axis, starting at the animation halfway point in time, is another great way to smooth out transitions.</p>
-                            <div class="px-2 table-responsive mb-4">
-                                <table class="table table-borderless align-middle w-auto mb-0">
-                                    <tbody>
-                                        <tr>
-                                            <td>
-                                                <div class="d-flex flex-wrap gap-3">
-                                                    <div>
-                                                        <div class="fw-bold mb-2">Before</div>
-                                                        <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded me-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
-                                                    </div>
-                                                    <div>
-                                                        <div class="fw-bold mb-2">After</div>
-                                                        <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded me-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
-                                                    </div>
-                                                </div>
-                                            </td>
-                                        </tr>
-                                    </tbody>
-                                </table>
+                            <div class="row g-2 flex-nowrap mb-4">
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">Before</div>
+                                    <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded m-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
+                                </div>
+                                <div class="col-auto flex-shrink-1 min-w-0">
+                                    <div class="fw-bold mb-1 small">After</div>
+                                    <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded m-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
+                                </div>
                             </div>
                             <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
                             <pre>buttery -transparent -stitch FlipV cinnamoroll.gif</pre>

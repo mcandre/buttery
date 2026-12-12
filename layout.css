@@ -293,7 +293,7 @@ h4 tt:has(+ tt) {
 .anime {
     height: auto;
     max-height: 220px;
-    max-width: 220px;
+    max-width: 100%;
     width: auto;
 }
 
