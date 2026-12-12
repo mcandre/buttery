@@ -2,7 +2,6 @@ body {
     position: relative;
     isolation: isolate;
     background-color: transparent !important;
-    min-height: 100dvh;
 }
 
 body::before {

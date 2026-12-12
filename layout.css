@@ -1,11 +1,13 @@
 html,
 body {
-    min-height: 100dvh;
+    min-height: 100vh;
+    min-height: 100svh;
 }
 
 body {
     display: flex;
     flex-direction: column;
+    overflow-x: clip;
 }
 
 .page-shell {
@@ -359,5 +361,11 @@ footer p:last-child {
 @media (min-width: 576px) {
     body:has(#toc-sidebar.show) .page-main {
         margin-left: 20em;
+    }
+}
+
+@media (min-width: 1200px) and (max-height: 900px) {
+    .page-main > div:first-of-type .px-4.pt-4 {
+        padding-top: 3.5rem !important;
     }
 }
