@@ -25,7 +25,7 @@ $(function () {
         return;
     }
 
-    const isMobile = () => window.matchMedia('(max-width: 767.98px)').matches;
+    const isMobile = () => window.matchMedia('(max-width: 575.98px)').matches;
 
     const hideSidebar = () => {
         if (sidebarEl.classList.contains('show')) {
