@@ -1,7 +1,6 @@
 html,
 body {
     min-height: 100vh;
-    min-height: 100svh;
 }
 
 body {
@@ -14,8 +13,6 @@ body {
     display: flex;
     flex: 1 0 auto;
     align-items: stretch;
-    max-width: 100%;
-    overflow-x: clip;
 }
 
 .sidebar-toggle,
@@ -104,12 +101,12 @@ ul[data-toc] li {
 }
 
 ul[data-toc] a {
+    border-radius: 3px;
     color: var(--bs-body-color);
     display: inline-block;
     font-size: 0.9rem;
     padding: 0.2rem 0.4rem;
     text-decoration: none;
-    border-radius: 3px;
 }
 
 ul[data-toc] a:hover,
@@ -123,7 +120,6 @@ ul[data-toc] a:focus-visible {
     flex-direction: column;
     min-width: 0;
     position: relative;
-    width: 100%;
 }
 
 .page-main > div:last-of-type:not(:first-of-type),
@@ -138,28 +134,33 @@ ul[data-toc] a:focus-visible {
     justify-content: space-between;
 }
 
+.page-main > div:not(:first-of-type) > div > .px-4 {
+    padding-top: 1.5rem;
+}
+
 h1, h2, h3, h4, h5, h6 {
     font-family: Play, monospace;
     font-weight: 400;
-    margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
+    margin-top: 0;
+    margin-bottom: 0.75rem;
     text-decoration: none;
 }
 
 h1, .h1 {
     font-size: clamp(2.5rem, 1.75rem + 2.2vmin, 3.75rem);
     letter-spacing: -0.025em;
-    line-height: 1.1;
+    line-height: 1.15;
 }
 
 h2, .h2 {
     font-size: clamp(1.85rem, 1.4rem + 1.3vmin, 2.5rem);
     letter-spacing: -0.015em;
-    line-height: 1.15;
+    line-height: 1.2;
 }
 
 h3, .h3 {
     font-size: clamp(1.4rem, 1.15rem + 0.7vmin, 1.85rem);
-    line-height: 1.2;
+    line-height: 1.25;
 }
 
 h4, .h4 {
@@ -170,16 +171,16 @@ h4, .h4 {
 h5, .h5 {
     font-size: 1rem;
     letter-spacing: 0.04em;
-    text-transform: uppercase;
     line-height: 1.35;
+    text-transform: uppercase;
 }
 
 h6, .h6 {
+    color: var(--bs-secondary-color);
     font-size: 0.8125rem;
     letter-spacing: 0.07em;
-    text-transform: uppercase;
-    color: var(--bs-secondary-color);
     line-height: 1.4;
+    text-transform: uppercase;
 }
 
 h1 a {
@@ -192,11 +193,7 @@ h1 a {
 p,
 ul,
 pre {
-    margin-bottom: clamp(0.5rem, 1.2dvh, 1rem);
-}
-
-.page-main > div:first-of-type .px-4.pt-4 {
-    padding-top: clamp(0.75rem, 2dvh, 1.5rem) !important;
+    margin-bottom: 0.85rem;
 }
 
 img {
@@ -249,10 +246,10 @@ h4 tt:has(+ tt) {
 }
 
 .pre-wrapper::after {
-    content: "";
     backdrop-filter: blur(1px);
     -webkit-backdrop-filter: blur(1px);
     bottom: 0;
+    content: "";
     pointer-events: none;
     position: absolute;
     right: 0;
@@ -294,16 +291,16 @@ h4 tt:has(+ tt) {
 }
 
 .anime {
+    height: auto;
     max-height: 220px;
     max-width: 220px;
-    height: auto;
     width: auto;
 }
 
 footer {
-    margin-top: clamp(1rem, 2.5dvh, 2rem);
-    padding-top: clamp(0.5rem, 1.2dvh, 1rem) !important;
-    padding-bottom: clamp(0.5rem, 1.2dvh, 1rem) !important;
+    margin-top: 1.5rem;
+    padding-bottom: 1rem !important;
+    padding-top: 1rem !important;
 }
 
 footer p:first-child {
@@ -318,10 +315,6 @@ footer p:last-child {
 @media (max-width: 575.98px) {
     .toc-sidebar {
         box-shadow: 0.5rem 0 1.5rem rgba(0, 0, 0, 0.6);
-        flex: none;
-        left: 0;
-        position: fixed;
-        top: 0;
         width: 75%;
     }
 
