@@ -298,7 +298,7 @@ footer p:last-child {
 }
 
 /* Mobile */
-@media (max-width: 767.98px) {
+@media (max-width: 575.98px) {
     .toc-sidebar {
         box-shadow: 0.5rem 0 1.5rem rgba(0, 0, 0, 0.6);
         flex: none;
@@ -356,7 +356,7 @@ footer p:last-child {
     }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 576px) {
     body:has(#toc-sidebar.show) .page-main {
         margin-left: 20em;
     }
