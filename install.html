@@ -76,74 +76,90 @@
                     <div class="px-4 mb-2">
                         <div class="mx-auto w-75">
                             <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
-                            <p>Prebuilt packages for your convenience.</p>
-                            <!-- <div class="p-2"> -->
-                                <h2 id="download-alpine-linux" class="d-inline-flex align-items-center gap-2"><i class="ni-alpine-linux"></i>Alpine Linux</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/aarch64/buttery-0.0.47-r1.apk">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/x86_64/buttery-0.0.47-r1.apk">Intel</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/loongarch64/buttery-0.0.47-r1.apk">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/alpine/riscv64/buttery-0.0.47-r1.apk">RISC-V</a>
-                                </p>
-                                <h2 id="download-appimage" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-appimage"></i>AppImage</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
-                                    <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
-                                    <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
-                                </p>
-                                <h2 id="download-arch-linux" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-arch-linux"></i>Arch Linux</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-aarch64.pkg.tar.zst">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-x86_64.pkg.tar.zst">Intel</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-loong64.pkg.tar.zst">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/arch/buttery-0.0.47-1-riscv64.pkg.tar.zst">RISC-V</a>
-                                </p>
-                                <h2 id="download-debian" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-debian"></i>Debian</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_arm64.deb">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_amd64.deb">Intel</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_loong64.deb">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/deb/buttery_0.0.47_riscv64.deb">RISC-V</a>
-                                </p>
-                                <h2 id="download-freebsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-freebsd"></i>FreeBSD</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/freebsd-aarch64/buttery-0.0.47.pkg">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/freebsd-amd64/buttery-0.0.47.pkg">Intel</a>
-                                </p>
-                                <h2 id="download-macos" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/macos/buttery-arm64-0.0.47.pkg">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/macos/buttery-x86_64-0.0.47.pkg">Intel</a>
-                                </p>
-                                <h3 id="uninstall-macos">Uninstall</h3>
-                                <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
-                                <h2 id="download-netbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-netbsd"></i>NetBSD</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/netbsd/aarch64/11.0/buttery-0.0.47nb1.tgz">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/netbsd/x86_64/11.0/buttery-0.0.47nb1.tgz">Intel</a>
-                                </p>
-                                <h2 id="download-openbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-openbsd"></i>OpenBSD</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/aarch64/buttery-0.0.47p1.tgz">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/amd64/buttery-0.0.47p1.tgz">Intel</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/openbsd/8.0/packages/riscv64/buttery-0.0.47p1.tgz">RISC-V</a>
-                                </p>
-                                <h2 id="download-rhel" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-rhel"></i>RHEL</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.aarch64.rpm">ARM</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.x86_64.rpm">Intel</a>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.loongarch64.rpm">Loong</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/rpm/buttery-0.0.47.riscv64.rpm">RISC-V</a>
-                                </p>
-                                <h2 id="download-windows" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows</h2>
-                                <p>
-                                    <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/windows/buttery-0.0.47-Arm64.msi">ARM</a>
-                                    <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.47/windows/buttery-0.0.47-x64.msi">Intel</a>
-                                </p>
-                                <h3 id="postinstall-windows">Postinstall</h3>
-                                <p>Register <tt>C:\Program Files\buttery\bin</tt> to <tt>PATH</tt> environment variable.</p>
-                            <!-- </div> -->
+                            <p>Prebuilt packages for 64-bit hosts.</p>
+                            <h2 id="download-aix" class="d-inline-flex align-items-center gap-2"><i class="ni-aix"></i>AIX</h2>
+                            <p>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/aix/buttery-0.0.48-1.ppc64.rpm">PowerPC</a>
+                            </p>
+                            <h2 id="download-alpine-linux" class="d-inline-flex align-items-center gap-2"><i class="ni-alpine-linux"></i>Alpine Linux</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/aarch64/buttery-0.0.48-r1.apk">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/x86_64/buttery-0.0.48-r1.apk">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/loongarch64/buttery-0.0.48-r1.apk">Loong</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/ppc64/buttery-0.0.48-r1.apk">PowerPC</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/ppc64le/buttery-0.0.48-r1.apk">PowerPC LE</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/riscv64/buttery-0.0.48-r1.apk">RISC-V</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/alpine/s390x/buttery-0.0.48-r1.apk">S390X</a>
+                            </p>
+                            <h2 id="download-appimage" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-appimage"></i>AppImage</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
+                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-ppc64.AppImage">PowerPC</a>
+                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-ppc64le.AppImage">PowerPC LE</a>
+                                <a class="text-nowrap" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
+                            </p>
+                            <h2 id="download-arch-linux" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-arch-linux"></i>Arch Linux</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-aarch64.pkg.tar.zst">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-x86_64.pkg.tar.zst">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-loong64.pkg.tar.zst">Loong</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-ppc64.pkg.tar.zst">PowerPC</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-ppc64le.pkg.tar.zst">PowerPC LE</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/arch/buttery-0.0.48-1-riscv64.pkg.tar.zst">RISC-V</a>
+                            </p>
+                            <h2 id="download-debian" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-debian"></i>Debian</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_arm64.deb">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_amd64.deb">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_loong64.deb">Loong</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_ppc64.deb">PowerPC</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_ppc64el.deb">PowerPC LE</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_riscv64.deb">RISC-V</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/deb/buttery_0.0.48_s390x.deb">S390X</a>
+                            </p>
+                            <h2 id="download-freebsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-freebsd"></i>FreeBSD</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/freebsd-aarch64/buttery-0.0.48.pkg">ARM</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/freebsd-amd64/buttery-0.0.48.pkg">Intel</a>
+                            </p>
+                            <h2 id="download-macos" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/macos/buttery-arm64-0.0.48.pkg">ARM</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/macos/buttery-x86_64-0.0.48.pkg">Intel</a>
+                            </p>
+                            <h3 id="uninstall-macos">Uninstall</h3>
+                            <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
+                            <h2 id="download-netbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-netbsd"></i>NetBSD</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/netbsd/aarch64/11.0/buttery-0.0.48nb1.tgz">ARM</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/netbsd/x86_64/11.0/buttery-0.0.48nb1.tgz">Intel</a>
+                            </p>
+                            <h2 id="download-openbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-openbsd"></i>OpenBSD</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/openbsd/8.0/packages/aarch64/buttery-0.0.48p1.tgz">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/openbsd/8.0/packages/amd64/buttery-0.0.48p1.tgz">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/openbsd/8.0/packages/powerpc64/buttery-0.0.48p1.tgz">PowerPC</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/openbsd/8.0/packages/riscv64/buttery-0.0.48p1.tgz">RISC-V</a>
+                            </p>
+                            <h2 id="download-rhel" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-rhel"></i>RHEL</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.aarch64.rpm">ARM</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.x86_64.rpm">Intel</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.loongarch64.rpm">Loong</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.ppc64.rpm">PowerPC</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.ppc64le.rpm">PowerPC LE</a>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.riscv64.rpm">RISC-V</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/rpm/buttery-0.0.48.s390x.rpm">S390X</a>
+                            </p>
+                            <h2 id="download-windows" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows</h2>
+                            <p>
+                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/windows/buttery-0.0.48-Arm64.msi">ARM</a>
+                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.48/windows/buttery-0.0.48-x64.msi">Intel</a>
+                            </p>
+                            <h3 id="postinstall-windows">Postinstall</h3>
+                            <p>Register <tt>C:\Program Files\buttery\bin</tt> to <tt>PATH</tt> environment variable.</p>
                         </div>
                     </div>
                 </div>

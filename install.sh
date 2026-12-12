@@ -6,16 +6,25 @@ UNAME_M="$(uname -m)"
 ISA_APPIMAGE=''
 
 case "$UNAME_M" in
-    'aarch64' | 'arm64')
+    'aarch64' | 'aarch64-linux' | 'arm64')
         ISA_APPIMAGE='aarch64'
         ;;
-    'loong64' | 'loongarch64')
+    'loong64' | 'loongarch64' | 'loongarch64-linux')
         ISA_APPIMAGE='loongarch64'
         ;;
-    'riscv64')
+    'powerpc64' | 'powerpc64-linux' | 'ppc64')
+        ISA_APPIMAGE='ppc64'
+        ;;
+    'powerpc64el' | 'powerpc64le' | 'powerpc64le-linux' | 'ppc64el' | 'ppc64le')
+        ISA_APPIMAGE='ppc64le'
+        ;;
+    'riscv64' | 'riscv64-linux')
         ISA_APPIMAGE='riscv64'
         ;;
-    'x86_64' | 'amd64')
+    's390x' | 's390x-linux')
+        ISA_APPIMAGE='s390x'
+        ;;
+    'x86_64' | 'x86_64-linux' | 'amd64')
         ISA_APPIMAGE='x86_64'
         ;;
     *)

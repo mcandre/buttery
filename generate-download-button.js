@@ -1,5 +1,5 @@
 const appName = 'buttery';
-const appVersion = '0.0.47';
+const appVersion = '0.0.48';
 const appRev = '1';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
