@@ -32,8 +32,23 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "alpine"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "alpine"
+petal.chipset = "ppc64le"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "alpine"
 petal.chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
+kind = "alpine"
+petal.chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
 kind = "appimage"
@@ -76,6 +91,32 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-ppc64"
+petal.filename = "buttery-ppc64.AppImage"
+petal.categories = "Graphics"
+petal.terminal = "true"
+petal.chipset = "ppc64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "appimage"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-ppc64le"
+petal.filename = "buttery-ppc64le.AppImage"
+petal.categories = "Graphics"
+petal.terminal = "true"
+petal.chipset = "ppc64le"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
+dest."AppRun" = "AppDir/AppRun"
+dest."usr" = "AppDir/usr"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "appimage"
 petal.runtime = ".runtimes/uruntime-appimage-squashfs-riscv64"
 petal.filename = "buttery-riscv64.AppImage"
 petal.categories = "Graphics"
@@ -104,6 +145,16 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "arch"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "arch"
+petal.chipset = "ppc64le"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "arch"
 petal.chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
 
@@ -124,8 +175,23 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "deb"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "deb"
+petal.chipset = "ppc64el"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "deb"
 petal.chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
+kind = "deb"
+petal.chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
 kind = "freebsd"
@@ -203,6 +269,15 @@ petal.pkgpath = "graphics/buttery"
 petal.opsys = "OpenBSD"
 petal.os_version = "8.0"
 petal.permit_package = "yes"
+petal.chipset = "powerpc64"
+dest."bin" = "bin/buttery/openbsd/ppc64"
+
+[[pkg]]
+kind = "openbsd"
+petal.pkgpath = "graphics/buttery"
+petal.opsys = "OpenBSD"
+petal.os_version = "8.0"
+petal.permit_package = "yes"
 petal.chipset = "riscv64"
 dest."bin" = "bin/buttery/openbsd/riscv64"
 
@@ -223,5 +298,26 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "rpm"
+petal.base_dir = "aix"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/aix/ppc64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "ppc64le"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "rpm"
 petal.chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
+kind = "rpm"
+petal.chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"

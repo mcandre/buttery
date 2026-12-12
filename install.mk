@@ -4,6 +4,7 @@
 
 all:
 	cargo install --force chiri@0.0.28
+	docker run --privileged --rm tonistiigi/binfmt --install all
 	go install golang.org/x/tools/cmd/deadcode@latest
 	go install golang.org/x/tools/cmd/goimports@latest
 	go install golang.org/x/tools/cmd/stringer@latest

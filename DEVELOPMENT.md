@@ -15,7 +15,6 @@ For advanced operations, such as linting, we further supplement with some softwa
 * [Go](https://go.dev/)
 * [make](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html)
 * [Rust](https://rust-lang.org/)
-* Extend buildx platforms with `docker run --privileged --rm tonistiigi/binfmt --install all`
 * Provision additional dev tools with `make -f install.mk`
 
 ## Recommended
