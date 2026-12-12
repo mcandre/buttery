@@ -16,7 +16,8 @@ body {
     overflow-x: clip;
 }
 
-.sidebar-toggle {
+.sidebar-toggle,
+.sidebar-close {
     align-items: center;
     background: transparent;
     border: 0;
@@ -27,7 +28,6 @@ body {
     font-size: 1.35rem;
     height: 3.125rem;
     justify-content: center;
-    left: 0.75rem;
     outline: none;
     padding: 0;
     position: absolute;
@@ -38,9 +38,24 @@ body {
     z-index: 1030;
 }
 
+.sidebar-toggle {
+    left: 0.75rem;
+}
+
+body:has(#toc-sidebar.show) .sidebar-toggle {
+    display: none;
+}
+
+.sidebar-close {
+    right: 0.75rem;
+}
+
 .sidebar-toggle:hover,
 .sidebar-toggle:focus-visible,
-.sidebar-toggle:active {
+.sidebar-toggle:active,
+.sidebar-close:hover,
+.sidebar-close:focus-visible,
+.sidebar-close:active {
     background: transparent;
     border: 0;
     box-shadow: none;
@@ -67,7 +82,7 @@ body {
     height: 100%;
     overscroll-behavior: contain;
     overflow-y: auto;
-    padding: 1.25rem;
+    padding: 1.25rem 3.25rem 1.25rem 1.25rem;
 }
 
 ul[data-toc],
@@ -88,7 +103,7 @@ ul[data-toc] li {
 
 ul[data-toc] a {
     color: var(--bs-body-color);
-    display: block;
+    display: inline-block;
     font-size: 0.9rem;
     padding: 0.2rem 0.4rem;
     text-decoration: none;
@@ -308,27 +323,12 @@ footer p:last-child {
         width: 75%;
     }
 
-    .toc-sidebar-scrollbox {
-        padding-top: 3.75rem;
-    }
-
     body:has(#toc-sidebar.show)::after {
         background: rgba(0, 0, 0, 0.45);
         content: "";
         inset: 0;
         position: fixed;
         z-index: 1015;
-    }
-
-    body:has(#toc-sidebar.show) .sidebar-toggle {
-        color: var(--bs-body-color);
-        left: 0.75rem;
-    }
-
-    body:has(#toc-sidebar.show) .sidebar-toggle:hover,
-    body:has(#toc-sidebar.show) .sidebar-toggle:focus-visible,
-    body:has(#toc-sidebar.show) .sidebar-toggle:active {
-        color: #cba6f7;
     }
 
     .w-25,
