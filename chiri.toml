@@ -51,6 +51,60 @@ petal.chipset = "s390x"
 dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/x86_64"
+petal.chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/aarch64"
+petal.chipset = "aarch64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/loongarch64"
+petal.chipset = "loongarch64"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/mips64"
+petal.chipset = "mips64"
+dest."usr/bin" = "bin/buttery/linux/mips64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/mips64le"
+petal.chipset = "mips64le"
+dest."usr/bin" = "bin/buttery/linux/mips64le"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/ppc64"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/ppc64le"
+petal.chipset = "ppc64le"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/riscv64"
+petal.chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
+kind = "alpine"
+petal.base_dir = "openwrt/s390x"
+petal.chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"
+
+[[pkg]]
 kind = "appimage"
 petal.runtime = ".runtimes/uruntime-appimage-squashfs-x86_64"
 petal.filename = "buttery-x86_64.AppImage"
@@ -321,3 +375,33 @@ dest."usr/bin" = "bin/buttery/linux/riscv64"
 kind = "rpm"
 petal.chipset = "s390x"
 dest."usr/bin" = "bin/buttery/linux/s390x"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "aarch64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "loongarch64"
+dest."usr/bin" = "bin/buttery/linux/loong64"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "ppc64"
+dest."usr/bin" = "bin/buttery/linux/ppc64"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "ppc64le"
+dest."usr/bin" = "bin/buttery/linux/ppc64le"
+
+[[pkg]]
+kind = "slackware"
+petal.chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
