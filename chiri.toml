@@ -179,6 +179,11 @@ chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
 
 [[pkg]]
+kind = "arch"
+chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"
+
+[[pkg]]
 kind = "crux"
 chipset = "x86_64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
@@ -414,5 +419,25 @@ dest."usr/bin" = "bin/buttery/linux/ppc64le"
 
 [[pkg]]
 kind = "slackware"
+chipset = "riscv64"
+dest."usr/bin" = "bin/buttery/linux/riscv64"
+
+[[pkg]]
+kind = "slackware"
+chipset = "s390x"
+dest."usr/bin" = "bin/buttery/linux/s390x"
+
+[[pkg]]
+kind = "void"
+chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
+
+[[pkg]]
+kind = "void"
+chipset = "aarch64"
+dest."usr/bin" = "bin/buttery/linux/arm64"
+
+[[pkg]]
+kind = "void"
 chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
