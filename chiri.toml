@@ -270,6 +270,12 @@ petal.origin = "local/buttery"
 dest."usr/bin" = "bin/buttery/freebsd/amd64"
 
 [[pkg]]
+kind = "deb"
+base_dir = "dilos"
+chipset = "amd64"
+dest."usr/bin" = "bin/buttery/illumos/amd64"
+
+[[pkg]]
 kind = "freebsd"
 chipset = "freebsd:*:aarch64"
 petal.origin = "local/buttery"
@@ -426,6 +432,12 @@ dest."usr/bin" = "bin/buttery/linux/riscv64"
 kind = "slackware"
 chipset = "s390x"
 dest."usr/bin" = "bin/buttery/linux/s390x"
+
+[[pkg]]
+kind = "solus"
+categories = ["multimedia.graphics"]
+chipset = "x86_64"
+dest."usr/bin" = "bin/buttery/linux/amd64"
 
 [[pkg]]
 kind = "void"

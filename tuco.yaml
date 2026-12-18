@@ -16,7 +16,7 @@ os:
 - "darwin"
 # - "dragonfly"
 - "freebsd"
-# - "illumos"
+- "illumos"
 # - "ios"
 # - "js"
 - "linux"
