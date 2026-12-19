@@ -6,7 +6,7 @@ EAPI=8
 inherit git-r3 go-module
 
 DESCRIPTION="a video editor with manual motion smoothing"
-HOMEPAGE="https://mcandre.github.io/buttery/"
+HOMEPAGE="https://mcandre.github.io/${PN}/"
 EGIT_REPO_URI="https://github.com/mcandre/${PN}.git"
 EGIT_BRANCH="main"
 LICENSE="0BSD"
@@ -19,7 +19,7 @@ src_unpack() {
 }
 
 src_compile() {
-	ego build -o "${PN}" ./cmd/buttery
+	ego build -o "${PN}" ./cmd/...
 }
 
 src_install() {
