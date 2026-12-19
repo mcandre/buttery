@@ -9,12 +9,9 @@ DESCRIPTION="a video editor with manual motion smoothing"
 HOMEPAGE="https://mcandre.github.io/buttery/"
 EGIT_REPO_URI="https://github.com/mcandre/${PN}.git"
 EGIT_BRANCH="main"
-
-# Include licenses of statically linked Go dependencies (e.g., via dev-go/lichen).
 LICENSE="0BSD"
 SLOT="0"
 KEYWORDS="amd64 arm64 loong mips ppc64 riscv"
-
 BDEPEND="dev-lang/go"
 
 src_unpack() {
