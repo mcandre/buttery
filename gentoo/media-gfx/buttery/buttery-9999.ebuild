@@ -15,14 +15,14 @@ KEYWORDS="amd64 arm64 loong mips ppc64 riscv"
 BDEPEND="dev-lang/go"
 
 src_unpack() {
-	git-r3_src_unpack
+    git-r3_src_unpack
 }
 
 src_compile() {
-	ego build -o "${PN}" "./cmd/${PN}"
+    ego build -o "${PN}" "./cmd/${PN}"
 }
 
 src_install() {
-	dobin "${PN}"
-	dodoc README.md
+    dobin "${PN}"
+    dodoc README.md
 }
