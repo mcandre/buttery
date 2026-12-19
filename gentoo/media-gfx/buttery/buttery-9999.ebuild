@@ -19,7 +19,6 @@ BDEPEND="dev-lang/go"
 
 src_unpack() {
 	git-r3_src_unpack
-	go-module_live_vendor
 }
 
 src_compile() {
