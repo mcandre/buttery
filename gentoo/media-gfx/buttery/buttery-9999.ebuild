@@ -19,7 +19,7 @@ src_unpack() {
 }
 
 src_compile() {
-	ego build -o "${PN}" ./cmd/...
+	ego build -o "${PN}" "./cmd/${PN}"
 }
 
 src_install() {
