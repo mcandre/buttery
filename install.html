@@ -77,7 +77,7 @@
                     <div class="px-4 mb-2">
                         <div class="mx-auto w-75">
                             <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
-                            <p>Prebuilt packages.</p>
+                            <p>Convenient software packages.</p>
                             <h2 id="download-aix" class="d-inline-flex align-items-center gap-2"><i class="ni-aix"></i>AIX</h2>
                             <p>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.52/aix/buttery-0.0.52-1.ppc64.rpm">PowerPC</a>
@@ -150,6 +150,12 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.52/freebsd-aarch64/buttery-0.0.52.pkg">ARM</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.52/freebsd-amd64/buttery-0.0.52.pkg">Intel</a>
                             </p>
+                            <h2 id="download-gentoo" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>Gentoo</h2>
+                            <pre>sudo emerge-webrsync
+sudo emerge --noreplace app-eselect/eselect-repository
+sudo eselect repository add buttery git https://github.com/mcandre/buttery-gentoo.git
+sudo emaint sync -r buttery
+sudo emerge media-gfx/buttery</pre>
                             <h2 id="download-macos" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS</h2>
                             <p>
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.52/macos/buttery-arm64-0.0.52.pkg">ARM</a>
