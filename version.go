@@ -1,4 +1,4 @@
 package buttery
 
 // Version is semver.
-const Version = "0.0.53"
+const Version = "0.0.54"
