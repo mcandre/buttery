@@ -341,6 +341,20 @@
     mask-size: 100% 100%;
 }
 
+.ni-pkgsrc {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    --svg: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='m12.908 8.763l9.157-5.132L11.25 0L1.62 4.42Zm1.5 2.29l9-5.368l-.948 11.84l-8.191 6.382zM.593 6.712L1.619 18.79L11.922 24l-.12-12.788Z'%2F%3E%3C%2Fsvg%3E");
+    background-color: currentColor;
+    -webkit-mask-image: var(--svg);
+    mask-image: var(--svg);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+}
+
 .ni-proton {
     display: inline-block;
     width: 1em;
