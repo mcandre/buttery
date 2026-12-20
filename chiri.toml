@@ -264,24 +264,6 @@ chipset = "s390x"
 dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
-kind = "freebsd"
-chipset = "freebsd:*:amd64"
-petal.origin = "local/buttery"
-dest."usr/bin" = "bin/buttery/freebsd/amd64"
-
-[[pkg]]
-kind = "deb"
-base_dir = "dilos"
-chipset = "amd64"
-dest."usr/bin" = "bin/buttery/illumos/amd64"
-
-[[pkg]]
-kind = "freebsd"
-chipset = "freebsd:*:aarch64"
-petal.origin = "local/buttery"
-dest."usr/bin" = "bin/buttery/freebsd/arm64"
-
-[[pkg]]
 kind = "macos"
 chipset = "x86_64"
 dest."usr/local/bin" = "bin/buttery/darwin/amd64"
@@ -302,42 +284,6 @@ chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
 
 [[pkg]]
-kind = "openbsd"
-pkgpaths = ["graphics/buttery"]
-permit_package = true
-chipset = "amd64"
-petal.opsys = "OpenBSD"
-petal.os_version = "8.0"
-dest."bin" = "bin/buttery/openbsd/amd64"
-
-[[pkg]]
-kind = "openbsd"
-pkgpaths = ["graphics/buttery"]
-permit_package = true
-chipset = "aarch64"
-petal.opsys = "OpenBSD"
-petal.os_version = "8.0"
-dest."bin" = "bin/buttery/openbsd/arm64"
-
-[[pkg]]
-kind = "openbsd"
-pkgpaths = ["graphics/buttery"]
-permit_package = true
-chipset = "powerpc64"
-petal.opsys = "OpenBSD"
-petal.os_version = "8.0"
-dest."bin" = "bin/buttery/openbsd/ppc64"
-
-[[pkg]]
-kind = "openbsd"
-pkgpaths = ["graphics/buttery"]
-permit_package = true
-chipset = "riscv64"
-petal.opsys = "OpenBSD"
-petal.os_version = "8.0"
-dest."bin" = "bin/buttery/openbsd/riscv64"
-
-[[pkg]]
 kind = "rpm"
 chipset = "x86_64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
@@ -351,12 +297,6 @@ dest."usr/bin" = "bin/buttery/linux/arm64"
 kind = "rpm"
 chipset = "loongarch64"
 dest."usr/bin" = "bin/buttery/linux/loong64"
-
-[[pkg]]
-kind = "rpm"
-base_dir = "aix"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/aix/ppc64"
 
 [[pkg]]
 kind = "rpm"
@@ -377,59 +317,3 @@ dest."usr/bin" = "bin/buttery/linux/riscv64"
 kind = "rpm"
 chipset = "s390x"
 dest."usr/bin" = "bin/buttery/linux/s390x"
-
-[[pkg]]
-kind = "slackware"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "slackware"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-
-[[pkg]]
-kind = "slackware"
-chipset = "loongarch64"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-
-[[pkg]]
-kind = "slackware"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "slackware"
-chipset = "ppc64le"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "slackware"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "slackware"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
-
-[[pkg]]
-kind = "solus"
-categories = ["multimedia.graphics"]
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "void"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "void"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-
-[[pkg]]
-kind = "void"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
