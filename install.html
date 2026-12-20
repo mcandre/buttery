@@ -78,10 +78,6 @@
                         <div class="mx-auto w-75">
                             <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
                             <p>Convenient software packages.</p>
-                            <h2 id="download-aix" class="d-inline-flex align-items-center gap-2"><i class="ni-aix"></i>AIX</h2>
-                            <p>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/aix/buttery-0.0.53-1.ppc64.rpm">PowerPC</a>
-                            </p>
                             <h2 id="download-alpine-linux" class="d-inline-flex align-items-center gap-2"><i class="ni-alpine-linux"></i>Alpine Linux</h2>
                             <p><em>Adélie Linux, Alpine Linux, Chimera Linux, Docker, Nura, OpenWrt, etc.</em></p>
                             <p>
@@ -130,10 +126,6 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/deb/buttery_0.0.53_riscv64.deb">RISC-V</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/deb/buttery_0.0.53_s390x.deb">S390X</a>
                             </p>
-                            <h2 id="download-dilos" class="d-inline-flex align-items-center gap-2"><i class="ni-dilos"></i>DilOS</h2>
-                            <p>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/dilos/buttery_0.0.53-1_amd64.deb">Intel</a>
-                            </p>
                             <h2 id="download-fedora" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-fedora"></i>Fedora</h2>
                             <p><em>AlmaLinux, Amazon Linux, Docker, CentOS Stream, Fedora, Oracle Linux, openSUSE, RHEL, Rocky Linux, SLES, Yocto, etc.</em></p>
                             <p>
@@ -144,11 +136,6 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.ppc64le.rpm">PowerPC LE</a>
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.riscv64.rpm">RISC-V</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.s390x.rpm">S390X</a>
-                            </p>
-                            <h2 id="download-freebsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-freebsd"></i>FreeBSD</h2>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/freebsd-aarch64/buttery-0.0.53.pkg">ARM</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/freebsd-amd64/buttery-0.0.53.pkg">Intel</a>
                             </p>
                             <h2 id="download-gentoo" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>Gentoo</h2>
                             <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
@@ -163,40 +150,13 @@ emerge --ask media-gfx/buttery</pre>
                             <h3 id="uninstall-macos">Uninstall</h3>
                             <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
                             <h2 id="download-pkgsrc" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pkgsrc"></i>pkgsrc</h2>
-                            <p><em>BSD, Cygwin, Haiku, Illumos, Linux, macOS, MINIX, QNX, Solaris, et. al.</em></p>
+                            <p><em>AIX, BSD, Cygwin, Haiku, Illumos, Linux, macOS, MINIX, QNX, Solaris, et. al.</em></p>
                             <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
 echo 'make install clean' | su -m root
 git clone https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
-                            <h2 id="download-openbsd" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-openbsd"></i>OpenBSD</h2>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/openbsd/8.0/packages/aarch64/buttery-0.0.53p1.tgz">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/openbsd/8.0/packages/amd64/buttery-0.0.53p1.tgz">Intel</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/openbsd/8.0/packages/powerpc64/buttery-0.0.53p1.tgz">PowerPC</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/openbsd/8.0/packages/riscv64/buttery-0.0.53p1.tgz">RISC-V</a>
-                            </p>
-                            <h2 id="download-slackware" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-slackware"></i>Slackware</h2>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-aarch64-1.txz">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-x86_64-1.txz">Intel</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-loongarch64-1.txz">Loong</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-ppc64-1.txz">PowerPC</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-ppc64le-1.txz">PowerPC LE</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-riscv64-1.txz">RISC-V</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/slackware/buttery-0.0.53-s390x-1.txz">S390X</a>
-                            </p>
-                            <h2 id="download-solus" class="d-inline-flex align-items-center gap-2"><i class="ni-solus"></i>Solus</h2>
-                            <p>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/solus-1/buttery-0.0.53-1-1-x86_64.eopkg">Intel</a>
-                            </p>
-                            <h2 id="download-void-linux" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-void-linux"></i>Void Linux</h2>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/void/buttery-0.0.53_1.aarch64.xbps">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/void/buttery-0.0.53_1.x86_64.xbps">Intel</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/void/buttery-0.0.53_1.riscv64.xbps">RISC-V</a>
-                            </p>
                             <h2 id="download-windows" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows</h2>
                             <p><em>Proton, Windows, Wine, Zorin OS, etc.</em></p>
                             <p>
