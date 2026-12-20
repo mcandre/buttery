@@ -302,26 +302,6 @@ chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
 
 [[pkg]]
-kind = "netbsd"
-pkgpaths = ["graphics/buttery"]
-chipset = "x86_64"
-categories = ["graphics"]
-petal.opsys = "NetBSD"
-petal.os_version = "11.0"
-petal.license="0bsd"
-dest."bin" = "bin/buttery/netbsd/amd64"
-
-[[pkg]]
-kind = "netbsd"
-pkgpaths = ["graphics/buttery"]
-chipset = "aarch64"
-categories = ["graphics"]
-petal.opsys = "NetBSD"
-petal.os_version = "11.0"
-petal.license="0bsd"
-dest."bin" = "bin/buttery/netbsd/arm64"
-
-[[pkg]]
 kind = "openbsd"
 pkgpaths = ["graphics/buttery"]
 permit_package = true
