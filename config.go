@@ -37,7 +37,7 @@ type Config struct {
 	// Zero indicates no window truncation.
 	Window int
 
-	// Shift moves the start of the sequence leftward (Default zero).
+	// Shift moves the start of the sequence (Default zero).
 	Shift int
 
 	// Stitch denotes a loop continuity transition (Default Mirror).
@@ -274,24 +274,22 @@ func (o *Config) Edit(destPth string, sourceGif *gif.GIF) error {
 		})
 	} else {
 		shiftedPaletteds := make([]*image.Paletted, butteryPalettedsLen)
-		shiftedDelays := make([]int, butteryDelaysLen)
-		shiftedDisposals := make([]byte, butteryDelaysLen)
+		shiftedDelays := make([]int, butteryPalettedsLen)
+		shiftedDisposals := make([]byte, butteryPalettedsLen)
 
-		if o.Stitch != Fade {
-			shiftedPaletteds = butteryPaletteds
-			shiftedDelays = butteryDelays
-			shiftedDisposals = butteryDisposals
-		} else {
+		for i := range butteryPaletteds {
+			r = signedMod(i+o.Shift, butteryPalettedsLen)
+			shiftedPaletteds[i] = butteryPaletteds[r]
+			shiftedDelays[i] = butteryDelays[r]
+			shiftedDisposals[i] = butteryDisposals[r]
+		}
+
+		if o.Stitch == Fade {
 			target := o.FadeColor
 			targetR, targetG, targetB := float64(target.R), float64(target.G), float64(target.B)
 			s := float64(butteryPalettedsLen) - 1.0
 
-			for i := range butteryPaletteds {
-				r = signedMod(i+o.Shift, butteryPalettedsLen)
-				shiftedPaletteds[i] = butteryPaletteds[r]
-				shiftedDelays[i] = butteryDelays[r]
-				shiftedDisposals[i] = butteryDisposals[r]
-
+			for i := range shiftedPaletteds {
 				fadedPaletted := shiftedPaletteds[i]
 				fade := float64(s) / float64(butteryPalettedsLen-1)
 				palette := fadedPaletted.Palette
@@ -300,15 +298,9 @@ func (o *Config) Edit(destPth string, sourceGif *gif.GIF) error {
 				for j, c := range palette {
 					r, g, b, a := c.RGBA()
 					rF, gF, bF := float64(r>>8), float64(g>>8), float64(b>>8)
-					rF = rF + (targetR-rF)*fade
-					rF = max(rF, 0.0)
-					rF = min(rF, 255.0)
-					gF = gF + (targetG-gF)*fade
-					gF = max(gF, 0.0)
-					gF = min(gF, 255.0)
-					bF = bF + (targetB-bF)*fade
-					bF = max(bF, 0.0)
-					bF = min(bF, 255.0)
+					rF = max(min(rF+(targetR-rF)*fade, 255.0), 0.0)
+					gF = max(min(gF+(targetG-gF)*fade, 255.0), 0.0)
+					bF = max(min(bF+(targetB-bF)*fade, 255.0), 0.0)
 					r2, g2, b2, a2 := uint8(rF), uint8(gF), uint8(bF), uint8(a>>8)
 					fadedPalette[j] = color.RGBA{R: r2, G: g2, B: b2, A: a2}
 				}
@@ -322,8 +314,7 @@ func (o *Config) Edit(destPth string, sourceGif *gif.GIF) error {
 					s += o.FadeRate
 				}
 
-				s = min(s, float64(butteryPalettedsLen)-1.0)
-				s = max(s, 0.0)
+				s = max(min(s, float64(butteryPalettedsLen)-1.0), 0.0)
 			}
 		}
 

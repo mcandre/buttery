@@ -1,0 +1,179 @@
+.Dd December 21, 2026
+.Dt BUTTERY 1
+.Os
+.Sh NAME
+.Nm buttery
+.Nd a video editor with manual motion smoothing
+.Sh SYNOPSIS
+.Nm
+[OPTIONS]
+.Ar <input.gif>
+.Sh DESCRIPTION
+.Nm
+provides many video editing operations for animated GIFs.
+.Pp
+Artists may apply
+.Nm
+operations in pursuit of various aesthetics, from continuous loops to visual anarchy.
+.Pp
+Output writes to
+.Ar <input.buttery.gif>
+\&.
+.Sh STITCHES
+Stitches are designed to smooth out loop seams, creating infinite, continuous loops.
+.Pp
+.Fl stitch Ar <transition>
+.Pp
+Default:
+.Ql Mirror
+.Pp
+Apply the given transition.
+.Pp
+Each transition takes a different approach, such as reflecting animations in space or time.
+.Ss Transitions
+.Ar Mirror
+.Pp
+Play main sequence, then reverse time back to the first frame.
+.Pp
+.Ar FlipH
+.Pp
+Play main sequence, then reflect canvas horizontally.
+.Pp
+.Ar FlipV
+.Pp
+Play main sequence, then reflect canvas vertically.
+.Pp
+.Ar Shuffle
+.Pp
+Randomize main sequence.
+.Pp
+.Ar PanH
+.Pp
+Shift canvas horizontally.
+.Pp
+.Ar PanV
+.Pp
+Shift canvas vertically.
+.Pp
+.Fl panVelocity Ar <v>
+.Pp
+Default:
+.Li 1.0
+.Pp
+Customize pan velocity (px/frame).
+.Pp
+.Ar Fade
+.Pp
+Converge to solid color.
+.Pp
+.Fl fadeColor Ar <color>
+.Pp
+Default:
+.Li #000000
+.Pp
+Customize fade color (#RRGGBB).
+.Pp
+.Fl fadeRate Ar <r>
+.Pp
+Default:
+.Li 1.0
+.Pp
+Customize fade rate.
+.Pp
+.Ar None
+.Pp
+Disable transitions.
+.Sh SEQUENCE BREAKS
+Sequence breaks manipulate aspects of the main animation sequence,
+such as the speed and order of frames.
+.Pp
+.Fl cutInterval Ar <n>
+.Pp
+Drop every nth frame.
+.Pp
+.Fl loopCount Ar <count>
+.Pp
+Default:
+.Li 0
+(∞)
+.Pp
+Set Netscape Application Extension.
+.Pp
+.TS
+tab(:);
+rb lb
+r l.
+Count:Plays
+=
+0:∞
+n:n+1
+-1:1
+.TE
+.Pp
+.Fl scaleDelay Ar <k>
+.Pp
+Default:
+.Li 1
+.Pp
+Apply k factor to frame delays.
+.Pp
+.Fl shift Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Shift main sequence n frames.
+.Pp
+.TS
+tab(:);
+cb cb
+c c.
+Shift:Direction
+=
+n<0:left
+0:none
+n>0:right
+.TE
+.Pp
+.Fl transparent
+.Pp
+Preserve alpha channel.
+.Pp
+.Fl trimStart Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop n frames from start of main sequence.
+.Pp
+.Fl trimEnd Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop n frames from end of main sequence.
+.Pp
+.Fl trimEdges Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop n frames from both ends of main sequence.
+.Pp
+.Fl window Ar <limit>
+.Pp
+Default: (
+.Fl getFrames
+)
+.Pp
+Truncate main sequence length.
+.Sh OTHER
+.Fl help
+.Pp
+Show usage menu.
+.Pp
+.Fl version
+.Pp
+Show version banner.
+.Sh SEE ALSO
+.Xr ImageMagick 1
