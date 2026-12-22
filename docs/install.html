@@ -137,7 +137,8 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.riscv64.rpm">RISC-V</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.s390x.rpm">S390X</a>
                             </p>
-                            <h2 id="download-gentoo" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>Gentoo</h2>
+                            <h2 id="download-emerge" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>emerge</h2>
+                            <p><em>Gentoo, UNIX, et. al.</em></p>
                             <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
@@ -150,7 +151,7 @@ emerge --ask media-gfx/buttery</pre>
                             <h3 id="uninstall-macos">Uninstall</h3>
                             <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
                             <h2 id="download-pkgsrc" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pkgsrc"></i>pkgsrc</h2>
-                            <p><em>UNIX, et. al.</em></p>
+                            <p><em>BSD, UNIX, et. al.</em></p>
                             <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
 echo 'make install clean' | su -m root
