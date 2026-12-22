@@ -100,6 +100,17 @@ func Lint() error {
 	return nil
 }
 
+// Mandoc runs mandoc.
+func Mandoc() error {
+	html, err := sh.Output("mandoc", "-T", "html", "-O", "style=mandoc.css", path.Join("man", "man1", "buttery.1"))
+
+	if err != nil {
+		return err
+	}
+
+	return os.WriteFile(path.Join("mandoc", "buttery.html"), []byte(html), 0644)
+}
+
 // Nakedret runs nakedret.
 func Nakedret() error { return mx.Nakedret("-l", "0") }
 
