@@ -1,6 +1,6 @@
 # buttery: a video editor with manual motion smoothing
 
-[![GitHub Pages](https://badgen.net/static/gh/Homepage?icon=github&color=purple)](https://mcandre.github.io/buttery/) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/buttery) [![CI/CD](https://badgen.net/github/checks/mcandre/buttery?icon=github)](https://github.com/mcandre/buttery/actions) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|hint?color=886fbf&icon=google-gemini)](AI-DECLARATION.md) [![Donate](https://badgen.net/static/sponsor/%E2%99%A5?color=bf3988&icon=github)](https://github.com/sponsors/mcandre)
+[![GitHub Pages](https://badgen.net/static/gh/Homepage?icon=github&color=purple)](https://mcandre.github.io/buttery/) [![man page](https://badgen.net/static/man/page/yellow?icon=readthedocs)](https://mcandre.github.io/buttery/mandoc/buttery.html) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/buttery) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|hint?color=886fbf&icon=google-gemini)](AI-DECLARATION.md) [![Donate](https://badgen.net/static/sponsor/%E2%99%A5?color=bf3988&icon=github)](https://github.com/sponsors/mcandre)
 
 ![stick 'o butter man](buttery.png)
 

@@ -15,6 +15,7 @@ import (
 )
 
 var flagCheck = flag.Bool("check", false, "validate basic GIF format file integrity")
+var flagGetDimensions = flag.Bool("getDimensions", false, "query input GIF canvas dimensions")
 var flagGetFrames = flag.Bool("getFrames", false, "query total input GIF frame count")
 var flagTransparent = flag.Bool("transparent", false, "preserve clear GIFs")
 var flagTrimEdges = flag.Int("trimEdges", 0, "drop frames from both ends of the input GIF")
@@ -72,6 +73,7 @@ func main() {
 	}
 
 	check := *flagCheck
+	getDimensions := *flagGetDimensions
 	getFrames := *flagGetFrames
 	trimEdges := *flagTrimEdges
 
@@ -146,6 +148,12 @@ func main() {
 	}
 
 	sourcePaletteds := sourceGif.Image
+
+	if getDimensions {
+		cfg := sourceGif.Config
+		fmt.Printf("%dx%d\n", cfg.Width, cfg.Height)
+		os.Exit(0)
+	}
 
 	if getFrames {
 		fmt.Println(len(sourcePaletteds))

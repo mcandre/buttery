@@ -108,7 +108,7 @@ func Mandoc() error {
 		return err
 	}
 
-	return os.WriteFile(path.Join("mandoc", "buttery.html"), []byte(html), 0644)
+	return os.WriteFile(path.Join("docs", "mandoc", "buttery.html"), []byte(html), 0644)
 }
 
 // Nakedret runs nakedret.
