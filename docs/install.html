@@ -126,6 +126,12 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/deb/buttery_0.0.53_riscv64.deb">RISC-V</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/deb/buttery_0.0.53_s390x.deb">S390X</a>
                             </p>
+                            <h2 id="download-emerge" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>emerge</h2>
+                            <p><em>Gentoo, Linux, et. al.</em></p>
+                            <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
+eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
+emaint sync -r buttery
+emerge --ask media-gfx/buttery</pre>
                             <h2 id="download-fedora" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-fedora"></i>Fedora</h2>
                             <p><em>AlmaLinux, Amazon Linux, CentOS Stream, Fedora, Oracle Linux, openSUSE, RHEL, Rocky Linux, SLES, Yocto, etc.</em></p>
                             <p>
@@ -137,12 +143,6 @@
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.riscv64.rpm">RISC-V</a>
                                 <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/rpm/buttery-0.0.53.s390x.rpm">S390X</a>
                             </p>
-                            <h2 id="download-emerge" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>emerge</h2>
-                            <p><em>Gentoo, UNIX, et. al.</em></p>
-                            <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
-eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
-emaint sync -r buttery
-emerge --ask media-gfx/buttery</pre>
                             <h2 id="download-macos" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS</h2>
                             <p>
                                 <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.53/macos/buttery-arm64-0.0.53.pkg">ARM</a>
