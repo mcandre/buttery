@@ -35,71 +35,41 @@
     operations for animated GIFs.</p>
 <p class="Pp">Artists may apply <code class="Nm">buttery</code> operations in
     pursuit of various aesthetics, from continuous loops to visual anarchy.</p>
-<p class="Pp">Output writes to <var class="Ar">&lt;input.buttery.gif&gt;</var>
-  .</p>
-<p class="Pp"><a class="Lk" href="https://mcandre.github.io/buttery/">Homepage</a></p>
-<p class="Pp"><a class="Lk" href="https://pkg.go.dev/github.com/mcandre/buttery">API
-    Docs</a></p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="STITCHES"><a class="permalink" href="#STITCHES">STITCHES</a></h1>
-<p class="Pp">Stitches are designed to smooth out loop seams, creating infinite,
-    continuous loops.</p>
-<p class="Pp"><code class="Fl">-stitch</code>
-    <var class="Ar">&lt;transition&gt;</var></p>
-<p class="Pp">Default: <code class="Li">Mirror</code></p>
-<p class="Pp">Apply the given transition.</p>
-<p class="Pp">Each transition takes a different approach, such as reflecting
-    animations in space or time.</p>
-<section class="Ss">
-<h2 class="Ss" id="Transitions"><a class="permalink" href="#Transitions">Transitions</a></h2>
-<p class="Pp"><var class="Ar">Mirror</var></p>
-<p class="Pp">Play main sequence, then reverse time back to the first frame.</p>
-<p class="Pp"><var class="Ar">FlipH</var></p>
-<p class="Pp">Play main sequence, then reflect canvas horizontally.</p>
-<p class="Pp"><var class="Ar">FlipV</var></p>
-<p class="Pp">Play main sequence, then reflect canvas vertically.</p>
-<p class="Pp"><var class="Ar">Shuffle</var></p>
-<p class="Pp">Randomize main sequence.</p>
-<p class="Pp"><var class="Ar">PanH</var></p>
-<p class="Pp">Shift canvas horizontally.</p>
-<p class="Pp"><var class="Ar">PanV</var></p>
-<p class="Pp">Shift canvas vertically.</p>
-<p class="Pp"><code class="Fl">-panVelocity</code>
-    <var class="Ar">&lt;v&gt;</var></p>
-<p class="Pp">Default: <code class="Li">1.0</code></p>
-<p class="Pp">Customize pan velocity (px/frame).</p>
-<p class="Pp"><var class="Ar">Fade</var></p>
-<p class="Pp">Converge to solid color.</p>
-<p class="Pp"><code class="Fl">-fadeColor</code>
-    <var class="Ar">&lt;color&gt;</var></p>
-<p class="Pp">Default: <code class="Li">#000000</code></p>
-<p class="Pp">Customize fade color (#RRGGBB).</p>
-<p class="Pp"><code class="Fl">-fadeRate</code>
-  <var class="Ar">&lt;r&gt;</var></p>
-<p class="Pp">Default: <code class="Li">1.0</code></p>
-<p class="Pp">Customize fade rate.</p>
-<p class="Pp"><var class="Ar">None</var></p>
-<p class="Pp">Disable transitions.</p>
-</section>
+<h1 class="Sh" id="OUTPUT"><a class="permalink" href="#OUTPUT">OUTPUT</a></h1>
+<p class="Pp"><var class="Ar">&lt;input.buttery.gif&gt;</var></p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="SEQUENCE_BREAKS"><a class="permalink" href="#SEQUENCE_BREAKS">SEQUENCE
-  BREAKS</a></h1>
-<p class="Pp">Sequence breaks manipulate aspects of the main animation sequence,
-    such as the speed and order of frames.</p>
+<h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
 <p class="Pp"><code class="Fl">-cutInterval</code>
     <var class="Ar">&lt;n&gt;</var></p>
-<p class="Pp">Drop every nth frame.</p>
-<p class="Pp"><code class="Fl">-loopCount</code>
-    <var class="Ar">&lt;count&gt;</var></p>
+<p class="Pp">Drop every <var class="Ar">n</var> th frame.</p>
+<p class="Pp"><code class="Fl">-fadeColor</code>
+    <var class="Ar">&lt;#rrggbb&gt;</var></p>
+<p class="Pp">Default: <code class="Li">#000000</code></p>
+<p class="Pp">Set fade color for <code class="Fl">--stitch</code>
+    <var class="Ar">Fade</var> .</p>
+<p class="Pp"><code class="Fl">-fadeRate</code>
+  <var class="Ar">&lt;k&gt;</var></p>
+<p class="Pp">Default: <code class="Li">1.0</code></p>
+<p class="Pp">Multiply fade rate by <var class="Ar">k</var> factor for
+    <code class="Fl">--stitch</code> <var class="Ar">Fade</var> .</p>
+<p class="Pp"><code class="Fl">-getDimensions</code></p>
+<p class="Pp">Query canvas dimensions.</p>
+<p class="Pp"><code class="Fl">-getFrames</code></p>
+<p class="Pp">Query frame count.</p>
+<p class="Pp"><code class="Fl">-help</code></p>
+<p class="Pp">Show usage menu.</p>
+<p class="Pp"><code class="Fl">-loopCount</code> <var class="Ar">&lt;Netscape
+    Application Extension&gt;</var></p>
 <p class="Pp">Default: <code class="Li">0</code> (&#x221E;)</p>
-<p class="Pp">Set Netscape Application Extension.</p>
+<p class="Pp">Set animation loop mode.</p>
 <p class="Pp"></p>
 <table class="tbl">
   <tr style="border-bottom-style: double;">
-    <td style="text-align: right;"><b>Count</b></td>
-    <td><b>Plays</b></td>
+    <td style="text-align: right;"><b>Extension</b></td>
+    <td><b>Iterations</b></td>
   </tr>
   <tr>
     <td style="text-align: right;">0</td>
@@ -114,13 +84,19 @@
     <td>1</td>
   </tr>
 </table>
+<p class="Pp"><code class="Fl">-panVelocity</code>
+    <var class="Ar">&lt;px/frame&gt;</var></p>
+<p class="Pp">Default: <code class="Li">1.0</code></p>
+<p class="Pp">Multiply pan velocity by <var class="Ar">px/frame</var> factor for
+    <code class="Fl">--stitch</code> <var class="Ar">PanH</var> /
+    <code class="Fl">--stitch</code> <var class="Ar">PanV</var> .</p>
 <p class="Pp"><code class="Fl">-scaleDelay</code>
     <var class="Ar">&lt;k&gt;</var></p>
 <p class="Pp">Default: <code class="Li">1</code></p>
-<p class="Pp">Apply k factor to frame delays.</p>
+<p class="Pp">Multiply frame delays by <var class="Ar">k</var> factor.</p>
 <p class="Pp"><code class="Fl">-shift</code> <var class="Ar">&lt;n&gt;</var></p>
 <p class="Pp">Default: <code class="Li">0</code></p>
-<p class="Pp">Shift main sequence n frames.</p>
+<p class="Pp">Shift main sequence <var class="Ar">n</var> frames.</p>
 <p class="Pp"></p>
 <table class="tbl">
   <tr style="border-bottom-style: double;">
@@ -140,35 +116,72 @@
     <td style="text-align: center;">right</td>
   </tr>
 </table>
+<p class="Pp"><code class="Fl">-stitch</code>
+    <var class="Ar">&lt;transition&gt;</var></p>
+<p class="Pp">Default: <var class="Ar">Mirror</var></p>
+<p class="Pp">Apply the given transition.</p>
+<p class="Pp">Stitch is designed to smooth out loop seams, creating infinite,
+    continuous loops. Each of the available transitions takes a different
+    approach. Such as reflecting animations in space or time.</p>
+<section class="Ss">
+<h2 class="Ss" id="Transitions"><a class="permalink" href="#Transitions">Transitions</a></h2>
+<ul class="Bl-bullet">
+  <li><var class="Ar">Mirror</var> : Play main sequence, then reverse time back
+      to the first frame.</li>
+  <li><var class="Ar">FlipH</var> : Play main sequence, then reflect canvas
+      horizontally.</li>
+  <li><var class="Ar">FlipV</var> : Play main sequence, then reflect canvas
+      vertically.</li>
+  <li><var class="Ar">Shuffle</var> : Randomize main sequence.</li>
+  <li><var class="Ar">PanH</var> : Shift canvas horizontally.</li>
+  <li><var class="Ar">PanV</var> : Shift canvas vertically.</li>
+  <li><var class="Ar">Fade</var> : Converge to solid color.</li>
+  <li><var class="Ar">None</var> : Disable transitions.</li>
+</ul>
 <p class="Pp"><code class="Fl">-transparent</code></p>
 <p class="Pp">Preserve alpha channel.</p>
-<p class="Pp"><code class="Fl">-trimStart</code>
-  <var class="Ar">&lt;n&gt;</var></p>
-<p class="Pp">Default: <code class="Li">0</code></p>
-<p class="Pp">Drop n frames from start of main sequence.</p>
-<p class="Pp"><code class="Fl">-trimEnd</code>
-  <var class="Ar">&lt;n&gt;</var></p>
-<p class="Pp">Default: <code class="Li">0</code></p>
-<p class="Pp">Drop n frames from end of main sequence.</p>
 <p class="Pp"><code class="Fl">-trimEdges</code>
   <var class="Ar">&lt;n&gt;</var></p>
 <p class="Pp">Default: <code class="Li">0</code></p>
-<p class="Pp">Drop n frames from both ends of main sequence.</p>
-<p class="Pp"><code class="Fl">-window</code>
-    <var class="Ar">&lt;limit&gt;</var></p>
-<p class="Pp">Default: ( <code class="Fl">-getFrames</code> )</p>
-<p class="Pp">Truncate main sequence length.</p>
-<p class="Pp"><code class="Fl">-getDimensions</code></p>
-<p class="Pp">Query canvas dimensions.</p>
-<p class="Pp"><code class="Fl">-getFrames</code></p>
-<p class="Pp">Query frame count.</p>
-</section>
-<section class="Sh">
-<h1 class="Sh" id="OTHER"><a class="permalink" href="#OTHER">OTHER</a></h1>
-<p class="Pp"><code class="Fl">-help</code></p>
-<p class="Pp">Show usage menu.</p>
+<p class="Pp">Drop <var class="Ar">n</var> frames from both ends of main
+    sequence.</p>
+<p class="Pp"><code class="Fl">-trimEnd</code>
+  <var class="Ar">&lt;n&gt;</var></p>
+<p class="Pp">Default: <code class="Li">0</code></p>
+<p class="Pp">Drop <var class="Ar">n</var> frames from end of main sequence.</p>
+<p class="Pp"><code class="Fl">-trimStart</code>
+  <var class="Ar">&lt;n&gt;</var></p>
+<p class="Pp">Default: <code class="Li">0</code></p>
+<p class="Pp">Drop <var class="Ar">n</var> frames from start of main
+  sequence.</p>
 <p class="Pp"><code class="Fl">-version</code></p>
 <p class="Pp">Show version banner.</p>
+<p class="Pp"><code class="Fl">-window</code>
+  <var class="Ar">&lt;n&gt;</var></p>
+<p class="Pp">Default: ( <code class="Fl">-getFrames</code> )</p>
+<p class="Pp">Truncate main sequence length to <var class="Ar">n</var>
+  frames.</p>
+</section>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="EXIT_STATUS"><a class="permalink" href="#EXIT_STATUS">EXIT
+  STATUS</a></h1>
+<p class="Pp"><a class="Xr">style(9)</a></p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="BUGS"><a class="permalink" href="#BUGS">BUGS</a></h1>
+<p class="Pp"><a class="Lk" href="https://github.com/mcandre/buttery/issues">GitHub
+    Issues</a></p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
+<p class="Pp">Andrew Pennebaker &lt;n4jm4@pm.me&gt;</p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="WWW"><a class="permalink" href="#WWW">WWW</a></h1>
+<p class="Pp"><a class="Lk" href="https://mcandre.github.io/buttery/">Homepage</a></p>
+<p class="Pp"><a class="Lk" href="https://pkg.go.dev/github.com/mcandre/buttery">API
+    Docs</a></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE

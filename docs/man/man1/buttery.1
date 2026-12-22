@@ -1,0 +1,214 @@
+.Dd December 21, 2026
+.Dt BUTTERY 1
+.Os
+.Sh NAME
+.Nm buttery
+.Nd a video editor with manual motion smoothing
+.Sh SYNOPSIS
+.Nm
+[OPTIONS]
+.Ar <input.gif>
+.Sh DESCRIPTION
+.Nm
+provides many video editing operations for animated GIFs.
+.Pp
+Artists may apply
+.Nm
+operations in pursuit of various aesthetics, from continuous loops to visual anarchy.
+.Sh OUTPUT
+.Ar <input.buttery.gif>
+.Sh OPTIONS
+.Fl cutInterval Ar <n>
+.Pp
+Drop every
+.Ar n
+th frame.
+.Pp
+.Fl fadeColor Ar <#rrggbb>
+.Pp
+Default:
+.Li #000000
+.Pp
+Set fade color for
+.Fl -stitch Ar Fade
+\&.
+.Pp
+.Fl fadeRate Ar <k>
+.Pp
+Default:
+.Li 1.0
+.Pp
+Multiply fade rate by
+.Ar k
+factor for
+.Fl -stitch Ar Fade
+\&.
+.Pp
+.Fl getDimensions
+.Pp
+Query canvas dimensions.
+.Pp
+.Fl getFrames
+.Pp
+Query frame count.
+.Pp
+.Fl help
+.Pp
+Show usage menu.
+.Pp
+.Fl loopCount Ar <Netscape Application Extension>
+.Pp
+Default:
+.Li 0
+(∞)
+.Pp
+Set animation loop mode.
+.Pp
+.TS
+tab(:);
+rb lb
+r l.
+Extension:Iterations
+=
+0:∞
+n:n+1
+-1:1
+.TE
+.Pp
+.Fl panVelocity Ar <px/frame>
+.Pp
+Default:
+.Li 1.0
+.Pp
+Multiply pan velocity by
+.Ar px/frame
+factor for
+.Fl -stitch Ar PanH
+/
+.Fl -stitch Ar PanV
+\&.
+.Pp
+.Fl scaleDelay Ar <k>
+.Pp
+Default:
+.Li 1
+.Pp
+Multiply frame delays by
+.Ar k
+factor.
+.Pp
+.Fl shift Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Shift main sequence
+.Ar n
+frames.
+.Pp
+.TS
+tab(:);
+cb cb
+c c.
+Shift:Direction
+=
+n<0:left
+0:none
+n>0:right
+.TE
+.Pp
+.Fl stitch Ar <transition>
+.Pp
+Default:
+.Ar Mirror
+.Pp
+Apply the given transition.
+.Pp
+Stitch is designed to smooth out loop seams, creating infinite, continuous loops.
+Each of the available transitions takes a different approach. Such as reflecting animations in space or time.
+.Pp
+.Ss Transitions
+.Bl -bullet
+.It
+.Ar Mirror
+: Play main sequence, then reverse time back to the first frame.
+.It
+.Ar FlipH
+: Play main sequence, then reflect canvas horizontally.
+.It
+.Ar FlipV
+: Play main sequence, then reflect canvas vertically.
+.It
+.Ar Shuffle
+: Randomize main sequence.
+.It
+.Ar PanH
+: Shift canvas horizontally.
+.It
+.Ar PanV
+: Shift canvas vertically.
+.It
+.Ar Fade
+: Converge to solid color.
+.It
+.Ar None
+: Disable transitions.
+.El
+.Pp
+.Fl transparent
+.Pp
+Preserve alpha channel.
+.Pp
+.Fl trimEdges Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop
+.Ar n
+frames from both ends of main sequence.
+.Pp
+.Fl trimEnd Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop
+.Ar n
+frames from end of main sequence.
+.Pp
+.Fl trimStart Ar <n>
+.Pp
+Default:
+.Li 0
+.Pp
+Drop
+.Ar n
+frames from start of main sequence.
+.Pp
+.Fl version
+.Pp
+Show version banner.
+.Pp
+.Fl window Ar <n>
+.Pp
+Default: (
+.Fl getFrames
+)
+.Pp
+Truncate main sequence length to
+.Ar n
+frames.
+.Sh EXIT STATUS
+.Xr style(9)
+.Sh BUGS
+.Lk https://github.com/mcandre/buttery/issues "GitHub Issues"
+.Sh AUTHORS
+Andrew Pennebaker <n4jm4@pm.me>
+.Sh WWW
+.Lk https://mcandre.github.io/buttery/ "Homepage"
+.Pp
+.Lk https://pkg.go.dev/github.com/mcandre/buttery "API Docs"
+.Sh SEE ALSO
+.Xr ffmpeg 1 ,
+.Xr ImageMagick 1

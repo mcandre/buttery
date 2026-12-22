@@ -158,6 +158,26 @@ h2, .h2 {
     line-height: 1.2;
 }
 
+.page-main h1:not(#logo),
+.page-main .h1:not(#logo) {
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid #303030;
+    padding-bottom: 0.5rem;
+}
+
+.page-main h2,
+.page-main .h2 {
+    width: 100%;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 0.35rem;
+}
+
+.page-main h2.d-inline-flex,
+.page-main .h2.d-inline-flex {
+    display: flex !important;
+}
+
 h3, .h3 {
     font-size: clamp(1.4rem, 1.15rem + 0.7vmin, 1.85rem);
     line-height: 1.25;
@@ -335,6 +355,18 @@ footer p:first-child {
 
 footer p:last-child {
     margin-bottom: 0;
+}
+
+blockquote,
+.blockquote {
+    font-size: 14px;
+    font-family: Meno, monospace;
+    font-style: italic;
+    margin-bottom: 1.75em;
+}
+
+figcaption {
+    color: var(--bs-body-color) !important;
 }
 
 /* Mobile */
