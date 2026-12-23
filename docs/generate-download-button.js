@@ -5,8 +5,6 @@ const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appV
 const supportedPlatforms = [
     ['Linux', 'arm64'],
     ['Linux', 'loong64'],
-    ['Linux', 'ppc64'],
-    ['Linux', 'ppc64le'],
     ['Linux', 'riscv64'],
     ['Linux', 'x86_64'],
     ['macOS', 'arm64'],
@@ -26,12 +24,6 @@ function download_link(base_url, name, version, rev, os, chipset) {
             break;
         case 'loong64':
             chipsetAppImage = 'loongarch64';
-            break;
-        case 'ppc64':
-            chipsetAppImage = 'ppc64';
-            break;
-        case 'ppc64le':
-            chipsetAppImage = 'ppc64le';
             break;
         case 'riscv64':
             chipsetAppImage = 'riscv64';
@@ -71,13 +63,7 @@ function download_link(base_url, name, version, rev, os, chipset) {
     }
 }
 
-const parser = new UAParser({
-  cpu: [
-    [/(ppc64le|ppc64el)/i], [['architecture', 'ppc64le']],
-    [/(ppc64)/i], [['architecture', 'ppc64']]
-  ]
-});
-parser
+new UAParser()
     .getResult()
     .withClientHints()
     .then(result => {

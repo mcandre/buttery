@@ -164,13 +164,27 @@ h2, .h2 {
     width: 100%;
     border-bottom: 1px solid #303030;
     padding-bottom: 0.5rem;
+    margin-top: 2.625rem !important;
 }
 
-.page-main h2,
-.page-main .h2 {
+.page-main h2:not(#logo),
+.page-main .h2:not(#logo) {
     width: 100%;
     border-bottom: 1px solid #2a2a2a;
     padding-bottom: 0.35rem;
+    margin-top: 2.625rem !important;
+}
+
+.page-main :is(h1, .h1, h2, .h2):not(#logo):first-of-type {
+    margin-top: 0 !important;
+}
+
+.page-main :is(h2, .h2):not(#logo):first-of-type {
+    margin-top: 1em !important;
+}
+
+.page-main > div:first-of-type p:last-child {
+    margin-bottom: 0;
 }
 
 .page-main h2.d-inline-flex,
@@ -362,7 +376,8 @@ blockquote,
     font-size: 14px;
     font-family: Meno, monospace;
     font-style: italic;
-    margin-bottom: 1.75em;
+    margin-bottom: 2em;
+    margin-top: 2em;
 }
 
 figcaption {

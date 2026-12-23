@@ -17,60 +17,6 @@ license = "0BSD"
 url = "https://github.com/mcandre/buttery"
 
 [[pkg]]
-kind = "alpine"
-base_dir = "openwrt/x86_64"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/aarch64"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/loongarch64"
-chipset = "loongarch64"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/mips64"
-chipset = "mips64"
-dest."usr/bin" = "bin/buttery/linux/mips64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/mips64le"
-chipset = "mips64le"
-dest."usr/bin" = "bin/buttery/linux/mips64le"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/ppc64"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/ppc64le"
-chipset = "ppc64le"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/riscv64"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "alpine"
-base_dir = "openwrt/s390x"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
-
-[[pkg]]
 kind = "appimage"
 filename = "buttery-x86_64.AppImage"
 chipset = "x86_64"
@@ -111,32 +57,6 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "appimage"
-filename = "buttery-ppc64.AppImage"
-chipset = "ppc64"
-categories = ["Graphics"]
-terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-ppc64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "appimage"
-filename = "buttery-ppc64le.AppImage"
-chipset = "ppc64le"
-categories = ["Graphics"]
-terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-ppc64le"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "appimage"
 filename = "buttery-riscv64.AppImage"
 chipset = "riscv64"
 categories = ["Graphics"]
@@ -165,68 +85,8 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "arch"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "arch"
-chipset = "ppc64le"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "arch"
 chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "arch"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
-
-[[pkg]]
-kind = "crux"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "crux"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-
-[[pkg]]
-kind = "crux"
-chipset = "loongarch64"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-
-[[pkg]]
-kind = "crux"
-chipset = "mips64"
-dest."usr/bin" = "bin/buttery/linux/mips64"
-
-[[pkg]]
-kind = "crux"
-chipset = "mips64le"
-dest."usr/bin" = "bin/buttery/linux/mips64le"
-
-[[pkg]]
-kind = "crux"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "crux"
-chipset = "ppc64le"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "crux"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "crux"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
 kind = "deb"
@@ -245,23 +105,8 @@ dest."usr/bin" = "bin/buttery/linux/loong64"
 
 [[pkg]]
 kind = "deb"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "deb"
-chipset = "ppc64el"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "deb"
 chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "deb"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
 
 [[pkg]]
 kind = "macos"
@@ -282,38 +127,3 @@ dest."usr/bin" = "bin/buttery/windows/amd64"
 kind = "msi"
 chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "loongarch64"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "ppc64"
-dest."usr/bin" = "bin/buttery/linux/ppc64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "ppc64le"
-dest."usr/bin" = "bin/buttery/linux/ppc64le"
-
-[[pkg]]
-kind = "rpm"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-
-[[pkg]]
-kind = "rpm"
-chipset = "s390x"
-dest."usr/bin" = "bin/buttery/linux/s390x"
