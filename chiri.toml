@@ -28,6 +28,7 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/amd64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "appimage"
@@ -41,6 +42,7 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/arm64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "appimage"
@@ -54,6 +56,7 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/loong64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "appimage"
@@ -67,6 +70,7 @@ petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "arch"
