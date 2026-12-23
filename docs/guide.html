@@ -28,90 +28,88 @@
             <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
                 <i class="bi bi-list"></i>
             </button>
-            <div class="bg-fade-box position-relative overflow-hidden cib">
-                <div class="position-relative z-1">
-                    <div class="px-4 pt-4">
-                        <div class="text-center">
-                            <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
-                            <p>
-                                <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-lightning-charge me-1"></i>Install</a>
-                                <a href="guide.html" class="me-2 text-nowrap"><i class="bi bi-map-fill me-1"></i>Guide</a>
-                                <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
-                            </p>
-                            <p><em>a video editor with manual motion smoothing</em></p>
+            <div class="px-4 pt-4">
+                <div class="text-center">
+                    <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
+                    <p>
+                        <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-lightning-charge me-1"></i>Install</a>
+                        <a href="guide.html" class="me-2 text-nowrap"><i class="bi bi-map-fill me-1"></i>Guide</a>
+                        <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
+                        <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
+                    </p>
+                    <p><em>a video editor with manual motion smoothing</em></p>
+                </div>
+            </div>
+            <div class="px-4 pt-2">
+                <div class="mx-auto w-75">
+                    <h1 id="guide"><a class="header-anchor" href="#guide">Guide</a></h1>
+                    <p>How to use buttery.</p>
+                    <p><a href="mandoc/buttery.html"><i class="bi bi-journal-text me-1"></i>man page</a></p>
+                    <h2 id="about"><a class="header-anchor" href="#about">About</a></h2>
+                    <p>buttery is a video editor for GIF loops.</p>
+                    <h1 id="examples"><a class="header-anchor" href="#examples">Examples</a></h1>
+                    <p>Let's go on a tour of buttery features.</p>
+                    <h2 id="example-loop"><a class="header-anchor" href="#example-loop">Loop</a></h2>
+                    <p>Join the ends of a GIF sequence together, for seamless, infinite playback.</p>
+                    <div class="row g-2 flex-nowrap mb-4">
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">Before</div>
+                            <img src="examples/homer.gif" class="img-fluid anime rounded m-0" alt="homer simpson smash cut entering bush" width="480" height="354">
                         </div>
-                        <div class="mx-auto w-75">
-                            <h1 id="guide"><a class="header-anchor" href="#guide">Guide</a></h1>
-                            <p>How to use buttery.</p>
-                            <p><a href="mandoc/buttery.html"><i class="bi bi-journal-text me-1"></i>man page</a></p>
-                            <h2 id="about"><a class="header-anchor" href="#about">About</a></h2>
-                            <p>buttery is a video editor for GIF loops.</p>
-                            <h1 id="examples"><a class="header-anchor" href="#examples">Examples</a></h1>
-                            <p>Let's go on a tour of buttery features.</p>
-                            <h2 id="example-loop"><a class="header-anchor" href="#example-loop">Loop</a></h2>
-                            <p>Join the ends of a GIF sequence together, for seamless, infinite playback.</p>
-                            <div class="row g-2 flex-nowrap mb-4">
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">Before</div>
-                                    <img src="examples/homer.gif" class="img-fluid anime rounded m-0" alt="homer simpson smash cut entering bush" width="480" height="354">
-                                </div>
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">After</div>
-                                    <img src="examples/homer.buttery.gif" class="img-fluid anime rounded m-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
-                                </div>
-                            </div>
-                            <pre>buttery homer.gif</pre>
-                            <h2 id="example-fade"><a class="header-anchor" href="#example-fade">Fade</a></h2>
-                            <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
-                            <div class="row g-2 flex-nowrap mb-4">
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">Before</div>
-                                    <img src="examples/red-panda.gif" class="img-fluid anime rounded m-0" alt="red panda raising up in fright" width="220" height="220">
-                                </div>
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">After</div>
-                                    <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded m-0" alt="red panda fading to orange" width="220" height="220">
-                                </div>
-                            </div>
-                            <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
-                            <h2 id="example-flip"><a class="header-anchor" href="#example-flip">Flip</a></h2>
-                            <p>Spin the canvas around at loop ends.</p>
-                            <div class="row g-2 flex-nowrap mb-4">
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">Before</div>
-                                    <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded m-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
-                                </div>
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">After</div>
-                                    <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded m-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
-                                </div>
-                            </div>
-                            <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
-                            <h2 id="example-cut"><a class="header-anchor" href="#example-cut">Cut</a></h2>
-                            <p>Optimize video by reducing frame rate.</p>
-                            <div class="row g-2 flex-nowrap mb-4">
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">Before</div>
-                                    <img src="examples/aurora-from-space.gif" class="img-size img-fluid anime rounded m-0" alt="flowing ion clouds" width="600" height="399" data-size="5.5M">
-                                </div>
-                                <div class="col-auto flex-shrink-1 min-w-0">
-                                    <div class="fw-bold mb-1 small">After</div>
-                                    <img src="examples/aurora-from-space.buttery.gif" class="img-size img-fluid anime rounded m-0" alt="billowing ion clouds" width="600" height="399" data-size="4.4M">
-                                </div>
-                            </div>
-                            <pre>buttery -stitch None -cutInterval 5 -scaleDelay 1.25 aurora-from-space.gif</pre>
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">After</div>
+                            <img src="examples/homer.buttery.gif" class="img-fluid anime rounded m-0" alt="homer simpson repeatedly entering and leaving bush" width="480" height="354">
                         </div>
-                        <footer id="footer" class="p-4 text-center">
-                            <p>
-                                <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
-                                <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
-                            </p>
-                            <p class="fst-italic">
-                                Copyright (c) Andrew Pennebaker. All rights reserved.
-                            </p>
-                        </footer>
                     </div>
+                    <pre>buttery homer.gif</pre>
+                    <h2 id="example-fade"><a class="header-anchor" href="#example-fade">Fade</a></h2>
+                    <p>The classic fade-to-black (or orange!) transition. Dream-like.</p>
+                    <div class="row g-2 flex-nowrap mb-4">
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">Before</div>
+                            <img src="examples/red-panda.gif" class="img-fluid anime rounded m-0" alt="red panda raising up in fright" width="220" height="220">
+                        </div>
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">After</div>
+                            <img src="examples/red-panda.buttery.gif" class="img-fluid anime rounded m-0" alt="red panda fading to orange" width="220" height="220">
+                        </div>
+                    </div>
+                    <pre>buttery -stitch Fade -fadeColor "#CC5500" red-panda.gif</pre>
+                    <h2 id="example-flip"><a class="header-anchor" href="#example-flip">Flip</a></h2>
+                    <p>Spin the canvas around at loop ends.</p>
+                    <div class="row g-2 flex-nowrap mb-4">
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">Before</div>
+                            <img src="examples/cinnamoroll.gif" class="img-fluid anime rounded m-0" alt="pestering cinnamoroll in a teacup" width="100" height="120">
+                        </div>
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">After</div>
+                            <img src="examples/cinnamoroll.buttery.gif" class="img-fluid anime rounded m-0" alt="cinnamoroll spinning back and forth" width="100" height="120">
+                        </div>
+                    </div>
+                    <pre>buttery -transparent -stitch FlipH cinnamoroll.gif</pre>
+                    <h2 id="example-cut"><a class="header-anchor" href="#example-cut">Cut</a></h2>
+                    <p>Optimize video by reducing frame rate.</p>
+                    <div class="row g-2 flex-nowrap mb-4">
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">Before</div>
+                            <img src="examples/aurora-from-space.gif" class="img-size img-fluid anime rounded m-0" alt="flowing ion clouds" width="600" height="399" data-size="5.5M">
+                        </div>
+                        <div class="col-auto flex-shrink-1 min-w-0">
+                            <div class="fw-bold mb-1 small">After</div>
+                            <img src="examples/aurora-from-space.buttery.gif" class="img-size img-fluid anime rounded m-0" alt="billowing ion clouds" width="600" height="399" data-size="4.4M">
+                        </div>
+                    </div>
+                    <pre>buttery -stitch None -cutInterval 5 -scaleDelay 1.25 aurora-from-space.gif</pre>
+                    <footer id="footer" class="p-4 text-center">
+                        <p>
+                            <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
+                            <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
+                        </p>
+                        <p class="fst-italic">
+                            Copyright (c) Andrew Pennebaker. All rights reserved.
+                        </p>
+                    </footer>
                 </div>
             </div>
         </div>

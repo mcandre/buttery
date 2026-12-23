@@ -28,117 +28,90 @@
             <button class="sidebar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#toc-sidebar" aria-expanded="false" aria-controls="toc-sidebar" aria-label="Toggle Table of Contents">
                 <i class="bi bi-list"></i>
             </button>
-            <div class="bg-fade-box position-relative overflow-hidden cib">
-                <div class="position-relative z-1">
-                    <div class="px-4 pt-4">
-                        <div class="text-center">
-                            <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
-                            <p>
-                                <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-lightning-charge me-1"></i>Install</a>
-                                <a href="guide.html" class="me-2 text-nowrap"><i class="bi bi-map-fill me-1"></i>Guide</a>
-                                <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
-                                <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
-                            </p>
-                            <p><em>a video editor with manual motion smoothing</em></p>
-                        </div>
-                    </div>
+            <div class="px-4 pt-4">
+                <div class="text-center">
+                    <h1 id="logo"><a class="btn btn-lg border-0 btn-outline-warning btn-no-hover" href="./">Buttery</a></h1>
+                    <p>
+                        <a href="install.html" class="me-2 text-nowrap"><i class="bi bi-lightning-charge me-1"></i>Install</a>
+                        <a href="guide.html" class="me-2 text-nowrap"><i class="bi bi-map-fill me-1"></i>Guide</a>
+                        <a href="https://github.com/mcandre/buttery" class="me-2 text-nowrap"><i class="bi bi-github me-1"></i>GitHub</a>
+                        <a href="https://github.com/sponsors/mcandre" class="me-2 text-nowrap"><i class="bi bi-balloon-heart me-1"></i>Sponsor</a>
+                    </p>
+                    <p><em>a video editor with manual motion smoothing</em></p>
                 </div>
             </div>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib-package">
-                <div class="position-relative z-1">
-                    <div class="px-4 mb-2">
-                        <div class="mx-auto w-75">
-                            <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
-                            <p>Convenient software packages.</p>
-                            <h2 id="download-appimage" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-appimage"></i>AppImage</h2>
-                            <p><em>For Linux.</em></p>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
-                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
-                                <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
-                            </p>
-                            <h2 id="download-apt" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-debian"></i>apt</h2>
-                            <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, WSL, etc.</em></p>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_arm64.deb">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_amd64.deb">Intel</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_loong64.deb">Loong</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_riscv64.deb">RISC-V</a>
-                            </p>
-                            <h2 id="download-docker" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-docker"></i><a class="header-anchor" href="#download-docker">Docker</a></h2>
-                            <p><em>For BSD, Linux, macOS, Windows, etc.</em></p>
-                            <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
-                            <h2 id="download-emerge" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>emerge</h2>
-                            <p><em>For Gentoo, Linux, etc.</em></p>
-                            <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
+            <div class="px-4 pt-2">
+                <div class="mx-auto w-75">
+                    <h1 id="download"><a class="header-anchor" href="#download">Download</a></h1>
+                    <p>Convenient software packages.</p>
+                    <h2 id="download-appimage" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-appimage"></i>AppImage</h2>
+                    <p><em>For Linux.</em></p>
+                    <p>
+                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
+                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
+                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
+                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
+                    </p>
+                    <h2 id="download-apt" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-debian"></i>apt</h2>
+                    <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, WSL, etc.</em></p>
+                    <p>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_arm64.deb">ARM</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_amd64.deb">Intel</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_loong64.deb">Loong</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_riscv64.deb">RISC-V</a>
+                    </p>
+                    <h2 id="download-docker" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-docker"></i><a class="header-anchor" href="#download-docker">Docker</a></h2>
+                    <p><em>For BSD, Linux, macOS, Windows, etc.</em></p>
+                    <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
+                    <h2 id="download-emerge" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-gentoo"></i>emerge</h2>
+                    <p><em>For Gentoo, Linux, etc.</em></p>
+                    <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
 emerge --ask media-gfx/buttery</pre>
-                            <h2 id="download-pacman" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pacman"></i>pacman</h2>
-                            <p><em>For Arch Linux, CachyOS, SteamOS, etc.</em></p>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-aarch64.pkg.tar.zst">ARM</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-x86_64.pkg.tar.zst">Intel</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-loong64.pkg.tar.zst">Loong</a>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-riscv64.pkg.tar.zst">RISC-V</a>
-                            </p>
-                            <h2 id="download-macos-installer" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS installer</h2>
-                            <p><em>For Macs.</em></p>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-arm64-0.0.56-1.pkg">ARM</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-x86_64-0.0.56-1.pkg">Intel</a>
-                            </p>
-                            <h3 id="uninstall-macos">Uninstall</h3>
-                            <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
-                            <h2 id="download-pkgsrc" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pkgsrc"></i>pkgsrc</h2>
-                            <p><em>For BSD, Cygwin, Haiku, Illumos, Linux, MINIX, Solaris, UNIX, et. al.</em></p>
-                            <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
+                    <h2 id="download-pacman" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pacman"></i>pacman</h2>
+                    <p><em>For Arch Linux, CachyOS, SteamOS, etc.</em></p>
+                    <p>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-aarch64.pkg.tar.zst">ARM</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-x86_64.pkg.tar.zst">Intel</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-loong64.pkg.tar.zst">Loong</a>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/arch/buttery-0.0.56-1-riscv64.pkg.tar.zst">RISC-V</a>
+                    </p>
+                    <h2 id="download-macos-installer" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-macos"></i>macOS installer</h2>
+                    <p><em>For Macs.</em></p>
+                    <p>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-arm64-0.0.56-1.pkg">ARM</a>
+                        <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-x86_64-0.0.56-1.pkg">Intel</a>
+                    </p>
+                    <h3 id="uninstall-macos">Uninstall</h3>
+                    <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
+                    <h2 id="download-pkgsrc" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-pkgsrc"></i>pkgsrc</h2>
+                    <p><em>For BSD, Cygwin, Haiku, Illumos, Linux, MINIX, Solaris, UNIX, et. al.</em></p>
+                    <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
 echo 'make install clean' | su -m root
 git clone https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
-                            <h2 id="download-windows-msiexec" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows msiexec</h2>
-                            <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
-                            <p>
-                                <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-Arm64.msi">ARM</a>
-                                <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-x64.msi">Intel</a>
-                            </p>
-                            <h3 id="postinstall-windows">Postinstall</h3>
-                            <p>Register <tt>C:\Program Files\buttery\usr\bin</tt> to <tt>PATH</tt> environment variable.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="bg-fade-box position-relative overflow-hidden cib cib-git">
-                <div class="position-relative z-1">
-                    <div class="px-4">
-                        <div class="mx-auto w-75">
-                            <h1 id="source"><a class="header-anchor" href="#source">Source</a></h1>
-                            <p>We follow standard, <tt>go</tt> based operations for compiling and unit testing Go code.</p>
-                            <h2 id="source-install-update"><a class="header-anchor" href="#source-install-update">Install/Update</a></h2>
-                            <div>
-                                <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
-                            </div>
-                            <h2 id="source-prerequisites"><a class="header-anchor" href="#source-prerequisites">Prerequisites</a></h2>
-                            <ul>
-                                <li><a href="https://go.dev/">Go</a></li>
-                            </ul>
-                            <h2 id="source-postinstall"><a class="header-anchor" href="#source-postinstall">Postinstall</a></h2>
-                            <p>Register output of <tt>go env GOBIN</tt> to <tt>PATH</tt> environment variable.</p>
-                            <p>For more detail, see <a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT.md</a>.</p>
-                        </div>
-                        <footer id="footer" class="p-4 text-center">
-                            <p>
-                                <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
-                                <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
-                            </p>
-                            <p class="fst-italic">
-                                Copyright (c) Andrew Pennebaker. All rights reserved.
-                            </p>
-                        </footer>
-                    </div>
+                    <h2 id="download-windows-msiexec" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-windows"></i>Windows msiexec</h2>
+                    <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
+                    <p>
+                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-Arm64.msi">ARM</a>
+                        <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-x64.msi">Intel</a>
+                    </p>
+                    <h3 id="postinstall-windows">Postinstall</h3>
+                    <p>Register <code>C:\Program Files\buttery\usr\bin</code> to <code>PATH</code> environment variable.</p>
+                    <h2 id="download-source" class="mt-2 d-inline-flex align-items-center gap-2"><i class="ni-git"></i>Source</h2>
+                    <p><a href="https://github.com/mcandre/buttery/blob/main/DEVELOPMENT.md">DEVELOPMENT</a></p>
+                    <footer id="footer" class="p-4 text-center">
+                        <p>
+                            <a href="https://bsky.app/profile/n4j33m.bsky.social"  data-bs-toggle="tooltip" data-bs-placement="top" title="Bluesky"><i class="bi bi-bluesky fs-4 me-1"></i></a>
+                            <a href="https://www.qrzcq.com/call/N4JMA" data-bs-toggle="tooltip" data-bs-placement="top" title="Ham"><i class="bi bi-broadcast fs-4"></i></a>
+                        </p>
+                        <p class="fst-italic">
+                            Copyright (c) Andrew Pennebaker. All rights reserved.
+                        </p>
+                    </footer>
                 </div>
             </div>
         </div>

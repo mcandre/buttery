@@ -172,7 +172,7 @@ h2, .h2 {
     width: 100%;
     border-bottom: 1px solid #2a2a2a;
     padding-bottom: 0.35rem;
-    margin-top: 2.625rem !important;
+    margin-top: 2rem !important;
 }
 
 .page-main :is(h1, .h1, h2, .h2):not(#logo):first-of-type {
@@ -255,11 +255,13 @@ pre {
     position: relative;
 }
 
+code,
 tt {
     color: #dcdcdc;
     font-family: "Atkinson Hyperlegible Mono", "Courier New", monospace;
 }
 
+h4 code:has(+ code),
 h4 tt:has(+ tt) {
     margin-right: 0.2em;
 }
