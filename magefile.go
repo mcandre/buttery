@@ -102,7 +102,7 @@ func Lint() error {
 
 // Mandoc runs mandoc.
 func Mandoc() error {
-	html, err := sh.Output("mandoc", "-T", "html", "-O", "style=mandoc.css", path.Join("docs", "man", "man1", "buttery.1"))
+	html, err := sh.Output("mandoc", "-T", "html", "-O", "style=mandoc.css", path.Join("man", "man1", "buttery.1"))
 
 	if err != nil {
 		return err

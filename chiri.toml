@@ -72,58 +72,70 @@ dest."usr/bin" = "bin/buttery/linux/riscv64"
 kind = "arch"
 chipset = "x86_64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "arch"
 chipset = "aarch64"
 dest."usr/bin" = "bin/buttery/linux/arm64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "arch"
 chipset = "loong64"
 dest."usr/bin" = "bin/buttery/linux/loong64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "arch"
 chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "deb"
 chipset = "amd64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "deb"
 chipset = "arm64"
 dest."usr/bin" = "bin/buttery/linux/arm64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "deb"
 chipset = "loong64"
 dest."usr/bin" = "bin/buttery/linux/loong64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "deb"
 chipset = "riscv64"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
+dest."usr/share/man" = "man"
 
 [[pkg]]
 kind = "macos"
 chipset = "x86_64"
 dest."usr/local/bin" = "bin/buttery/darwin/amd64"
+dest."usr/local/share/man" = "man"
 
 [[pkg]]
 kind = "macos"
 chipset = "arm64"
 dest."usr/local/bin" = "bin/buttery/darwin/arm64"
+dest."usr/local/share/man" = "man"
 
 [[pkg]]
 kind = "msi"
 chipset = "x64"
 dest."usr/bin" = "bin/buttery/windows/amd64"
+dest."usr/share/mandoc" = "docs/mandoc"
 
 [[pkg]]
 kind = "msi"
 chipset = "Arm64"
 dest."usr/bin" = "bin/buttery/windows/arm64"
+dest."usr/share/mandoc" = "docs/mandoc"
