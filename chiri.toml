@@ -1,20 +1,18 @@
 # debug = true
 
 name = "buttery"
-version = "0.0.56"
-rev = "1"
-
-[petal]
 identifier = "com.github.mcandre.buttery"
+copyright = "Copyright (C) 2023 Andrew Pennebaker"
+license = "0BSD"
 maintainer = "Andrew Pennebaker <n4jm4@pm.me>"
 manufacturer = "YelloSoft"
 summary = "GIF editor"
 description = "a video editor with manual motion smoothing"
-product_code = "F270B14B-A353-40C6-84F6-1C3C1835634B"
+homepage = "https://github.com/mcandre/buttery"
 upgrade_code = "A0BC5C32-CA39-4B6B-9AD7-6D385224606C"
-copyright = "Copyright (C) 2023 Andrew Pennebaker"
-license = "0BSD"
-url = "https://github.com/mcandre/buttery"
+product_code = "F270B14B-A353-40C6-84F6-1C3C1835634B"
+version = "0.0.56"
+rev = "1"
 
 [[pkg]]
 kind = "appimage"
@@ -22,13 +20,13 @@ filename = "buttery-x86_64.AppImage"
 chipset = "x86_64"
 categories = ["Graphics"]
 terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-x86_64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/amd64"
 dest."usr/share/man" = "man"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-x86_64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
 
 [[pkg]]
 kind = "appimage"
@@ -36,13 +34,13 @@ filename = "buttery-aarch64.AppImage"
 chipset = "aarch64"
 categories = ["Graphics"]
 terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-aarch64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/arm64"
 dest."usr/share/man" = "man"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-aarch64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
 
 [[pkg]]
 kind = "appimage"
@@ -50,13 +48,13 @@ filename = "buttery-loongarch64.AppImage"
 chipset = "loongarch64"
 categories = ["Graphics"]
 terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-loongarch64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/loong64"
 dest."usr/share/man" = "man"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-loongarch64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
 
 [[pkg]]
 kind = "appimage"
@@ -64,13 +62,13 @@ filename = "buttery-riscv64.AppImage"
 chipset = "riscv64"
 categories = ["Graphics"]
 terminal = true
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-riscv64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
 dest."AppRun" = "AppDir/AppRun"
 dest."usr" = "AppDir/usr"
 dest."usr/bin" = "bin/buttery/linux/riscv64"
 dest."usr/share/man" = "man"
+petal.runtime = ".runtimes/uruntime-appimage-squashfs-riscv64"
+petal.executable = "usr/bin/buttery"
+petal.icon = "buttery.png"
 
 [[pkg]]
 kind = "arch"
