@@ -28,7 +28,7 @@ function download_link(base_url, name, version, rev, os, chipset) {
         case 'riscv64':
             chipsetAppImage = 'riscv64';
             break;
-        case 'x86_64':
+        case 'amd64':
             chipsetAppImage = 'x86_64';
             break;
         }
@@ -41,7 +41,7 @@ function download_link(base_url, name, version, rev, os, chipset) {
         case 'arm64':
             chipsetMacOS = 'arm64';
             break;
-        case 'x86_64':
+        case 'amd64':
             chipsetMacOS = 'x86_64';
             break;
         }
