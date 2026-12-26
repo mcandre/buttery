@@ -69,6 +69,12 @@
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
 emerge --ask media-gfx/buttery</pre>
+                    <h2 id="install-flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-flatpak"><i class="ni ni-flatpak"></i>flatpak</a></h2>
+                    <p><em>For Linux.</em></p>
+                    <pre>git clone https://github.com/mcandre/flatpak-builder-buttery.git ~/src/github.com/mcandre/flatpak-builder-buttery
+cd ~/src/github.com/mcandre/flatpak-builder-buttery
+flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak-builder --user --install --force-clean --install-deps-from=flathub build-dir com.github.mcandre.buttery.yml</pre>
                     <h2 id="install-macos" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-macos"><i class="ni ni-macos"></i>macOS</a></h2>
                     <p><em>For Macs.</em></p>
                     <p>
