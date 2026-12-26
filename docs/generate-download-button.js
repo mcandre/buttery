@@ -6,11 +6,11 @@ const supportedPlatforms = [
     ['Linux', 'arm64'],
     ['Linux', 'loong64'],
     ['Linux', 'riscv64'],
-    ['Linux', 'x86_64'],
+    ['Linux', 'amd64'],
     ['macOS', 'arm64'],
-    ['macOS', 'x86_64'],
+    ['macOS', 'amd64'],
     ['Windows', 'arm64'],
-    ['Windows', 'x86_64'],
+    ['Windows', 'amd64'],
 ];
 
 function download_link(base_url, name, version, rev, os, chipset) {
@@ -54,7 +54,7 @@ function download_link(base_url, name, version, rev, os, chipset) {
         case 'arm64':
             chipsetWindows = 'Arm64';
             break;
-        case 'x86_64':
+        case 'amd64':
             chipsetWindows = 'x64';
             break;
         }
