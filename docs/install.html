@@ -43,15 +43,7 @@
             <div class="px-4 pt-2">
                 <div class="mx-auto w-75">
                     <h1 id="install"><a class="header-anchor" href="#install">Install</a></h1>
-                    <p>Industry standard software packages.</p>
-                    <h2 id="install-appimage" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-appimage"><i class="ni ni-appimage"></i>AppImage</a></h2>
-                    <p><em>For Linux.</em></p>
-                    <p>
-                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-aarch64.AppImage">ARM</a>
-                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-x86_64.AppImage">Intel</a>
-                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
-                        <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
-                    </p>
+                    <p>Automated install methods.</p>
                     <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>APT</a></h2>
                     <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, etc.</em></p>
                     <pre>sudo apt update && sudo apt install curl dpkg-dev git
@@ -77,14 +69,6 @@ flatpak-builder --user --install --force-clean --install-deps-from=flathub build
                     <pre>brew tap mcandre/buttery
 brew trust mcandre/buttery
 brew install --HEAD buttery</pre>
-                    <h2 id="install-macos" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-macos"><i class="ni ni-macos"></i>macOS installer</a></h2>
-                    <p><em>For Macs.</em></p>
-                    <p>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-arm64-0.0.56-1.pkg">ARM</a>
-                        <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-x86_64-0.0.56-1.pkg">Intel</a>
-                    </p>
-                    <h3 id="uninstall-macos">Uninstall</h3>
-                    <pre>curl --proto '=https' --tlsv1.2 -sSLf https://mcandre.github.io/buttery/uninstall.macos.sh | sh</pre>
                     <h2 id="install-pacman" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pacman"><i class="ni ni-arch-linux"></i>pacman</a></h2>
                     <p><em>For Arch Linux, CachyOS, SteamOS, etc.</em></p>
                     <pre>sudo pacman -S --needed base-devel git

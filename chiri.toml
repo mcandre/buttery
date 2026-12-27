@@ -15,62 +15,6 @@ version = "0.0.56"
 rev = "1"
 
 [[pkg]]
-kind = "appimage"
-filename = "buttery-x86_64.AppImage"
-chipset = "x86_64"
-categories = ["Graphics"]
-terminal = true
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-dest."usr/share/man" = "man"
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-x86_64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-
-[[pkg]]
-kind = "appimage"
-filename = "buttery-aarch64.AppImage"
-chipset = "aarch64"
-categories = ["Graphics"]
-terminal = true
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-dest."usr/share/man" = "man"
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-aarch64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-
-[[pkg]]
-kind = "appimage"
-filename = "buttery-loongarch64.AppImage"
-chipset = "loongarch64"
-categories = ["Graphics"]
-terminal = true
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-dest."usr/share/man" = "man"
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-loongarch64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-
-[[pkg]]
-kind = "appimage"
-filename = "buttery-riscv64.AppImage"
-chipset = "riscv64"
-categories = ["Graphics"]
-terminal = true
-dest."AppRun" = "AppDir/AppRun"
-dest."usr" = "AppDir/usr"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-dest."usr/share/man" = "man"
-petal.runtime = ".runtimes/uruntime-appimage-squashfs-riscv64"
-petal.executable = "usr/bin/buttery"
-petal.icon = "buttery.png"
-
-[[pkg]]
 kind = "msi"
 chipset = "x64"
 dest."usr/bin" = "bin/buttery/windows/amd64"
