@@ -52,7 +52,7 @@
                         <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-loongarch64.AppImage">Loong</a>
                         <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
                     </p>
-                    <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>apt</a></h2>
+                    <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>APT</a></h2>
                     <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, WSL, etc.</em></p>
                     <p>
                         <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_arm64.deb">ARM</a>
@@ -63,12 +63,6 @@
                     <h2 id="install-docker" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-docker"><i class="ni ni-docker"></i>Docker</a></h2>
                     <p><em>For containers.</em></p>
                     <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
-                    <h2 id="install-emerge" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-emerge"><i class="ni ni-gentoo"></i>emerge</a></h2>
-                    <p><em>For Gentoo, Linux, etc.</em></p>
-                    <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
-eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
-emaint sync -r buttery
-emerge --ask media-gfx/buttery</pre>
                     <h2 id="install-flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-flatpak"><i class="ni ni-flatpak"></i>Flatpak</a></h2>
                     <p><em>For Linux.</em></p>
                     <pre>git clone https://github.com/mcandre/flatpak-builder-buttery.git ~/src/github.com/mcandre/flatpak-builder-buttery
@@ -99,6 +93,12 @@ echo 'make install clean' | su -m root
 git clone https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
+                    <h2 id="install-portage" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-portage"><i class="ni ni-gentoo"></i>Portage</a></h2>
+                    <p><em>For Gentoo, Linux, etc.</em></p>
+                    <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
+eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
+emaint sync -r buttery
+emerge --ask media-gfx/buttery</pre>
                     <h2 id="install-windows" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-windows"><i class="ni ni-windows"></i>Windows</a></h2>
                     <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
                     <p>
