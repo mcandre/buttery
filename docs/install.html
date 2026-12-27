@@ -60,7 +60,7 @@ dpkg -i "../buttery_0.0~git20261227_$(dpkg-architecture -q DEB_BUILD_ARCH).deb"<
                     <pre>docker pull n4jm4/buttery</pre>
                     <h2 id="install-flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-flatpak"><i class="ni ni-flatpak"></i>Flatpak</a></h2>
                     <p><em>For Linux.</em></p>
-                    <pre>git clone https://github.com/mcandre/flatpak-builder-buttery.git ~/src/github.com/mcandre/flatpak-builder-buttery
+                    <pre>git clone --depth 1 https://github.com/mcandre/flatpak-builder-buttery.git ~/src/github.com/mcandre/flatpak-builder-buttery
 cd ~/src/github.com/mcandre/flatpak-builder-buttery
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 flatpak-builder --user --install --force-clean --install-deps-from=flathub build-dir com.github.mcandre.buttery.yml</pre>
@@ -72,7 +72,7 @@ brew install --HEAD buttery</pre>
                     <h2 id="install-pacman" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pacman"><i class="ni ni-arch-linux"></i>pacman</a></h2>
                     <p><em>For Arch Linux, CachyOS, SteamOS, etc.</em></p>
                     <pre>sudo pacman -S --needed base-devel git
-git clone https://github.com/mcandre/makepkg-buttery.git ~/src/github.com/mcandre/makepkg-buttery
+git clone --depth 1 https://github.com/mcandre/makepkg-buttery.git ~/src/github.com/mcandre/makepkg-buttery
 cd ~/src/github.com/mcandre/makepkg-buttery
 makepkg -si</pre>
                     <h2 id="install-pkgsrc" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pkgsrc"><i class="ni ni-unix"></i>pkgsrc</a></h2>
@@ -80,7 +80,7 @@ makepkg -si</pre>
                     <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
 echo 'make install clean' | su -m root
-git clone https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
+git clone --depth 1 https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
                     <h2 id="install-portage" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-portage"><i class="ni ni-gentoo"></i>Portage</a></h2>
@@ -89,6 +89,13 @@ echo 'make install clean' | su -m root</pre>
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
 emerge --ask media-gfx/buttery</pre>
+                    <h2 id="install-rpm" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-rpm"><i class="ni ni-rpm"></i>RPM</a></h2>
+                    <p><em>AlmaLinux, Amazon Linux, Docker, CentOS Stream, Fedora, Oracle Linux, openSUSE, RHEL, Rocky Linux, SLES, Yocto, etc.</em></p>
+                    <pre>sudo dnf install git golang make rpm-build
+git clone --depth 1 https://github.com/mcandre/rpm-src-buttery.git ~/src/github.com/mcandre/rpm-src-buttery
+cd ~/src/github.com/mcandre/rpm-src-buttery
+make
+find "build/RPMS/$(uname -m)" -name "buttery-*.rpm" -exec dnf install "{}" \;</pre>
                     <h2 id="install-windows" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-windows"><i class="ni ni-windows"></i>Windows msiexec</a></h2>
                     <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
                     <p>
