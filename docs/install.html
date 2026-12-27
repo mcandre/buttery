@@ -54,12 +54,14 @@
                     </p>
                     <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>APT</a></h2>
                     <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, etc.</em></p>
-                    <p>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_arm64.deb">ARM</a>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_amd64.deb">Intel</a>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_loong64.deb">Loong</a>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_riscv64.deb">RISC-V</a>
-                    </p>
+                    <pre>sudo apt update && sudo apt install curl dpkg-dev git
+git clone --depth 1 https://github.com/mcandre/buttery.git ~/src/github.com/mcandre/buttery
+git clone --depth 1 https://github.com/mcandre/deb-src-buttery.git ~/src/github.com/mcandre/deb-src-buttery
+cp -r ~/src/github.com/mcandre/deb-src-buttery/debian ~/src/github.com/mcandre/buttery/
+cd ~/src/github.com/mcandre/buttery
+sudo apt update && sudo apt build-dep .
+dpkg-buildpackage -us -uc
+dpkg -i "../buttery_0.0~git20261227_$(dpkg-architecture -q DEB_BUILD_ARCH).deb"</pre>
                     <h2 id="install-docker" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-docker"><i class="ni ni-docker"></i>Docker</a></h2>
                     <p><em>For containers.</em></p>
                     <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
