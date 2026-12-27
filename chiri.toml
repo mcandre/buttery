@@ -71,30 +71,6 @@ petal.executable = "usr/bin/buttery"
 petal.icon = "buttery.png"
 
 [[pkg]]
-kind = "arch"
-chipset = "x86_64"
-dest."usr/bin" = "bin/buttery/linux/amd64"
-dest."usr/share/man" = "man"
-
-[[pkg]]
-kind = "arch"
-chipset = "aarch64"
-dest."usr/bin" = "bin/buttery/linux/arm64"
-dest."usr/share/man" = "man"
-
-[[pkg]]
-kind = "arch"
-chipset = "loong64"
-dest."usr/bin" = "bin/buttery/linux/loong64"
-dest."usr/share/man" = "man"
-
-[[pkg]]
-kind = "arch"
-chipset = "riscv64"
-dest."usr/bin" = "bin/buttery/linux/riscv64"
-dest."usr/share/man" = "man"
-
-[[pkg]]
 kind = "deb"
 chipset = "amd64"
 dest."usr/bin" = "bin/buttery/linux/amd64"
