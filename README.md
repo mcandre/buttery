@@ -1,4 +1,4 @@
-# buttery: looping video editor
+# buttery: gif video editor
 
 [![man page](https://badgen.net/static/man/page/yellow?icon=readthedocs)](https://mcandre.github.io/buttery/mandoc/buttery.html) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/buttery) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|hint?color=886fbf&icon=google-gemini)](AI-DECLARATION.md) [![Donate](https://badgen.net/static/sponsor/%E2%99%A5?color=bf3988&icon=github)](https://github.com/sponsors/mcandre)
 
