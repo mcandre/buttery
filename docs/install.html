@@ -53,7 +53,7 @@
                         <a class="text-nowrap pe-2" href="https://github.com/mcandre/buttery/releases/latest/download/buttery-riscv64.AppImage">RISC-V</a>
                     </p>
                     <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>APT</a></h2>
-                    <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, WSL, etc.</em></p>
+                    <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, etc.</em></p>
                     <p>
                         <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_arm64.deb">ARM</a>
                         <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/deb/buttery_0.0.56-1_amd64.deb">Intel</a>
@@ -69,7 +69,12 @@
 cd ~/src/github.com/mcandre/flatpak-builder-buttery
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 flatpak-builder --user --install --force-clean --install-deps-from=flathub build-dir com.github.mcandre.buttery.yml</pre>
-                    <h2 id="install-macos" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-macos"><i class="ni ni-macos"></i>macOS</a></h2>
+                    <h2 id="install-homebrew" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-homebrew"><i class="ni ni-homebrew"></i>Homebrew</a></h2>
+                    <p><em>For macOS, Linux.</em></p>
+                    <pre>brew tap mcandre/buttery
+brew trust mcandre/buttery
+brew install --HEAD buttery</pre>
+                    <h2 id="install-macos" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-macos"><i class="ni ni-macos"></i>macOS installer</a></h2>
                     <p><em>For Macs.</em></p>
                     <p>
                         <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/macos/buttery-arm64-0.0.56-1.pkg">ARM</a>
@@ -99,7 +104,7 @@ echo 'make install clean' | su -m root</pre>
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
 emerge --ask media-gfx/buttery</pre>
-                    <h2 id="install-windows" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-windows"><i class="ni ni-windows"></i>Windows</a></h2>
+                    <h2 id="install-windows" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-windows"><i class="ni ni-windows"></i>Windows msiexec</a></h2>
                     <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
                     <p>
                         <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-Arm64.msi">ARM</a>
