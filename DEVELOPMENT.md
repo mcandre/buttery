@@ -36,6 +36,12 @@ We automate engineering tasks.
 mage
 ```
 
+## Mandoc
+
+```sh
+mage mandoc
+```
+
 ## Install
 
 ```sh
