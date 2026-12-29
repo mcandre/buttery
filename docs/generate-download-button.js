@@ -3,12 +3,6 @@ const appVersion = '0.0.56';
 const appRev = '1';
 const u = `https://pub-d141861718d342d19cfd516f2569755e.r2.dev/${appName}-${appVersion}`;
 const supportedPlatforms = [
-    // ['Linux', 'arm64'],
-    // ['Linux', 'loong64'],
-    // ['Linux', 'riscv64'],
-    // ['Linux', 'amd64'],
-    // ['macOS', 'arm64'],
-    // ['macOS', 'amd64'],
     ['Windows', 'arm64'],
     ['Windows', 'amd64'],
 ];
