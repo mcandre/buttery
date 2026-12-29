@@ -13,15 +13,3 @@ upgrade_code = "A0BC5C32-CA39-4B6B-9AD7-6D385224606C"
 product_code = "F270B14B-A353-40C6-84F6-1C3C1835634B"
 version = "0.0.56"
 rev = "1"
-
-[[pkg]]
-kind = "msi"
-chipset = "x64"
-dest."usr/bin" = "bin/buttery/windows/amd64"
-dest."usr/share/mandoc" = "docs/mandoc"
-
-[[pkg]]
-kind = "msi"
-chipset = "Arm64"
-dest."usr/bin" = "bin/buttery/windows/arm64"
-dest."usr/share/mandoc" = "docs/mandoc"

@@ -45,7 +45,6 @@
                     <h1 id="install"><a class="header-anchor" href="#install">Install</a></h1>
                     <p>Automated install methods.</p>
                     <h2 id="install-apt" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-apt"><i class="ni ni-debian"></i>APT</a></h2>
-                    <p><em>For Debian, Linux Mint, Pop!_OS, Raspberry Pi OS, Ubuntu, etc.</em></p>
                     <pre>sudo apt update && sudo apt install curl dpkg-dev git
 git clone --depth 1 https://github.com/mcandre/buttery.git ~/src/github.com/mcandre/buttery
 git clone --depth 1 https://github.com/mcandre/deb-src-buttery.git ~/src/github.com/mcandre/deb-src-buttery
@@ -55,28 +54,23 @@ sudo apt update && sudo apt build-dep .
 dpkg-buildpackage -us -uc
 dpkg -i "../buttery_0.0~git20261227_$(dpkg-architecture -q DEB_BUILD_ARCH).deb"</pre>
                     <h2 id="install-docker" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-docker"><i class="ni ni-docker"></i>Docker</a></h2>
-                    <p><em>For containers.</em></p>
                     <p><a href="https://hub.docker.com/r/n4jm4/buttery">Docker Hub</a></p>
                     <pre>docker pull n4jm4/buttery</pre>
                     <h2 id="install-flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-flatpak"><i class="ni ni-flatpak"></i>Flatpak</a></h2>
-                    <p><em>For Linux.</em></p>
                     <pre>git clone --depth 1 https://github.com/mcandre/flatpak-builder-buttery.git ~/src/github.com/mcandre/flatpak-builder-buttery
 cd ~/src/github.com/mcandre/flatpak-builder-buttery
 flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 flatpak-builder --user --install --force-clean --install-deps-from=flathub build-dir com.github.mcandre.buttery.yml</pre>
                     <h2 id="install-homebrew" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-homebrew"><i class="ni ni-homebrew"></i>Homebrew</a></h2>
-                    <p><em>For macOS, Linux.</em></p>
                     <pre>brew tap mcandre/buttery
 brew trust mcandre/buttery
 brew install --HEAD buttery</pre>
-                    <h2 id="install-pacman" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pacman"><i class="ni ni-arch-linux"></i>pacman</a></h2>
-                    <p><em>For Arch Linux, CachyOS, SteamOS, etc.</em></p>
+                    <h2 id="install-pacman" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pacman"><i class="ni ni-arch-linux"></i>Pacman</a></h2>
                     <pre>sudo pacman -S --needed base-devel git
 git clone --depth 1 https://github.com/mcandre/makepkg-buttery.git ~/src/github.com/mcandre/makepkg-buttery
 cd ~/src/github.com/mcandre/makepkg-buttery
 makepkg -si</pre>
-                    <h2 id="install-pkgsrc" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pkgsrc"><i class="ni ni-unix"></i>pkgsrc</a></h2>
-                    <p><em>For UNIX, et. al.</em></p>
+                    <h2 id="install-pkgsrc" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pkgsrc"><i class="ni ni-unix"></i>Pkgsrc</a></h2>
                     <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
 echo 'make install clean' | su -m root
@@ -84,28 +78,20 @@ git clone --depth 1 https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/gr
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
                     <h2 id="install-portage" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-portage"><i class="ni ni-gentoo"></i>Portage</a></h2>
-                    <p><em>For Gentoo, Linux, etc.</em></p>
                     <pre>emerge --ask --noreplace app-eselect/eselect-repository dev-vcs/git
 eselect repository add buttery git https://github.com/mcandre/ebuild-buttery.git
 emaint sync -r buttery
 emerge --ask media-gfx/buttery</pre>
                     <h2 id="install-rpm" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-rpm"><i class="ni ni-rpm"></i>RPM</a></h2>
-                    <p><em>AlmaLinux, Amazon Linux, Docker, CentOS Stream, Fedora, Oracle Linux, openSUSE, RHEL, Rocky Linux, SLES, Yocto, etc.</em></p>
                     <pre>sudo dnf install git golang make rpm-build
 git clone --depth 1 https://github.com/mcandre/rpm-src-buttery.git ~/src/github.com/mcandre/rpm-src-buttery
 cd ~/src/github.com/mcandre/rpm-src-buttery
 make
 find "build/RPMS/$(uname -m)" -name "buttery-*.rpm" -exec dnf install "{}" +</pre>
-                    <h2 id="install-windows" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-windows"><i class="ni ni-windows"></i>Windows msiexec</a></h2>
-                    <p><em>For Windows, Proton, Wine, Zorin OS, etc.</em></p>
-                    <p>
-                        <a class="text-nowrap pe-2" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-Arm64.msi">ARM</a>
-                        <a class="text-nowrap" href="https://pub-d141861718d342d19cfd516f2569755e.r2.dev/buttery-0.0.56/windows/buttery-0.0.56.1-x64.msi">Intel</a>
-                    </p>
-                    <h3 id="postinstall-windows">Postinstall</h3>
-                    <p>Register <code>C:\Program Files\buttery\usr\bin</code> to <code>PATH</code> environment variable.</p>
+                    <h2 id="install-scoop" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-scoop"><i class="ni ni-scoop"></i>Scoop</a></h2>
+                    <pre>scoop bucket add buttery https://github.com/mcandre/scoop-buttery.git
+scoop install buttery</pre>
                     <h2 id="install-go" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-go"><i class="ni ni-go"></i>Go</a></h2>
-                    <p><em>For dev environments, generally.</em></p>
                     <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
                 </div>
             </div>
