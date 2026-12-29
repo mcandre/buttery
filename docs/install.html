@@ -44,20 +44,25 @@
                 <div class="mx-auto w-75">
                     <h1 id="install"><a class="header-anchor" href="#install">Install</a></h1>
                     <p>Automated install methods.</p>
-                    <h2 id="install-flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-flatpak"><i class="ni ni-flatpak"></i>Flatpak</a></h2>
-                    <p><em>For Docker, Linux, WSL, etc.</em></p>
+                    <h2 id="flatpak" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#flatpak"><i class="ni ni-flatpak"></i>Flatpak</a></h2>
+                    <p><em>For Linux, Docker, WSL, etc.</em></p>
                     <pre>git clone --depth 1 https://github.com/mcandre/flatpak-buttery.git ~/src/github.com/mcandre/flatpak-buttery
 cd ~/src/github.com/mcandre/flatpak-buttery
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 flatpak install flathub org.freedesktop.Sdk//26.08 org.freedesktop.Platform//26.08 org.freedesktop.Sdk.Extension.golang//26.08
 make install
 </pre>
-                    <h2 id="install-homebrew" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-homebrew"><i class="ni ni-homebrew"></i>Homebrew</a></h2>
-                    <p><em>For Linux, macOS.</em></p>
+                    <h3 id="flatpak-prerequisites"><a class="header-anchor" href="#flatpak-prerequisites">Prerequisites</a></h3>
+                    <ul>
+                        <li><a href="https://docs.flatpak.org/en/latest/flatpak-builder.html">flatpak-builder</a></li>
+                        <li><a href="https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html">make</a></li>
+                    </ul>
+                    <h2 id="homebrew" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#homebrew"><i class="ni ni-homebrew"></i>Homebrew</a></h2>
+                    <p><em>For Linux, Docker, macOS, WSL.</em></p>
                     <pre>brew tap mcandre/buttery
 brew trust mcandre/buttery
 brew install --HEAD buttery</pre>
-                    <h2 id="install-pkgsrc" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-pkgsrc"><i class="ni ni-pkgsrc"></i>Pkgsrc</a></h2>
+                    <h2 id="pkgsrc" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#pkgsrc"><i class="ni ni-pkgsrc"></i>Pkgsrc</a></h2>
                     <p><em>For UNIX, et. al.</em></p>
                     <pre>export PKGSRCDIR="${PKGSRCDIR:-/usr/pkgsrc}"
 cd "$PKGSRCDIR/devel/git"
@@ -65,11 +70,11 @@ echo 'make install clean' | su -m root
 git clone --depth 1 https://github.com/mcandre/pkgsrc-buttery.git "$PKGSRCDIR/graphics/buttery"
 cd "$PKGSRCDIR/graphics/buttery"
 echo 'make install clean' | su -m root</pre>
-                    <h2 id="install-scoop" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-scoop"><i class="ni ni-scoop"></i>Scoop</a></h2>
+                    <h2 id="scoop" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#scoop"><i class="ni ni-scoop"></i>Scoop</a></h2>
                     <p><em>For Windows.</em></p>
                     <pre>scoop bucket add buttery https://github.com/mcandre/scoop-buttery.git
 scoop install buttery</pre>
-                    <h2 id="install-go" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#install-go"><i class="ni ni-go"></i>Go</a></h2>
+                    <h2 id="go" class="mt-2"><a class="header-anchor d-inline-flex align-items-center gap-2" href="#go"><i class="ni ni-go"></i>Go</a></h2>
                     <p><em>For dev environments.</em></p>
                     <pre>go install github.com/mcandre/buttery/cmd/buttery@latest</pre>
                 </div>
